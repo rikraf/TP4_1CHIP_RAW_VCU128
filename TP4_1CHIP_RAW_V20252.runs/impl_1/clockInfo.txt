@@ -1,0 +1,151 @@
+-------------------------------------
+| Tool Version : Vivado v.2025.2
+| Date         : Mon Mar  2 16:54:56 2026
+| Host         : richardraffanti
+| Design       : design_1
+| Device       : xcvu37p-fsvh2892-2L-E-
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+
+***********************
+Running Pre-CRP Checker
+***********************
+Number of global clocks: 20
+	Number of BUFGCE: 11
+	Number of BUFGCE_HDIO: 0
+	Number of BUFG_CTRL: 2
+	Number of BUFGCE_DIV: 1
+	Number of BUFG_GT: 6
+	Number of BUFG_PS: 0
+	Number of BUFG_FABRIC: 0
+	Running suboptimal placement checker for 6 BUFG_GT clocks (and their loads)...
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+	Running suboptimal placement checker for 18 clocks (and their loads) which do not have the CLOCK_LOW_FANOUT property but have a fanout less than 2000...
+Pre-CRP Checker took 0 secs
+
+**************************************
+Clock Nets/Source Overview (CRP Input)
+**************************************
+Clock 1: design_1_i/clk_wiz_1/inst/clk_100
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	initial rect ((0, 2), (4, 11))
+
+Clock 2: design_1_i/axi_ethernet_0/inst/pcs_pma/inst/clock_reset_i/Tx_WrClk
+	Clock source type: BUFGCE
+	Clock source region: X4Y3
+	initial rect ((2, 3), (4, 8))
+
+Clock 3: design_1_i/cmac_usplus_0/inst/cmac_gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk_inst_0
+	Clock source type: BUFG_GT
+	Clock source region: X0Y8
+	Clock regions with locked loads: X0Y8 X0Y10 
+	initial rect ((0, 8), (1, 10))
+
+Clock 4: design_1_i/clk_wiz_1/inst/clk_200
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	initial rect ((0, 0), (4, 9))
+
+Clock 5: design_1_i/clk_wiz_1/inst/clk_20
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	Clock regions with locked loads: X0Y0 X0Y1 
+	initial rect ((0, 0), (4, 4))
+
+Clock 6: design_1_i/cmac_usplus_0/inst/cmac_gtwiz_userclk_rx_inst/CLK
+	Clock source type: BUFG_GT
+	Clock source region: X0Y8
+	Clock regions with locked loads: X0Y8 X0Y10 
+	initial rect ((0, 8), (0, 10))
+
+Clock 7: design_1_i/axi_ethernet_0/inst/pcs_pma/inst/clock_reset_i/Rx_SysClk
+	Clock source type: BUFGCE
+	Clock source region: X4Y3
+	Clock regions with locked loads: X4Y3 
+	initial rect ((4, 3), (4, 3))
+
+Clock 8: design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/ultrascale_rx_userclk/gtwiz_userclk_rx_usrclk_out
+	Clock source type: BUFG_GT
+	Clock source region: X0Y0
+	Clock regions with locked loads: X0Y0 
+	initial rect ((0, 0), (0, 0))
+
+Clock 9: design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/ultrascale_rx_userclk/gtwiz_userclk_rx_usrclk_out
+	Clock source type: BUFG_GT
+	Clock source region: X0Y1
+	Clock regions with locked loads: X0Y1 
+	initial rect ((0, 1), (0, 1))
+
+Clock 10: design_1_i/timepix4_sc_in_AXI_0/inst/sc_clk_out_BUFGCE
+	Clock source type: BUFGCE
+	Clock source region: X4Y8
+	initial rect ((2, 8), (4, 8))
+
+Clock 11: design_1_i/mdm_1/U0/MDM_Core_I1/JTAG_CONTROL_I/Test_Access_Port.BUFG_DRCK/Using_FPGA.Native_0
+	Clock source type: BUFG_CTRL
+	Clock source region: X4Y0
+	initial rect ((2, 0), (4, 8))
+
+Clock 12: design_1_i/mdm_1/U0/MDM_Core_I1/JTAG_CONTROL_I/Test_Access_Port.BUFG_UPDATE/Using_FPGA.Native_0
+	Clock source type: BUFGCE
+	Clock source region: X4Y7
+	initial rect ((2, 7), (4, 8))
+
+Clock 13: design_1_i/axi_ethernet_0/inst/pcs_pma/inst/clock_reset_i/Rx_RiuClk
+	Clock source type: BUFG_DIV
+	Clock source region: X4Y3
+	Clock regions with locked loads: X4Y3 
+	initial rect ((4, 3), (4, 3))
+
+Clock 14: design_1_i/clk_wiz_1/inst/clk_40
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	Clock regions with locked loads: X4Y7 X4Y8 
+	initial rect ((2, 2), (4, 8))
+
+Clock 15: design_1_i/axi_ethernet_0/inst/pcs_pma/inst/clock_reset_i/Tx_SysClk
+	Clock source type: BUFGCE
+	Clock source region: X4Y3
+	initial rect ((2, 3), (4, 6))
+
+Clock 16: design_1_i/mdm_1/U0/Use_E2.BSCAN_I/tck_BUFGCE
+	Clock source type: BUFGCE
+	Clock source region: X4Y0
+	initial rect ((2, 0), (5, 7))
+
+Clock 17: design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_cpll_cal_gtye4.gen_cpll_cal_inst[0].gen_inst_cpll_cal.gtwizard_ultrascale_v1_7_13_gtye4_cpll_cal_inst/gtwizard_ultrascale_v1_7_13_gtye4_cpll_cal_tx_i/txoutclkmon
+	Clock source type: BUFG_GT
+	Clock source region: X0Y1
+	initial rect ((0, 1), (0, 1))
+
+Clock 18: design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_cpll_cal_gtye4.gen_cpll_cal_inst[0].gen_inst_cpll_cal.gtwizard_ultrascale_v1_7_13_gtye4_cpll_cal_inst/gtwizard_ultrascale_v1_7_13_gtye4_cpll_cal_tx_i/txoutclkmon
+	Clock source type: BUFG_GT
+	Clock source region: X0Y0
+	initial rect ((0, 0), (0, 0))
+
+Clock 19: design_1_i/mdm_1/U0/Use_JTAG_BSCAN.BUFG_JTAG_TCK/Use_JTAG_BSCAN.tck_int
+	Clock source type: BUFG_CTRL
+	Clock source region: X4Y0
+	initial rect ((2, 0), (4, 7))
+
+Clock 20: design_1_i/clk_wiz_1/inst/clk_in1_design_1_clk_wiz_1_0
+	Clock source type: BUFGCE
+	Clock source region: X4Y2
+	Clock regions with locked loads: X4Y2 
+	initial rect ((4, 2), (4, 2))
+
+
+
+*****************************
+Clocks With User Constraints:
+*****************************
+No clocks with user constraints found
+
+

@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# updatemem v2025.2 (64-bit)
+# SW Build 6298600 on Thu Nov 13 00:55:04 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Mar  2 14:23:01 2026
+# Process ID         : 1746016
+# Current directory  : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252
+# Command line       : updatemem -mode batch -source /opt/2025.2/Vitis/scripts/updatemem/main.tcl -notrace -tclargs -meminfo /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/design_1_wrapper_01.mmi -data /opt/2025.2/Vitis/data/embeddedsw/lib/microblaze/mb_bootloop.elf -proc design_1_i/microblaze_riscv_0 -bit /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/design_1_wrapper_01.bit -out /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/download.bit -force
+# Log file           : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/updatemem.log
+# Journal file       : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/updatemem.jou
+# Running On         : richardraffanti
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.3 LTS
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265K
+# CPU Frequency      : 3566.498 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 20
+# Host memory        : 66845 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 75435 MB
+# Available Virtual  : 63817 MB
+#-----------------------------------------------------------
+source /opt/2025.2/Vitis/scripts/updatemem/main.tcl -notrace
+Command: update_mem -meminfo /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/design_1_wrapper_01.mmi -data /opt/2025.2/Vitis/data/embeddedsw/lib/microblaze/mb_bootloop.elf -proc design_1_i/microblaze_riscv_0 -bit /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/design_1_wrapper_01.bit -out /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/download.bit -force
+Loading bitfile /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/design_1_wrapper_01.bit
+Loading data files...
+Updating memory content...
+Creating bitstream...
+Bitstream compression saved 146887808 bits.
+Bitstream compression saved 160373408 bits.
+Bitstream compression saved 160259712 bits.
+Writing bitstream /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/TP4_service/_ide/bitstream/download.bit...
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+update_mem completed successfully
+update_mem: Time (s): cpu = 00:00:27 ; elapsed = 00:00:27 . Memory (MB): peak = 1360.691 ; gain = 815.426 ; free physical = 44599 ; free virtual = 60246
+INFO: [Common 17-206] Exiting updatemem at Mon Mar  2 14:23:28 2026...

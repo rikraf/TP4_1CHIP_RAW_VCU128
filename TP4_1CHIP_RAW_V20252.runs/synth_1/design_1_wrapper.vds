@@ -1,0 +1,546 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Mar  2 16:53:38 2026
+# Process ID         : 2095458
+# Current directory  : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1
+# Command line       : vivado -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file           : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/design_1_wrapper.vds
+# Journal file       : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/vivado.jou
+# Running On         : richardraffanti
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.3 LTS
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 265K
+# CPU Frequency      : 2015.036 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 20
+# Host memory        : 66845 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 75435 MB
+# Available Virtual  : 63292 MB
+#-----------------------------------------------------------
+source design_1_wrapper.tcl -notrace
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1271]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {[BD 41-1306]}  -suppress '. The existing rule will be replaced.
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {IP_Flow 19-2162}  -severity {WARNING}  -new_severity {INFO} '. The existing rule will be replaced.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/2025.2/data/ip'.
+WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v' referenced by design 'bd_929b' could not be found.
+WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/sim/bd_929b.v' referenced by design 'bd_929b' could not be found.
+WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/sim/bd_929b.protoinst' referenced by design 'bd_929b' could not be found.
+WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/hw_handoff/design_1_axi_ethernet_0_0.hwh' referenced by design 'bd_929b' could not be found.
+WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/design_1_axi_ethernet_0_0.hwdef' referenced by design 'bd_929b' could not be found.
+Command: read_checkpoint -auto_incremental -incremental /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design_1_wrapper -part xcvu37p-fsvh2892-2L-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcvu37p'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu37p'
+INFO: [Device 21-403] Loading part xcvu37p-fsvh2892-2L-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2095562
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3381.164 ; gain = 289.688 ; free physical = 41864 ; free virtual = 57732
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'IOBUF' [/opt/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566]
+INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [/opt/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_ethernet_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_ethernet_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_ethernet_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_ethernet_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mac_irq' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'clk125_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'clk312_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rst_125_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_logic_reset' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_logic_reset' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_locked' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_locked' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_bsc_rst_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_bsc_rst_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_bs_rst_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_bs_rst_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_rst_dly_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_rst_dly_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_bsc_en_vtc_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_bs_en_vtc_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_bsc_en_vtc_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_bs_en_vtc_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'riu_clk_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'riu_wr_en_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_pll_clk_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_pll_clk_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'tx_rdclk_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'riu_addr_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'riu_wr_data_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'riu_nibble_sel_out' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_btval_1' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_btval_2' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'rx_btval_3' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'phy_rst_n' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'm_axis_rxs_tdata' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'm_axis_rxs_tkeep' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'm_axis_rxs_tlast' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7071] port 'm_axis_rxs_tvalid' of module 'design_1_axi_ethernet_0_0' is unconnected for instance 'axi_ethernet_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+WARNING: [Synth 8-7023] instance 'axi_ethernet_0' of module 'design_1_axi_ethernet_0_0' has 108 connections declared, but only 74 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:510]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_ethernet_0_fifo_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_ethernet_0_fifo_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_ethernet_0_fifo_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_ethernet_0_fifo_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_gpio_0_1' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_gpio_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_gpio_0_1' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_gpio_0_1_stub.v:6]
+WARNING: [Synth 8-7071] port 'gpio_io_t' of module 'design_1_axi_gpio_0_1' is unconnected for instance 'axi_gpio_1' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:624]
+WARNING: [Synth 8-7071] port 'gpio2_io_t' of module 'design_1_axi_gpio_0_1' is unconnected for instance 'axi_gpio_1' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:624]
+WARNING: [Synth 8-7023] instance 'axi_gpio_1' of module 'design_1_axi_gpio_0_1' has 25 connections declared, but only 23 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:624]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_gpio_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_gpio_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_gpio_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'gpio_io_t' of module 'design_1_axi_gpio_0_0' is unconnected for instance 'axi_gpio_cmac' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:648]
+WARNING: [Synth 8-7023] instance 'axi_gpio_cmac' of module 'design_1_axi_gpio_0_0' has 22 connections declared, but only 21 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:648]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_iic_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_iic_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_iic_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_iic_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'iic2intc_irpt' of module 'design_1_axi_iic_0_0' is unconnected for instance 'axi_iic_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:670]
+WARNING: [Synth 8-7071] port 'gpo' of module 'design_1_axi_iic_0_0' is unconnected for instance 'axi_iic_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:670]
+WARNING: [Synth 8-7023] instance 'axi_iic_0' of module 'design_1_axi_iic_0_0' has 27 connections declared, but only 25 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:670]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_timer_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_timer_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_timer_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_timer_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'generateout0' of module 'design_1_axi_timer_0_0' is unconnected for instance 'axi_timer_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:696]
+WARNING: [Synth 8-7071] port 'generateout1' of module 'design_1_axi_timer_0_0' is unconnected for instance 'axi_timer_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:696]
+WARNING: [Synth 8-7071] port 'pwm0' of module 'design_1_axi_timer_0_0' is unconnected for instance 'axi_timer_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:696]
+WARNING: [Synth 8-7023] instance 'axi_timer_0' of module 'design_1_axi_timer_0_0' has 26 connections declared, but only 23 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:696]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_uartlite_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_uartlite_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_uartlite_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_axi_uartlite_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'design_1_axi_uartlite_0_0' is unconnected for instance 'axi_uartlite_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:720]
+WARNING: [Synth 8-7023] instance 'axi_uartlite_0' of module 'design_1_axi_uartlite_0_0' has 22 connections declared, but only 21 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:720]
+INFO: [Synth 8-6157] synthesizing module 'design_1_breakout1_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_breakout1_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_breakout1_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_breakout1_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'do_6' of module 'design_1_breakout1_0_0' is unconnected for instance 'breakout1_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:742]
+WARNING: [Synth 8-7023] instance 'breakout1_0' of module 'design_1_breakout1_0_0' has 22 connections declared, but only 21 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:742]
+INFO: [Synth 8-6157] synthesizing module 'design_1_clk_wiz_1_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_clk_wiz_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_clk_wiz_1_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_clk_wiz_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_cmac_usplus_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_cmac_usplus_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_cmac_usplus_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_cmac_usplus_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'gt_rxrecclkout' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'gt_powergoodout' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'gt_ref_clk_out' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_axis_tvalid' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_axis_tdata' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_axis_tlast' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_axis_tkeep' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_axis_tuser' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_bip8_0' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_bip8_1' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_bip8_2' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_bip8_3' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_bip8_4' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_data_0' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_data_1' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_data_2' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_data_3' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_data_4' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_ena' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_lane0' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_otn_vlmarker' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'rx_preambleout' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'usr_rx_reset' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'gt_rxusrclk2' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_aligned_err' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bad_code' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bad_fcs' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bad_preamble' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bad_sfd' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_0' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_1' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_10' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_11' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_12' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_13' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_14' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_15' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_16' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_17' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_18' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_19' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_2' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_3' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_4' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_5' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_6' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_7' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_8' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_bip_err_9' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_block_lock' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_broadcast' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_fragment' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_framing_err_0' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_framing_err_1' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_framing_err_10' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+WARNING: [Synth 8-7071] port 'stat_rx_framing_err_11' of module 'design_1_cmac_usplus_0_0' is unconnected for instance 'cmac_usplus_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+INFO: [Common 17-14] Message 'Synth 8-7071' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7023] instance 'cmac_usplus_0' of module 'design_1_cmac_usplus_0_0' has 246 connections declared, but only 42 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:773]
+INFO: [Synth 8-6157] synthesizing module 'design_1_mdm_1_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_mdm_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_mdm_1_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_mdm_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_microblaze_riscv_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_microblaze_riscv_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_microblaze_riscv_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_microblaze_riscv_0_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'microblaze_riscv_0' of module 'design_1_microblaze_riscv_0_0' has 72 connections declared, but only 62 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:843]
+INFO: [Synth 8-6157] synthesizing module 'design_1_microblaze_riscv_0_axi_intc_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_microblaze_riscv_0_axi_intc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_microblaze_riscv_0_axi_intc_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_microblaze_riscv_0_axi_intc_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_microblaze_riscv_0_axi_periph_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_microblaze_riscv_0_axi_periph_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_microblaze_riscv_0_axi_periph_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_microblaze_riscv_0_axi_periph_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'microblaze_riscv_0_axi_periph' of module 'design_1_microblaze_riscv_0_axi_periph_0' has 230 connections declared, but only 214 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:932]
+INFO: [Synth 8-6157] synthesizing module 'microblaze_riscv_0_local_memory_imp_1TUIWYR' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:1306]
+INFO: [Synth 8-6157] synthesizing module 'design_1_dlmb_bram_if_cntlr_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_dlmb_bram_if_cntlr_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_dlmb_v10_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_dlmb_v10_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_dlmb_v10_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_dlmb_v10_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'dlmb_v10' of module 'design_1_dlmb_v10_0' has 25 connections declared, but only 24 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:1431]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ilmb_bram_if_cntlr_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ilmb_bram_if_cntlr_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ilmb_v10_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_ilmb_v10_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ilmb_v10_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_ilmb_v10_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'ilmb_v10' of module 'design_1_ilmb_v10_0' has 25 connections declared, but only 24 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:1477]
+INFO: [Synth 8-6157] synthesizing module 'design_1_lmb_bram_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_lmb_bram_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_lmb_bram_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_lmb_bram_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'lmb_bram' of module 'design_1_lmb_bram_0' has 16 connections declared, but only 14 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:1502]
+INFO: [Synth 8-6155] done synthesizing module 'microblaze_riscv_0_local_memory_imp_1TUIWYR' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:1306]
+INFO: [Synth 8-6157] synthesizing module 'design_1_mod0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_mod0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_mod0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_mod0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_rst_clk_wiz_1_100M_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_rst_clk_wiz_1_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_clk_wiz_1_100M_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_rst_clk_wiz_1_100M_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'rst_clk_wiz_1_100M' of module 'design_1_rst_clk_wiz_1_100M_0' has 10 connections declared, but only 8 given [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:1201]
+INFO: [Synth 8-6157] synthesizing module 'design_1_timepix4_command_out_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_timepix4_command_out_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_timepix4_command_out_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_timepix4_command_out_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_timepix4_sc_in_AXI_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_timepix4_sc_in_AXI_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_timepix4_sc_in_AXI_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_timepix4_sc_in_AXI_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_timepix_gpio_AXI_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_timepix_gpio_AXI_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_timepix_gpio_AXI_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_timepix_gpio_AXI_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_util_ds_buf_0_0' [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_util_ds_buf_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_util_ds_buf_0_0' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/.Xil/Vivado-2095458-richardraffanti/realtime/design_1_util_ds_buf_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3483.102 ; gain = 391.625 ; free physical = 41738 ; free virtual = 57607
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3483.102 ; gain = 391.625 ; free physical = 41738 ; free virtual = 57607
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3483.102 ; gain = 391.625 ; free physical = 41738 ; free virtual = 57607
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3494.070 ; gain = 0.000 ; free physical = 41737 ; free virtual = 57603
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/design_1_microblaze_riscv_0_0/design_1_microblaze_riscv_0_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/design_1_microblaze_riscv_0_0/design_1_microblaze_riscv_0_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0/design_1_ilmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_dlmb_v10_0/design_1_dlmb_v10_0/design_1_ilmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/dlmb_v10'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0/design_1_ilmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_ilmb_v10_0/design_1_ilmb_v10_0/design_1_ilmb_v10_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/ilmb_v10'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0/design_1_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0/design_1_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0/design_1_lmb_bram_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/lmb_bram'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_lmb_bram_0/design_1_lmb_bram_0/design_1_lmb_bram_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_local_memory/lmb_bram'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/design_1_microblaze_riscv_0_axi_periph_0/design_1_microblaze_riscv_0_axi_periph_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_axi_periph'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/design_1_microblaze_riscv_0_axi_periph_0/design_1_microblaze_riscv_0_axi_periph_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_axi_periph'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_axi_intc_0/design_1_microblaze_riscv_0_axi_intc_0/design_1_microblaze_riscv_0_axi_intc_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_axi_intc'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_axi_intc_0/design_1_microblaze_riscv_0_axi_intc_0/design_1_microblaze_riscv_0_axi_intc_0_in_context.xdc] for cell 'design_1_i/microblaze_riscv_0_axi_intc'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0/design_1_mdm_1_0_in_context.xdc] for cell 'design_1_i/mdm_1'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_mdm_1_0/design_1_mdm_1_0/design_1_mdm_1_0_in_context.xdc] for cell 'design_1_i/mdm_1'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0_in_context.xdc] for cell 'design_1_i/clk_wiz_1'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0_in_context.xdc] for cell 'design_1_i/clk_wiz_1'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'design_1_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0/design_1_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'design_1_i/rst_clk_wiz_1_100M'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_timer_0_0/design_1_axi_timer_0_0/design_1_axi_timer_0_0_in_context.xdc] for cell 'design_1_i/axi_timer_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_timer_0_0/design_1_axi_timer_0_0/design_1_axi_timer_0_0_in_context.xdc] for cell 'design_1_i/axi_timer_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/design_1_axi_ethernet_0_0/design_1_axi_ethernet_0_0_in_context.xdc] for cell 'design_1_i/axi_ethernet_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/design_1_axi_ethernet_0_0/design_1_axi_ethernet_0_0_in_context.xdc] for cell 'design_1_i/axi_ethernet_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_fifo_0/design_1_axi_ethernet_0_fifo_0/design_1_axi_ethernet_0_fifo_0_in_context.xdc] for cell 'design_1_i/axi_ethernet_0_fifo'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_fifo_0/design_1_axi_ethernet_0_fifo_0/design_1_axi_ethernet_0_fifo_0_in_context.xdc] for cell 'design_1_i/axi_ethernet_0_fifo'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_cmac_usplus_0_0/design_1_cmac_usplus_0_0/design_1_cmac_usplus_0_0_in_context.xdc] for cell 'design_1_i/cmac_usplus_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_cmac_usplus_0_0/design_1_cmac_usplus_0_0/design_1_cmac_usplus_0_0_in_context.xdc] for cell 'design_1_i/cmac_usplus_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_breakout1_0_0/design_1_breakout1_0_0/design_1_breakout1_0_0_in_context.xdc] for cell 'design_1_i/breakout1_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_breakout1_0_0/design_1_breakout1_0_0/design_1_breakout1_0_0_in_context.xdc] for cell 'design_1_i/breakout1_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_in_context.xdc] for cell 'design_1_i/axi_gpio_cmac'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0/design_1_axi_gpio_0_0_in_context.xdc] for cell 'design_1_i/axi_gpio_cmac'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_timepix4_command_out_0_0/design_1_timepix4_command_out_0_0/design_1_timepix4_command_out_0_0_in_context.xdc] for cell 'design_1_i/timepix4_command_out_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_timepix4_command_out_0_0/design_1_timepix4_command_out_0_0/design_1_timepix4_command_out_0_0_in_context.xdc] for cell 'design_1_i/timepix4_command_out_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_timepix_gpio_AXI_0_0/design_1_timepix_gpio_AXI_0_0/design_1_timepix_gpio_AXI_0_0_in_context.xdc] for cell 'design_1_i/timepix_gpio_AXI_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_timepix_gpio_AXI_0_0/design_1_timepix_gpio_AXI_0_0/design_1_timepix_gpio_AXI_0_0_in_context.xdc] for cell 'design_1_i/timepix_gpio_AXI_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_timepix4_sc_in_AXI_0_0/design_1_timepix4_sc_in_AXI_0_0/design_1_timepix4_sc_in_AXI_0_0_in_context.xdc] for cell 'design_1_i/timepix4_sc_in_AXI_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_timepix4_sc_in_AXI_0_0/design_1_timepix4_sc_in_AXI_0_0/design_1_timepix4_sc_in_AXI_0_0_in_context.xdc] for cell 'design_1_i/timepix4_sc_in_AXI_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0/design_1_axi_iic_0_0_in_context.xdc] for cell 'design_1_i/axi_iic_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_iic_0_0/design_1_axi_iic_0_0/design_1_axi_iic_0_0_in_context.xdc] for cell 'design_1_i/axi_iic_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_util_ds_buf_0_0/design_1_util_ds_buf_0_0/design_1_util_ds_buf_0_0_in_context.xdc] for cell 'design_1_i/util_ds_buf_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_util_ds_buf_0_0/design_1_util_ds_buf_0_0/design_1_util_ds_buf_0_0_in_context.xdc] for cell 'design_1_i/util_ds_buf_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_mod0_0/design_1_mod0_0/design_1_mod0_0_in_context.xdc] for cell 'design_1_i/mod0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_mod0_0/design_1_mod0_0/design_1_mod0_0_in_context.xdc] for cell 'design_1_i/mod0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_1/design_1_axi_gpio_0_1/design_1_axi_gpio_0_1_in_context.xdc] for cell 'design_1_i/axi_gpio_1'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_gpio_0_1/design_1_axi_gpio_0_1/design_1_axi_gpio_0_1_in_context.xdc] for cell 'design_1_i/axi_gpio_1'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0_in_context.xdc] for cell 'design_1_i/axi_uartlite_0'
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0/design_1_axi_uartlite_0_0_in_context.xdc] for cell 'design_1_i/axi_uartlite_0'
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/pinout.xdc]
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/pinout.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/pinout.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc]
+WARNING: [Vivado 12-508] No pins matched 'design_1_i/clk_wiz_1/inst/mmcme4_adv_inst/CLKOUT0'. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc:40]
+WARNING: [Vivado 12-508] No pins matched 'design_1_i/clk_wiz_1/inst/mmcme4_adv_inst/CLKOUT0'. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc:41]
+WARNING: [Vivado 12-508] No pins matched 'design_1_i/clk_wiz_1/inst/mmcme4_adv_inst/CLKOUT0'. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc:42]
+WARNING: [Vivado 12-508] No pins matched 'design_1_i/clk_wiz_1/inst/mmcme4_adv_inst/CLKOUT3'. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc:43]
+WARNING: [Vivado 12-508] No pins matched 'design_1_i/cmac_usplus_0/inst/design_1_cmac_usplus_0_0_gt_i/inst/gen_gtwizard_gtye4_top.design_1_cmac_usplus_0_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[8].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST/TXOUTCLK'. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc:45]
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/constrs_1/imports/constraints/timing.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/design_1_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3563.262 ; gain = 0.000 ; free physical = 41726 ; free virtual = 57594
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 3 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3563.297 ; gain = 0.000 ; free physical = 41726 ; free virtual = 57594
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_1_i/microblaze_riscv_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3563.297 ; gain = 471.820 ; free physical = 41750 ; free virtual = 57615
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcvu37p-fsvh2892-2L-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3571.266 ; gain = 479.789 ; free physical = 41750 ; free virtual = 57615
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3571.266 ; gain = 479.789 ; free physical = 41749 ; free virtual = 57615
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3571.266 ; gain = 479.789 ; free physical = 41747 ; free virtual = 57614
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 9024 (col length:94)
+BRAMs: 4032 (col length: RAMB18 288 RAMB36 144)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3571.266 ; gain = 479.789 ; free physical = 41743 ; free virtual = 57616
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 4050.176 ; gain = 958.699 ; free physical = 41316 ; free virtual = 57190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 4051.176 ; gain = 959.699 ; free physical = 41316 ; free virtual = 57190
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 4062.184 ; gain = 970.707 ; free physical = 41308 ; free virtual = 57182
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57029
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------------------------------+----------+
+|      |BlackBox name                            |Instances |
++------+-----------------------------------------+----------+
+|1     |design_1_axi_ethernet_0_0                |         1|
+|2     |design_1_axi_ethernet_0_fifo_0           |         1|
+|3     |design_1_axi_gpio_0_1                    |         1|
+|4     |design_1_axi_gpio_0_0                    |         1|
+|5     |design_1_axi_iic_0_0                     |         1|
+|6     |design_1_axi_timer_0_0                   |         1|
+|7     |design_1_axi_uartlite_0_0                |         1|
+|8     |design_1_breakout1_0_0                   |         1|
+|9     |design_1_clk_wiz_1_0                     |         1|
+|10    |design_1_cmac_usplus_0_0                 |         1|
+|11    |design_1_mdm_1_0                         |         1|
+|12    |design_1_microblaze_riscv_0_0            |         1|
+|13    |design_1_microblaze_riscv_0_axi_intc_0   |         1|
+|14    |design_1_microblaze_riscv_0_axi_periph_0 |         1|
+|15    |design_1_mod0_0                          |         1|
+|16    |design_1_rst_clk_wiz_1_100M_0            |         1|
+|17    |design_1_timepix4_command_out_0_0        |         1|
+|18    |design_1_timepix4_sc_in_AXI_0_0          |         1|
+|19    |design_1_timepix_gpio_AXI_0_0            |         1|
+|20    |design_1_util_ds_buf_0_0                 |         1|
+|21    |design_1_dlmb_bram_if_cntlr_0            |         1|
+|22    |design_1_dlmb_v10_0                      |         1|
+|23    |design_1_ilmb_bram_if_cntlr_0            |         1|
+|24    |design_1_ilmb_v10_0                      |         1|
+|25    |design_1_lmb_bram_0                      |         1|
++------+-----------------------------------------+----------+
+
+Report Cell Usage: 
++------+---------------------------------------+------+
+|      |Cell                                   |Count |
++------+---------------------------------------+------+
+|1     |design_1_axi_ethernet_0                |     1|
+|2     |design_1_axi_ethernet_0_fifo           |     1|
+|3     |design_1_axi_gpio_0                    |     2|
+|5     |design_1_axi_iic_0                     |     1|
+|6     |design_1_axi_timer_0                   |     1|
+|7     |design_1_axi_uartlite_0                |     1|
+|8     |design_1_breakout1_0                   |     1|
+|9     |design_1_clk_wiz_1                     |     1|
+|10    |design_1_cmac_usplus_0                 |     1|
+|11    |design_1_dlmb_bram_if_cntlr            |     1|
+|12    |design_1_dlmb_v10                      |     1|
+|13    |design_1_ilmb_bram_if_cntlr            |     1|
+|14    |design_1_ilmb_v10                      |     1|
+|15    |design_1_lmb_bram                      |     1|
+|16    |design_1_mdm_1                         |     1|
+|17    |design_1_microblaze_riscv_0            |     1|
+|18    |design_1_microblaze_riscv_0_axi_intc   |     1|
+|19    |design_1_microblaze_riscv_0_axi_periph |     1|
+|20    |design_1_mod0                          |     1|
+|21    |design_1_rst_clk_wiz_1_100M            |     1|
+|22    |design_1_timepix4_command_out_0        |     1|
+|23    |design_1_timepix4_sc_in_AXI_0          |     1|
+|24    |design_1_timepix_gpio_AXI_0            |     1|
+|25    |design_1_util_ds_buf_0                 |     1|
+|26    |IBUF                                   |     4|
+|27    |IOBUF                                  |     3|
+|28    |OBUF                                   |     8|
++------+---------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41156 ; free virtual = 57028
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 4247.996 ; gain = 1076.324 ; free physical = 41155 ; free virtual = 57028
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 4247.996 ; gain = 1156.520 ; free physical = 41155 ; free virtual = 57028
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 4247.996 ; gain = 0.000 ; free physical = 41316 ; free virtual = 57188
+INFO: [Netlist 29-17] Analyzing 7 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4247.996 ; gain = 0.000 ; free physical = 41328 ; free virtual = 57200
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 7 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 4 instances
+  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 3 instances
+
+Synth Design complete | Checksum: 2691ff94
+INFO: [Common 17-83] Releasing license: Synthesis
+87 Infos, 151 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:19 . Memory (MB): peak = 4247.996 ; gain = 2582.332 ; free physical = 41328 ; free virtual = 57200
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3289.420; main = 3289.420; forked = 280.117
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4965.387; main = 4220.301; forked = 1081.691
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4247.996 ; gain = 0.000 ; free physical = 41328 ; free virtual = 57200
+INFO: [Common 17-1381] The checkpoint '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Mar  2 16:54:01 2026...
