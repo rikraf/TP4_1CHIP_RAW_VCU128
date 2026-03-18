@@ -34,9 +34,6 @@ set(USER_INCLUDE_DIRECTORIES
 #Example 2: Adding ../../common/helloworld.c will consider the path as relative to this component directory
 #Example 3: Adding ${MY_ENV}/data/helloworld.c are expanded using project-specific environment settings.
 set(USER_COMPILE_SOURCES
-"../TP4_raw/src/iic_phyreset.c"
-"../TP4_raw/src/TP4_main.c"
-"../TP4_raw/src/i2c_access.c"
 )
 
 # -----------------------------------------
@@ -54,7 +51,7 @@ set(USER_COMPILE_WARNINGS_AS_ERRORS )
 set(USER_COMPILE_WARNINGS_CHECK_SYNTAX_ONLY )
 
 # Issue all the mandatory diagnostics listed in the C standard (-pedantic)
-set(USER_COMPILE_WARNINGS_PEDANTIC )
+set(USER_COMPILE_WARNINGS_PEDANTIC "")
 
 # Issue all the mandatory diagnostics, and make all mandatory diagnostics into errors. (-pedantic-errors)
 set(USER_COMPILE_WARNINGS_PEDANTIC_AS_ERRORS )
@@ -86,7 +83,7 @@ set(USER_COMPILE_DEBUG_OTHER_FLAGS )
 # -----------------------------------------
 
 # Verbose (-v)
-set(USER_COMPILE_VERBOSE )
+set(USER_COMPILE_VERBOSE "")
 
 # Support ANSI_PROGRAM (-ansi)
 set(USER_COMPILE_ANSI )
@@ -101,13 +98,13 @@ set(USER_COMPILE_OTHER_FLAGS )
 # Linker options
 # Do not use the standard system startup files when linking.
 # The standard system libraries are used normally, unless -nostdlib or -nodefaultlibs is used. (-nostartfiles)
-set(USER_LINK_NO_START_FILES "")
+set(USER_LINK_NO_START_FILES )
 
 # Do not use the standard system libraries when linking. (-nodefaultlibs)
 set(USER_LINK_NO_DEFAULT_LIBS )
 
 # Do not use the standard system startup files or libraries when linking. (-nostdlib)
-set(USER_LINK_NO_STDLIB "")
+set(USER_LINK_NO_STDLIB )
 
 # Omit all symbol information. (-s)
 set(USER_LINK_OMIT_ALL_SYMBOL_INFO )

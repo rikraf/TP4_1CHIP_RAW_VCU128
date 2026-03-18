@@ -20,19 +20,19 @@
 			"pathMap": [],
 			"targetSetup": {
 				"resetSystem": true,
-				"programDevice": false,
+				"programDevice": true,
 				"partialBitstream": false,
 				"skipRevisionCheck": false,
 				"device": {
 					"plDevice": "Auto Detect",
 					"psDevice": "Auto Detect"
 				},
-				"bitstreamFile": "${workspaceFolder}/TP4_service/_ide/bitstream/design_1_wrapper_01.bit",
+				"bitstreamFile": "${workspaceFolder}/platform_01/hw/design_1_wrapper_03.bit",
 				"downloadElf": [
 					{
 						"core": "microblaze_riscv_0",
 						"resetProcessor": true,
-						"elfFile": "${workspaceFolder}/TP4_service/build/TP4_service.elf",
+						"elfFile": "${workspaceFolder}/TP4_service/build/TP4_raw.elf",
 						"stopAtEntry": false,
 						"isSelfRelocatingApp": false,
 						"relativeAddress": ""
