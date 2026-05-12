@@ -113,7 +113,23 @@ ENTITY design_1_microblaze_riscv_0_0 IS
     Dbg_Trig_Out : IN STD_LOGIC_VECTOR(0 TO 7);
     Dbg_Trig_Ack_Out : OUT STD_LOGIC_VECTOR(0 TO 7);
     Debug_Rst : IN STD_LOGIC;
-    Dbg_Disable : IN STD_LOGIC
+    Dbg_Disable : IN STD_LOGIC;
+    Dbg_AWADDR : IN STD_LOGIC_VECTOR(14 DOWNTO 2);
+    Dbg_AWVALID : IN STD_LOGIC;
+    Dbg_AWREADY : OUT STD_LOGIC;
+    Dbg_WDATA : IN STD_LOGIC_VECTOR(31 DOWNTO 0);
+    Dbg_WVALID : IN STD_LOGIC;
+    Dbg_WREADY : OUT STD_LOGIC;
+    Dbg_BRESP : OUT STD_LOGIC_VECTOR(1 DOWNTO 0);
+    Dbg_BVALID : OUT STD_LOGIC;
+    Dbg_BREADY : IN STD_LOGIC;
+    Dbg_ARADDR : IN STD_LOGIC_VECTOR(14 DOWNTO 2);
+    Dbg_ARVALID : IN STD_LOGIC;
+    Dbg_ARREADY : OUT STD_LOGIC;
+    Dbg_RDATA : OUT STD_LOGIC_VECTOR(31 DOWNTO 0);
+    Dbg_RRESP : OUT STD_LOGIC_VECTOR(1 DOWNTO 0);
+    Dbg_RVALID : OUT STD_LOGIC;
+    Dbg_RREADY : IN STD_LOGIC
   );
 END design_1_microblaze_riscv_0_0;
 
@@ -856,10 +872,23 @@ ARCHITECTURE design_1_microblaze_riscv_0_0_arch OF design_1_microblaze_riscv_0_0
   ATTRIBUTE X_INTERFACE_PARAMETER OF Data_Addr: SIGNAL IS "XIL_INTERFACENAME DLMB, ADDR_WIDTH 32, DATA_WIDTH 32, PROTOCOL STANDARD, HAS_PROT 0, READ_WRITE_MODE READ_WRITE";
   ATTRIBUTE X_INTERFACE_INFO OF Data_Read: SIGNAL IS "xilinx.com:interface:lmb:1.0 DLMB READDBUS";
   ATTRIBUTE X_INTERFACE_INFO OF Data_Write: SIGNAL IS "xilinx.com:interface:lmb:1.0 DLMB WRITEDBUS";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_ARADDR: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG ARADDR";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_ARREADY: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG ARREADY";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_ARVALID: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG ARVALID";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_AWADDR: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG AWADDR";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_AWREADY: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG AWREADY";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_AWVALID: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG AWVALID";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_BREADY: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG BREADY";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_BRESP: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG BRESP";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_BVALID: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG BVALID";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Capture: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG CAPTURE";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Clk: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG CLK";
   ATTRIBUTE X_INTERFACE_MODE OF Dbg_Clk: SIGNAL IS "slave DEBUG";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Disable: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG DISABLE";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_RDATA: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG RDATA";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_RREADY: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG RREADY";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_RRESP: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG RRESP";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_RVALID: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG RVALID";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Reg_En: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG REG_EN";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Shift: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG SHIFT";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_TDI: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG TDI";
@@ -869,6 +898,9 @@ ARCHITECTURE design_1_microblaze_riscv_0_0_arch OF design_1_microblaze_riscv_0_0
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Trig_In: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG TRIG_IN";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Trig_Out: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG TRIG_OUT";
   ATTRIBUTE X_INTERFACE_INFO OF Dbg_Update: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG UPDATE";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_WDATA: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG WDATA";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_WREADY: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG WREADY";
+  ATTRIBUTE X_INTERFACE_INFO OF Dbg_WVALID: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG WVALID";
   ATTRIBUTE X_INTERFACE_INFO OF Debug_Rst: SIGNAL IS "xilinx.com:interface:mbdebug:3.0 DEBUG RST";
   ATTRIBUTE X_INTERFACE_INFO OF ICE: SIGNAL IS "xilinx.com:interface:lmb:1.0 ILMB CE";
   ATTRIBUTE X_INTERFACE_INFO OF IFetch: SIGNAL IS "xilinx.com:interface:lmb:1.0 ILMB READSTROBE";
@@ -938,7 +970,7 @@ BEGIN
       C_PDADDR_SIZE => 32,
       C_INSTANCE => "design_1_microblaze_riscv_0_0",
       C_AVOID_PRIMITIVES => 0,
-      C_OPTIMIZATION => 0,
+      C_OPTIMIZATION => 1,
       C_INTERCONNECT => 2,
       C_BASE_VECTORS => X"0000000000000000",
       C_ARCHID => X"0000000000000001",
@@ -949,7 +981,7 @@ BEGIN
       C_M_AXI_DP_ADDR_WIDTH => 32,
       C_M_AXI_DP_EXCLUSIVE_ACCESS => 0,
       C_USE_AXI_DP_EXT_ADDR => 0,
-      C_M_AXI_D_BUS_EXCEPTION => 1,
+      C_M_AXI_D_BUS_EXCEPTION => 0,
       C_M_AXI_IP_THREAD_ID_WIDTH => 1,
       C_M_AXI_IP_DATA_WIDTH => 32,
       C_M_AXI_IP_ADDR_WIDTH => 32,
@@ -963,20 +995,20 @@ BEGIN
       C_I_LMB_HAS_PROT => 0,
       C_I_AXI => 0,
       C_S_AXI => 0,
-      C_USE_MULDIV => 0,
+      C_USE_MULDIV => 2,
       C_USE_ATOMIC => 0,
       C_USE_FPU => 0,
-      C_USE_COMPRESSION => 0,
+      C_USE_COMPRESSION => 1,
       C_USE_BITMAN => 0,
       C_FSL_LINKS => 0,
       C_USE_EXTENDED_FSL_INSTR => 0,
       C_MMU_PRIVILEGED_INSTR => 0,
       C_FSL_EXCEPTION => 0,
       C_IMPRECISE_EXCEPTIONS => 0,
-      C_MISALIGNED_EXCEPTIONS => 1,
-      C_ILL_INSTR_EXCEPTION => 2,
+      C_MISALIGNED_EXCEPTIONS => 0,
+      C_ILL_INSTR_EXCEPTION => 1,
       C_PMP_ENTRIES => 0,
-      C_PMP_GRANULARITY => 2,
+      C_PMP_GRANULARITY => 3,
       C_PMP_ENHANCEMENTS => 0,
       C_PMP_CFG0 => X"00000000",
       C_PMP_CFG1 => X"00000000",
@@ -1072,7 +1104,7 @@ BEGIN
       C_USE_SSTC => 1,
       C_USE_BRANCH_TARGET_CACHE => 0,
       C_BRANCH_TARGET_CACHE_SIZE => 0,
-      C_PC_WIDTH => 19,
+      C_PC_WIDTH => 20,
       C_DEBUG_ENABLED => 1,
       C_DEBUG_INTERFACE => 0,
       C_DEBUG_NUM_PROGBUF => 2,
@@ -1082,7 +1114,7 @@ BEGIN
       C_DEBUG_EVENT_COUNTERS => 0,
       C_DEBUG_LATENCY_COUNTERS => 0,
       C_DEBUG_COUNTER_WIDTH => 64,
-      C_DEBUG_TRACE_SIZE => 0,
+      C_DEBUG_TRACE_SIZE => 8192,
       C_DEBUG_EXTERNAL_TRACE => 0,
       C_DEBUG_TRACE_ASYNC_RESET => 0,
       C_DEBUG_PROFILE_SIZE => 0,
@@ -1125,7 +1157,7 @@ BEGIN
       C_ICACHE_BASEADDR => X"0000000000000000",
       C_ICACHE_HIGHADDR => X"000000003fffffff",
       C_USE_ICACHE => 0,
-      C_ICACHE_BYTE_SIZE => 8192,
+      C_ICACHE_BYTE_SIZE => 4096,
       C_ICACHE_LINE_LEN => 4,
       C_ICACHE_STREAMS => 0,
       C_ICACHE_VICTIMS => 0,
@@ -1143,7 +1175,7 @@ BEGIN
       C_DCACHE_BASEADDR => X"0000000000000000",
       C_DCACHE_HIGHADDR => X"000000003fffffff",
       C_USE_DCACHE => 0,
-      C_DCACHE_BYTE_SIZE => 8192,
+      C_DCACHE_BYTE_SIZE => 4096,
       C_DCACHE_LINE_LEN => 4,
       C_DCACHE_USE_WRITEBACK => 0,
       C_DCACHE_VICTIMS => 0,
@@ -1251,14 +1283,22 @@ BEGIN
       Dbg_Trace_Ready => '0',
       Debug_Rst => Debug_Rst,
       Dbg_Disable => Dbg_Disable,
-      Dbg_AWADDR => STD_LOGIC_VECTOR(TO_UNSIGNED(0, 13)),
-      Dbg_AWVALID => '0',
-      Dbg_WDATA => STD_LOGIC_VECTOR(TO_UNSIGNED(0, 32)),
-      Dbg_WVALID => '0',
-      Dbg_BREADY => '0',
-      Dbg_ARADDR => STD_LOGIC_VECTOR(TO_UNSIGNED(0, 13)),
-      Dbg_ARVALID => '0',
-      Dbg_RREADY => '0',
+      Dbg_AWADDR => Dbg_AWADDR,
+      Dbg_AWVALID => Dbg_AWVALID,
+      Dbg_AWREADY => Dbg_AWREADY,
+      Dbg_WDATA => Dbg_WDATA,
+      Dbg_WVALID => Dbg_WVALID,
+      Dbg_WREADY => Dbg_WREADY,
+      Dbg_BRESP => Dbg_BRESP,
+      Dbg_BVALID => Dbg_BVALID,
+      Dbg_BREADY => Dbg_BREADY,
+      Dbg_ARADDR => Dbg_ARADDR,
+      Dbg_ARVALID => Dbg_ARVALID,
+      Dbg_ARREADY => Dbg_ARREADY,
+      Dbg_RDATA => Dbg_RDATA,
+      Dbg_RRESP => Dbg_RRESP,
+      Dbg_RVALID => Dbg_RVALID,
+      Dbg_RREADY => Dbg_RREADY,
       DEBUG_ACLK => '0',
       DEBUG_ARESETN => '0',
       M0_AXIS_TREADY => '0',

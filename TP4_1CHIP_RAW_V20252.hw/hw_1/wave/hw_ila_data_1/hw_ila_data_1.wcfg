@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wdb" id="1">
+         <top_modules>
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+   </zoom_setting>
+   <column_width_setting>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wave_markers>
+   </wave_markers>
+   <wvobject type="array" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP[3:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP[3:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TLAST">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TLAST</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXC_TLAST</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TREADY">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TREADY</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXC_TREADY</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TVALID">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TVALID</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXC_TVALID</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TLAST">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TLAST</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXD_TLAST</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TREADY">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TREADY</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXD_TREADY</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TVALID">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TVALID</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_AXI_STR_TXD_TVALID</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_interrupt">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_interrupt</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_interrupt</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_mm2s_prmry_reset_out_n">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_mm2s_prmry_reset_out_n</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_mm2s_prmry_reset_out_n</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="design_1_i/axi_ethernet_0_fifo_s2mm_prmry_reset_out_n">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">design_1_i/axi_ethernet_0_fifo_s2mm_prmry_reset_out_n</obj_property>
+      <obj_property name="ObjectShortName">axi_ethernet_0_fifo_s2mm_prmry_reset_out_n</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+</wave_config>

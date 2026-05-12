@@ -90,6 +90,8 @@ design_1_sv your_instance_name (
   .IIC_0_sda_i(IIC_0_sda_i), // input wire IIC_0_sda_i
   .IIC_0_sda_o(IIC_0_sda_o), // output wire IIC_0_sda_o
   .IIC_0_sda_t(IIC_0_sda_t), // output wire IIC_0_sda_t
+  .rs232_uart_0_rxd(rs232_uart_0_rxd), // input wire rs232_uart_0_rxd
+  .rs232_uart_0_txd(rs232_uart_0_txd), // output wire rs232_uart_0_txd
   .reset_0(reset_0), // input wire reset_0
   .dummy_port_in(dummy_port_in), // input wire dummy_port_in
   .qsfp3_resetl(qsfp3_resetl), // output wire qsfp3_resetl
@@ -122,8 +124,7 @@ design_1_sv your_instance_name (
   .TP4_testpoint_p(TP4_testpoint_p), // input wire TP4_testpoint_p
   .TP4_testpoint_n(TP4_testpoint_n), // input wire TP4_testpoint_n
   .TP4_testpoint_buf(TP4_testpoint_buf), // output wire [0:0] TP4_testpoint_buf
-  .rs232_uart_0_rxd(rs232_uart_0_rxd), // input wire rs232_uart_0_rxd
-  .rs232_uart_0_txd(rs232_uart_0_txd) // output wire rs232_uart_0_txd
+  .led_8bits_tri_o(led_8bits_tri_o) // output wire [7:0] led_8bits_tri_o
 );
 // INST_TAG_END ------  End cut for WRAPPER INSTANTIATION Template  ------
 

@@ -4,7 +4,6 @@
       "boundary_crc": "0xD2C03EE87F5A602B",
       "design_src": "SBD",
       "device": "xcvu37p-fsvh2892-2L-e",
-      "gen_directory": "../../../../../../../../TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0",
       "name": "bd_929b",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "scoped": "true",

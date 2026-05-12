@@ -13,7 +13,7 @@
       <Properties Property="PROGRAM.CFG_PROGRAM" value="1"/>
       <Properties Property="PROGRAM.CHECKSUM" value="0"/>
       <Properties Property="PROGRAM.ERASE" value="1"/>
-      <Properties Property="PROGRAM.FILES" value="$_project_name_.configfiles/TP4_1CHIP_RAW_03a.mcs"/>
+      <Properties Property="PROGRAM.FILES" value="TP4_1CHIP_RAW.mcs"/>
       <Properties Property="PROGRAM.PRM_FILE" value=""/>
       <Properties Property="PROGRAM.UNUSED_PIN_TERMINATION" value="pull-none"/>
       <Properties Property="PROGRAM.VERIFY" value="1"/>
@@ -21,10 +21,387 @@
   </ObjectList>
   <ObjectList object_type="hw_device" gui_info="">
     <Object name="xcvu37p_0" gui_info="">
-      <Properties Property="PROGRAM.HW_BITSTREAM" value=""/>
+      <Properties Property="FULL_PROBES.FILE" value=""/>
+      <Properties Property="PROBES.FILE" value=""/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="design_1_wrapper_out.bit"/>
       <Properties Property="PROGRAM.HW_CFGMEM_PART" value="mt25qu02g-spi-x1_x2_x4"/>
       <Properties Property="SLR.COUNT" value="3"/>
     </Object>
   </ObjectList>
-  <probeset name="hw project" active="false"/>
+  <ObjectList object_type="hw_ila" gui_info="">
+    <Object name="u_ila_0" gui_info="">
+      <Properties Property="CONTROL.TRIGGER_CONDITION" value="AND"/>
+      <Properties Property="CORE_REFRESH_RATE_MS" value="500"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_probe" gui_info="">
+    <Object name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[31:0]" gui_info="Trigger Setup=0"/>
+  </ObjectList>
+  <ObjectList object_type="hw_sysmon" gui_info="">
+    <Object name="SysMon" gui_info="dashboard_1=[TEMPERATURE=-130826;SCAN_RATE=1000;TRACK_TIME=1;]"/>
+  </ObjectList>
+  <probeset name="hw project" active="false">
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe3[31:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[31]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[30]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[29]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[28]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[27]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[26]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[25]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[24]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[23]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[22]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[21]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[20]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[19]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[18]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[17]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[16]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[15]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[14]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[13]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[12]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[11]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[10]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[9]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[8]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[7]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[6]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[5]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[4]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[3]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[2]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[1]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TDATA[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq4&apos;hX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq4&apos;hX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe0[3:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq4&apos;hX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP[3]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP[2]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP[1]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe4[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TLAST"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe5[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TREADY"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe6[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXC_TVALID"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe2[31:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq32&apos;hXXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[31]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[30]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[29]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[28]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[27]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[26]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[25]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[24]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[23]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[22]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[21]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[20]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[19]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[18]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[17]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[16]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[15]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[14]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[13]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[12]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[11]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[10]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[9]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[8]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[7]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[6]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[5]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[4]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[3]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[2]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[1]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TDATA[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq4&apos;hX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq4&apos;hX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe1[3:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq4&apos;hX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP[3]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP[2]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP[1]"/>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe7[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TLAST"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe8[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TREADY"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe9[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_AXI_STR_TXD_TVALID"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe10[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_interrupt"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe11[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe12[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_mm2s_prmry_reset_out_n"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq1&apos;bX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="u_ila_0"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe13[0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq1&apos;bX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="design_1_i/axi_ethernet_0_fifo_s2mm_prmry_reset_out_n"/>
+      </nets>
+    </probe>
+  </probeset>
 </hwsession>

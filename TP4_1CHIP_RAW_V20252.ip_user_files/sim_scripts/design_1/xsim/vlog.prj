@@ -1,5 +1,6 @@
 verilog xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" --include "/opt/2025.2/data/xilinx_vip/include" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" \
 "../../../bd/design_1/ip/design_1_lmb_bram_0/sim/design_1_lmb_bram_0.v" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/sim/bd_4194.v" \
 
 sv xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" --include "/opt/2025.2/data/xilinx_vip/include" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_2/sim/bd_4194_arinsw_0.sv" \
@@ -103,11 +104,13 @@ sv xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" --incl
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_100/sim/bd_4194_m10wn_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_101/sim/bd_4194_m10bn_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_102/sim/bd_4194_m10e_0.sv" \
-
-verilog xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" --include "/opt/2025.2/data/xilinx_vip/include" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" \
-"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/sim/bd_4194.v" \
-
-sv xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" --include "/opt/2025.2/data/xilinx_vip/include" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_103/sim/bd_4194_m11s2a_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_104/sim/bd_4194_m11arn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_105/sim/bd_4194_m11rn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_106/sim/bd_4194_m11awn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_107/sim/bd_4194_m11wn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_108/sim/bd_4194_m11bn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_109/sim/bd_4194_m11e_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/sim/design_1_microblaze_riscv_0_axi_periph_0.sv" \
 
 verilog xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" --include "/opt/2025.2/data/xilinx_vip/include" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" \
@@ -135,7 +138,8 @@ verilog xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" -
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/ip/ip_2/synth/bd_929b_pcs_pma_0_block.v" \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/ip/ip_2/synth/bd_929b_pcs_pma_0.v" \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/ip/ip_9/sim/bd_929b_util_vector_logic_0_0.v" \
-"../../../../../TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v" \
+"/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v" \
+"../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/sim/bd_929b.v" \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/sim/design_1_axi_ethernet_0_0.v" \
 "../../../bd/design_1/ip/design_1_cmac_usplus_0_0/ip_0/sim/gtwizard_ultrascale_v1_7_gtye4_channel.v" \
 "../../../bd/design_1/ip/design_1_cmac_usplus_0_0/ip_0/sim/design_1_cmac_usplus_0_0_gt_gtye4_channel_wrapper.v" \

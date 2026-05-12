@@ -125,6 +125,7 @@ vlog -work blk_mem_gen_v8_4_12  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_RAW_V
 
 vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l microblaze_riscv_v1_0_7 -l xil_defaultlib -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_lite_ipif_v3_0_4 -l axi_intc_v4_1_22 -l mdm_riscv_v1_0_7 -l axi_timer_v2_0_37 -l axi_ethernet_buffer_v2_0_26 -l xbip_utils_v3_0_15 -l mult_gen_v12_0_24 -l tri_mode_ethernet_mac_v9_0_39 -l gig_ethernet_pcs_pma_v17_0_0 -l c_reg_fd_v12_0_11 -l c_shift_ram_v12_0_20 -l xbip_dsp48_wrapper_v3_0_7 -l xbip_pipe_v3_0_11 -l c_addsub_v12_0_21 -l c_counter_binary_v12_0_22 -l util_vector_logic_v2_0_5 -l axi_fifo_mm_s_v4_3_7 -l gtwizard_ultrascale_v1_7_22 -l cmac_usplus_v3_1_24 -l interrupt_control_v3_1_5 -l axi_gpio_v2_0_37 -l axi_iic_v2_1_11 -l axi_uartlite_v2_0_39 \
 "../../../bd/design_1/ip/design_1_lmb_bram_0/sim/design_1_lmb_bram_0.v" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/sim/bd_4194.v" \
 
 vcom -work proc_sys_reset_v5_0_17 -93  -incr \
 "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd" \
@@ -273,9 +274,13 @@ vlog -work xil_defaultlib  -incr "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/s
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_100/sim/bd_4194_m10wn_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_101/sim/bd_4194_m10bn_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_102/sim/bd_4194_m10e_0.sv" \
-
-vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l microblaze_riscv_v1_0_7 -l xil_defaultlib -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_lite_ipif_v3_0_4 -l axi_intc_v4_1_22 -l mdm_riscv_v1_0_7 -l axi_timer_v2_0_37 -l axi_ethernet_buffer_v2_0_26 -l xbip_utils_v3_0_15 -l mult_gen_v12_0_24 -l tri_mode_ethernet_mac_v9_0_39 -l gig_ethernet_pcs_pma_v17_0_0 -l c_reg_fd_v12_0_11 -l c_shift_ram_v12_0_20 -l xbip_dsp48_wrapper_v3_0_7 -l xbip_pipe_v3_0_11 -l c_addsub_v12_0_21 -l c_counter_binary_v12_0_22 -l util_vector_logic_v2_0_5 -l axi_fifo_mm_s_v4_3_7 -l gtwizard_ultrascale_v1_7_22 -l cmac_usplus_v3_1_24 -l interrupt_control_v3_1_5 -l axi_gpio_v2_0_37 -l axi_iic_v2_1_11 -l axi_uartlite_v2_0_39 \
-"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/sim/bd_4194.v" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_103/sim/bd_4194_m11s2a_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_104/sim/bd_4194_m11arn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_105/sim/bd_4194_m11rn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_106/sim/bd_4194_m11awn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_107/sim/bd_4194_m11wn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_108/sim/bd_4194_m11bn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_109/sim/bd_4194_m11e_0.sv" \
 
 vcom -work smartconnect_v1_0 -93  -incr \
 "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/cb42/hdl/sc_ultralite_v1_0_rfs.vhd" \
@@ -417,7 +422,8 @@ vlog -work util_vector_logic_v2_0_5  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_
 
 vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l microblaze_riscv_v1_0_7 -l xil_defaultlib -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_lite_ipif_v3_0_4 -l axi_intc_v4_1_22 -l mdm_riscv_v1_0_7 -l axi_timer_v2_0_37 -l axi_ethernet_buffer_v2_0_26 -l xbip_utils_v3_0_15 -l mult_gen_v12_0_24 -l tri_mode_ethernet_mac_v9_0_39 -l gig_ethernet_pcs_pma_v17_0_0 -l c_reg_fd_v12_0_11 -l c_shift_ram_v12_0_20 -l xbip_dsp48_wrapper_v3_0_7 -l xbip_pipe_v3_0_11 -l c_addsub_v12_0_21 -l c_counter_binary_v12_0_22 -l util_vector_logic_v2_0_5 -l axi_fifo_mm_s_v4_3_7 -l gtwizard_ultrascale_v1_7_22 -l cmac_usplus_v3_1_24 -l interrupt_control_v3_1_5 -l axi_gpio_v2_0_37 -l axi_iic_v2_1_11 -l axi_uartlite_v2_0_39 \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/ip/ip_9/sim/bd_929b_util_vector_logic_0_0.v" \
-"../../../../../TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v" \
+"/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v" \
+"../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/sim/bd_929b.v" \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/sim/design_1_axi_ethernet_0_0.v" \
 
 vcom -work axi_fifo_mm_s_v4_3_7 -93  -incr \
@@ -508,6 +514,9 @@ vcom -work xil_defaultlib -93  -incr \
 
 vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l microblaze_riscv_v1_0_7 -l xil_defaultlib -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_lite_ipif_v3_0_4 -l axi_intc_v4_1_22 -l mdm_riscv_v1_0_7 -l axi_timer_v2_0_37 -l axi_ethernet_buffer_v2_0_26 -l xbip_utils_v3_0_15 -l mult_gen_v12_0_24 -l tri_mode_ethernet_mac_v9_0_39 -l gig_ethernet_pcs_pma_v17_0_0 -l c_reg_fd_v12_0_11 -l c_shift_ram_v12_0_20 -l xbip_dsp48_wrapper_v3_0_7 -l xbip_pipe_v3_0_11 -l c_addsub_v12_0_21 -l c_counter_binary_v12_0_22 -l util_vector_logic_v2_0_5 -l axi_fifo_mm_s_v4_3_7 -l gtwizard_ultrascale_v1_7_22 -l cmac_usplus_v3_1_24 -l interrupt_control_v3_1_5 -l axi_gpio_v2_0_37 -l axi_iic_v2_1_11 -l axi_uartlite_v2_0_39 \
 "../../../bd/design_1/sim/design_1.v" \
+
+vcom -work xil_defaultlib -93  -incr \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_4/sim/design_1_axi_gpio_0_4.vhd" \
 
 vlog -work xil_defaultlib \
 "glbl.v"

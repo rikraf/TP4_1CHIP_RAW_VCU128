@@ -15,6 +15,7 @@
 #include "xaxiethernet.h"
 #include "xil_cache.h"
 #include "netif/xaxiemacif.h"
+#include <xemac_ieee_reg.h>
 #include "xiic_l.h"
 #include "xintc.h"
 #include "xtmrctr.h"
@@ -98,11 +99,19 @@ u32 GPIO_CENT_port2_reg = 0;
 XTmrCtr TimerCounter; /* The instance of the timer counter */
 XIntc  InterruptController;
 
+XAxiEthernet *xaxiemacp;
 
 //u32 loop_count = 0;
 int main ()
 {
 	xil_printf("\n\r****************TP4 service loop********* ***********\n\r");
+	/* Read LED GPIO before anything writes to it.
+	 * After hardware reset (power-on, CPU_RESET): reads 0x00.
+	 * After software reset (jump to 0): retains the value we wrote last time.
+	 * Used to detect cold boot vs warm software reset. */
+	u32 boot_flag = Xil_In32(XPAR_AXI_GPIO_0_BASEADDR);
+
+
 	XTmrCtr *TmrPtr = &TimerCounter;
 	// I don't see where the timer ever gets set up.  Trying to fix that here for Vitis 2025.2
 	//The timer instance pointer
@@ -141,6 +150,12 @@ int main ()
 		0x00, 0x0a, 0x35, 0x00, 0x01, 0x03 };
 	my_netif_ptr = &my_netif;
 	//init_platform();
+	
+	// From Claude: Allow SGMII PHY time to complete auto-negotiation before xemac_add() reads link speed.
+	// Without this, speed is read as 10/100 Mbps on first power-on and the MAC is misconfigured.
+	// After a CPU reset the PHY has already negotiated, which is why reset-workaround works.
+	//xil_printf("Waiting for SGMII PHY auto-negotiation...\r\n");
+	//for (volatile u32 phy_wait = 0; phy_wait < 200000000; phy_wait++);
 
 	lwip_init();
 
@@ -159,29 +174,28 @@ int main ()
 						XPAR_AXI_ETHERNET_0_BASEADDR)) {
 		xil_printf("Error adding N/W interface\n\r");
 		return -1;
+		
 	}
 
-//I added the following to try to detect the power-on startup problem (where the speed is read back as 10Mb/s) and restart the PHY
-//  But it didn't work.
-/*
-	struct xemac_s *xemac = (struct xemac_s *)(my_netif_ptr->state);
-	xaxiemacif_s *xemacs = (xaxiemacif_s *)(xemac->state);
-	XAxiEthernet *xemacp = &xemacs->axi_ethernet;
+	if (boot_flag == 0) {
+		/* Cold boot: xemac_add just switched the DP83867IS from RGMII strap
+		 * mode to SGMII, starting the 625 MHz LVDS clock. The SGMII ISERDES
+		 * needs time to self-align to this clock before xemac_add is called
+		 * again (which resets the AXI Ethernet). Without this delay the second
+		 * xemac_add runs ~1s after the first — not enough. 15s mimics the
+		 * 10-15s SREC bootloader gap that makes MB_DDR_test work. */
+		Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0xFF);
+		xil_printf("Cold boot: waiting 15s for SGMII ISERDES to align...\r\n");
+		sleep(15);
+		xil_printf("Resetting...\r\n");
+		software_reset();
+	}
+	xil_printf("Waiting for copper link...\r\n");
+	sleep(4);
+	xil_printf("Copper link wait done.\r\n");
 
-//eth_link_detect(struct netif *netif)
 
-	u16 speed = XAxiEthernet_GetOperatingSpeed(xemacp);
-	if (speed != 1000)
-		{
-			xil_printf("Speed detected %d Mbs, restarting\n\r", speed);
-			if (!xemac_add(my_netif_ptr, &ipaddr, &netmask,
-								&gw, mac_ethernet_address,
-								XPAR_AXI_ETHERNET_0_BASEADDR)) {
-				xil_printf("Error adding N/W interface\n\r");
-				return -1;
-			}
-		}
-*/
+
 
 	netif_set_default(my_netif_ptr);
 
@@ -741,6 +755,8 @@ int read_response(int cmd, int words)
   do {
     fifo_count = Xil_In32(SC_IN_ADDR+8) & 0x7FF;  // The bottom 11 bits are the count of words
     i++;
+    //From Claude:
+    if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting
     if (i > 0xFFFFFF) return 1;                   // Timeout after trying long enough
   } while (fifo_count < words);                   // If fifo has > 2 words on it, fifo_count=words-2
 
@@ -807,7 +823,9 @@ int check_wresponse(int cmd)
   do {
     fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;  // The LSB is the FIFO Empty flag
     i++;
-    if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
+    //From Claude:
+	if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting    
+	if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
   } while (fifo_empty);
   for (delay=0; delay<800; delay++) {}                  // wait for more data to come in
   i=0;
@@ -815,6 +833,8 @@ int check_wresponse(int cmd)
   do {
     fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;  // The LSB is the FIFO Empty flag
     i++;
+    //From Claude:
+    if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting
     if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
   }
   while (fifo_empty);
@@ -850,12 +870,13 @@ static void send_ok(u16 ser_no)
 }
 static void udp_hk_packet_send(int len)
 {
-	  cmd_pbuf = pbuf_alloc(PBUF_TRANSPORT, len, PBUF_RAM);
-	  memcpy(cmd_pbuf->payload,send_buf,len);
-	  err_t err = udp_send(hk_pcb, cmd_pbuf);
-	  if (err != ERR_OK) xil_printf("Error %d", err);
-	  pbuf_free(cmd_pbuf);
-
+	//debug_eth_fifo();
+	xil_printf("Sending HK packet\n\r");
+	cmd_pbuf = pbuf_alloc(PBUF_TRANSPORT, len, PBUF_RAM);
+	memcpy(cmd_pbuf->payload,send_buf,len);
+	err_t err = udp_send(hk_pcb, cmd_pbuf);
+	if (err != ERR_OK) xil_printf("Error %d", err);
+	pbuf_free(cmd_pbuf);
 }
 void SendHK(void)
 {
@@ -1289,4 +1310,22 @@ void timer_callback()
 	//Clear the interrupt
 	Xil_Out32(XPAR_AXI_TIMER_0_BASEADDR, 0x1d2);
 
+}
+void debug_eth_fifo(void)
+{
+	u8 regs[12] = {0, 4, 0xc, 0x1c, 0x20, 0x24, 0x30, 0x3c, 0x40, 0x48, 0x4c, 0x50};
+	u8 ii;
+	u32 val;
+	for (ii = 0; ii < 12; ii++)
+	{
+		val = Xil_In32(XPAR_XLLFIFO_0_BASEADDR + regs[ii]);
+	xil_printf("FIFOreg %x = %x \n\r", regs[ii], val);
+	}
+}
+static void software_reset(void)
+{
+    Xil_DCacheFlush();
+    Xil_ICacheInvalidate();
+    riscv_disable_interrupts();
+    ((void (*)(void))0x00000000)();
 }

@@ -276,7 +276,8 @@ always @ (posedge clk200) begin
     end
 end
 //Combine SR out with the 64b word from the MUX to make a 320b word
-wire [511:0] big_word =  {shift_reg[7], shift_reg[6], shift_reg[5], shift_reg[4], shift_reg[3], shift_reg[2], shift_reg[1], shift_reg[0]};
+//wire [511:0] big_word =  {shift_reg[7], shift_reg[6], shift_reg[5], shift_reg[4], shift_reg[3], shift_reg[2], shift_reg[1], shift_reg[0]};
+wire [511:0] big_word =  {shift_reg[0], shift_reg[1], shift_reg[2], shift_reg[3], shift_reg[4], shift_reg[5], shift_reg[6], shift_reg[7]};
 
 //A FIFO to store up the big words, 64B by 512
 wire fifo_write;

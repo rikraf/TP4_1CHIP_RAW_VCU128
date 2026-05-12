@@ -154,38 +154,87 @@ drv_info:
     driver: axiethernet
     ip_name: axi_ethernet
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/axiethernet_v5_18
+    examples:
+      xaxiethernet_example_polled.c:
+      - xaxiethernet_example_util.c
+      - xaxiethernet_example.h
+      xaxiethernet_example_intr_fifo.c:
+      - xaxiethernet_example_util.c
+      - xaxiethernet_example.h
   axi_ethernet_0_fifo:
     driver: llfifo
     ip_name: axi_fifo_mm_s
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/llfifo_v6_0
+    examples:
+      xllfifo_interrupt_example.c: []
+      xllfifo_polling_example.c: []
+  axi_gpio_0:
+    driver: gpio
+    ip_name: axi_gpio
+    path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/gpio_v4_12
+    examples:
+      xgpio_example.c: []
+      xgpio_low_level_example.c: []
+      xgpio_tapp_example.c: []
   axi_gpio_1:
     driver: gpio
     ip_name: axi_gpio
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/gpio_v4_12
+    examples:
+      xgpio_example.c: []
+      xgpio_low_level_example.c: []
+      xgpio_tapp_example.c: []
   axi_gpio_cmac:
     driver: gpio
     ip_name: axi_gpio
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/gpio_v4_12
+    examples:
+      xgpio_example.c: []
+      xgpio_low_level_example.c: []
+      xgpio_tapp_example.c: []
   axi_iic_0:
     driver: iic
     ip_name: axi_iic
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/iic_v3_14
+    examples:
+      xiic_low_level_dynamic_eeprom_example.c: []
+      xiic_low_level_eeprom_example.c: []
+      xiic_low_level_tempsensor_example.c: []
+      xiic_selftest_example.c: []
   axi_timer_0:
     driver: tmrctr
     ip_name: axi_timer
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/tmrctr_v4_14
+    examples:
+      xtmrctr_selftest_example.c: []
+      xtmrctr_polled_example.c: []
+      xtmrctr_low_level_example.c: []
+      xtmrctr_intr_example.c: []
+      xtmrctr_fast_intr_example.c: []
+      xtmrctr_intr_64bit_example.c: []
+      xtmrctr_pwm_example.c: []
   axi_uartlite_0:
     driver: uartlite
     ip_name: axi_uartlite
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/uartlite_v3_12
+    examples:
+      xuartlite_low_level_example.c: []
+      xuartlite_polled_example.c: []
+      xuartlite_selftest_example.c: []
   microblaze_riscv_0_axi_intc:
     driver: intc
     ip_name: axi_intc
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/intc_v3_21
+    examples:
+      xintc_example.c: []
+      xintc_low_level_example.c: []
+      xintc_tapp_example.c: []
   microblaze_riscv_0_local_memory_dlmb_bram_if_cntlr:
     driver: bram
     ip_name: lmb_bram_if_cntlr
     path: /opt/2025.2/Vitis/data/embeddedsw/XilinxProcessorIPLib/drivers/bram_v4_13
+    examples:
+      xbram_example.c: []
   timepix4_command_out_0: None
   timepix4_sc_in_AXI_0: None
   timepix_gpio_AXI_0: None

@@ -245,8 +245,8 @@ CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=
 //Path to a program.
 CMAKE_STRIP:FILEPATH=/opt/2025.2/Vitis/gnu/riscv/lin/bin/riscv64-unknown-elf-strip
 
-//No help, variable specified on the command line.
-CMAKE_TOOLCHAIN_FILE:UNINITIALIZED=/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/microblaze_riscv_toolchain.cmake
+//The CMake toolchain file
+CMAKE_TOOLCHAIN_FILE:FILEPATH=/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/microblaze_riscv_toolchain.cmake
 
 //If this value is on, makefiles will be generated without the
 // .SILENT directive, and all commands will be echoed to the console
@@ -403,7 +403,7 @@ lwip220_arp_queueing:STRING=1
 lwip220_arp_table_size:STRING=10
 
 //Turn on lwIP Debug?
-lwip220_debug:BOOL=ON
+lwip220_debug:BOOL=OFF
 
 //Turn on lwIP Debug?
 lwip220_debug_options:BOOL=ON
@@ -476,11 +476,11 @@ lwip220_lwip_dhcp_does_acd_check:BOOL=OFF
 lwip220_lwip_tcpip_core_locking_input:BOOL=OFF
 
 //Size of the heap memory (bytes).
-lwip220_mem_size:STRING=32768
+lwip220_mem_size:STRING=131072
 
 //Number of memp struct pbufs. Set this high if application sends
 // lot of data out of ROM
-lwip220_memp_n_pbuf:STRING=8
+lwip220_memp_n_pbuf:STRING=16
 
 //Number of simultaneously active timeouts
 lwip220_memp_n_sys_timeout:STRING=8
@@ -537,7 +537,7 @@ lwip220_pbuf_link_hlen:STRING=16
 lwip220_pbuf_pool_bufsize:STRING=1700
 
 //Number of buffers in pbuf pool.
-lwip220_pbuf_pool_size:STRING=32
+lwip220_pbuf_pool_size:STRING=256
 
 //Priority of threads in socket mode
 lwip220_socket_mode_thread_prio:STRING=2
@@ -546,13 +546,13 @@ lwip220_socket_mode_thread_prio:STRING=2
 lwip220_stats:BOOL=OFF
 
 //Turn on lwIP statistics?
-lwip220_stats_options:BOOL=OFF
+lwip220_stats_options:BOOL=ON
 
 //Debug sys arch layer
 lwip220_sys_debug:BOOL=OFF
 
 //Is TCP required ?
-lwip220_tcp:BOOL=OFF
+lwip220_tcp:BOOL=ON
 
 //Debug TCP layer
 lwip220_tcp_debug:BOOL=OFF
@@ -641,10 +641,10 @@ proc_compiler:STRING=riscv64-unknown-elf-gcc
 // gcc tries to link the code, which will fail because there is
 // no application involved during libgen.'-O2' can be overwritten
 // by extra compile flags.
-proc_compiler_flags:STRING=  -march=rv32i_zicsr_zifencei -mabi=ilp32 -DSDT;-c
+proc_compiler_flags:STRING=  -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT;-c
 
 //Extra Compiler Flags used in BSP and library generation
-proc_extra_compiler_flags:STRING=-O0 -g -ffunction-sections -fdata-sections -Wall -Wextra -fno-tree-loop-distribute-patterns
+proc_extra_compiler_flags:STRING= -O2 -g -ffunction-sections -fdata-sections -Wall -Wextra -fno-tree-loop-distribute-patterns
 
 //Enable fixed link for GEM SGMII at 1Gbps
 sgmii_fixed_link:STRING=0

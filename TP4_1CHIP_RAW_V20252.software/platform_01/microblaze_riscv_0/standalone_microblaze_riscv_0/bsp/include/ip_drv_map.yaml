@@ -4,6 +4,9 @@ axi_ethernet_0:
 axi_ethernet_0_fifo:
 - axi_fifo_mm_s
 - llfifo
+axi_gpio_0:
+- axi_gpio
+- gpio
 axi_gpio_1:
 - axi_gpio
 - gpio

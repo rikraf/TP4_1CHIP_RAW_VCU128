@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Mon Mar  2 13:51:27 2026
+//Date        : Mon May 11 17:40:25 2026
 //Host        : richardraffanti running 64-bit Ubuntu 24.04.3 LTS
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -10,7 +10,7 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=41,numReposBlks=40,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=5,numPkgbdBlks=0,bdsource=USER,da_aeth_cnt=1,da_axi4_cnt=10,da_board_cnt=8,da_cmac_usplus_cnt=1,da_microblaze_riscv_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
+(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=42,numReposBlks=41,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=5,numPkgbdBlks=0,bdsource=USER,da_aeth_cnt=1,da_axi4_cnt=14,da_board_cnt=11,da_cmac_usplus_cnt=1,da_microblaze_riscv_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
 module design_1
    (CLK_IN1_D_0_clk_n,
     CLK_IN1_D_0_clk_p,
@@ -43,6 +43,7 @@ module design_1
     gt_serial_port_0_grx_p,
     gt_serial_port_0_gtx_n,
     gt_serial_port_0_gtx_p,
+    led_8bits_tri_o,
     mdio_mdc_mdc,
     mdio_mdc_mdio_i,
     mdio_mdc_mdio_o,
@@ -101,6 +102,7 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:interface:gt:1.0 gt_serial_port_0 GRX_P" *) input [3:0]gt_serial_port_0_grx_p;
   (* X_INTERFACE_INFO = "xilinx.com:interface:gt:1.0 gt_serial_port_0 GTX_N" *) output [3:0]gt_serial_port_0_gtx_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:gt:1.0 gt_serial_port_0 GTX_P" *) output [3:0]gt_serial_port_0_gtx_p;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 led_8bits TRI_O" *) (* X_INTERFACE_MODE = "Master" *) output [7:0]led_8bits_tri_o;
   (* X_INTERFACE_INFO = "xilinx.com:interface:mdio:1.0 mdio_mdc MDC" *) (* X_INTERFACE_MODE = "Master" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME mdio_mdc, CAN_DEBUG false" *) output mdio_mdc_mdc;
   (* X_INTERFACE_INFO = "xilinx.com:interface:mdio:1.0 mdio_mdc MDIO_I" *) input mdio_mdc_mdio_i;
   (* X_INTERFACE_INFO = "xilinx.com:interface:mdio:1.0 mdio_mdc MDIO_O" *) output mdio_mdc_mdio_o;
@@ -153,20 +155,20 @@ module design_1
   wire [0:0]TP4_testpoint_buf;
   wire TP4_testpoint_n;
   wire TP4_testpoint_p;
-  wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXC_TDATA;
-  wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP;
-  wire axi_ethernet_0_fifo_AXI_STR_TXC_TLAST;
-  wire axi_ethernet_0_fifo_AXI_STR_TXC_TREADY;
-  wire axi_ethernet_0_fifo_AXI_STR_TXC_TVALID;
-  wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXD_TDATA;
-  wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP;
-  wire axi_ethernet_0_fifo_AXI_STR_TXD_TLAST;
-  wire axi_ethernet_0_fifo_AXI_STR_TXD_TREADY;
-  wire axi_ethernet_0_fifo_AXI_STR_TXD_TVALID;
-  wire axi_ethernet_0_fifo_interrupt;
-  wire axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n;
-  wire axi_ethernet_0_fifo_mm2s_prmry_reset_out_n;
-  wire axi_ethernet_0_fifo_s2mm_prmry_reset_out_n;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXC_TDATA;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXC_TLAST;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXC_TREADY;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXC_TVALID;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXD_TDATA;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXD_TLAST;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXD_TREADY;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXD_TVALID;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_interrupt;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_mm2s_prmry_reset_out_n;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_s2mm_prmry_reset_out_n;
   wire axi_ethernet_0_interrupt;
   wire [31:0]axi_ethernet_0_m_axis_rxd_TDATA;
   wire [3:0]axi_ethernet_0_m_axis_rxd_TKEEP;
@@ -223,6 +225,7 @@ module design_1
   wire [0:0]ilslice_3_Dout;
   wire [0:0]ilslice_8a_Dout;
   wire [0:0]ilslice_9a_Dout;
+  wire [7:0]led_8bits_tri_o;
   wire mdio_mdc_mdc;
   wire mdio_mdc_mdio_i;
   wire mdio_mdc_mdio_o;
@@ -424,6 +427,23 @@ module design_1
   wire microblaze_riscv_0_axi_periph_M10_AXI_WREADY;
   wire [3:0]microblaze_riscv_0_axi_periph_M10_AXI_WSTRB;
   wire microblaze_riscv_0_axi_periph_M10_AXI_WVALID;
+  wire [8:0]microblaze_riscv_0_axi_periph_M11_AXI_ARADDR;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_ARREADY;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_ARVALID;
+  wire [8:0]microblaze_riscv_0_axi_periph_M11_AXI_AWADDR;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_AWREADY;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_AWVALID;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_BREADY;
+  wire [1:0]microblaze_riscv_0_axi_periph_M11_AXI_BRESP;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_BVALID;
+  wire [31:0]microblaze_riscv_0_axi_periph_M11_AXI_RDATA;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_RREADY;
+  wire [1:0]microblaze_riscv_0_axi_periph_M11_AXI_RRESP;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_RVALID;
+  wire [31:0]microblaze_riscv_0_axi_periph_M11_AXI_WDATA;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_WREADY;
+  wire [3:0]microblaze_riscv_0_axi_periph_M11_AXI_WSTRB;
+  wire microblaze_riscv_0_axi_periph_M11_AXI_WVALID;
   wire microblaze_riscv_0_debug_CAPTURE;
   wire microblaze_riscv_0_debug_CLK;
   wire microblaze_riscv_0_debug_DISABLE;
@@ -621,6 +641,27 @@ module design_1
         .s_axi_wready(microblaze_riscv_0_axi_periph_M03_AXI_WREADY),
         .s_axi_wstrb(microblaze_riscv_0_axi_periph_M03_AXI_WSTRB),
         .s_axi_wvalid(microblaze_riscv_0_axi_periph_M03_AXI_WVALID));
+  design_1_axi_gpio_0_4 axi_gpio_0
+       (.gpio_io_o(led_8bits_tri_o),
+        .s_axi_aclk(microblaze_riscv_0_Clk),
+        .s_axi_araddr(microblaze_riscv_0_axi_periph_M11_AXI_ARADDR),
+        .s_axi_aresetn(rst_clk_wiz_1_100M_peripheral_aresetn),
+        .s_axi_arready(microblaze_riscv_0_axi_periph_M11_AXI_ARREADY),
+        .s_axi_arvalid(microblaze_riscv_0_axi_periph_M11_AXI_ARVALID),
+        .s_axi_awaddr(microblaze_riscv_0_axi_periph_M11_AXI_AWADDR),
+        .s_axi_awready(microblaze_riscv_0_axi_periph_M11_AXI_AWREADY),
+        .s_axi_awvalid(microblaze_riscv_0_axi_periph_M11_AXI_AWVALID),
+        .s_axi_bready(microblaze_riscv_0_axi_periph_M11_AXI_BREADY),
+        .s_axi_bresp(microblaze_riscv_0_axi_periph_M11_AXI_BRESP),
+        .s_axi_bvalid(microblaze_riscv_0_axi_periph_M11_AXI_BVALID),
+        .s_axi_rdata(microblaze_riscv_0_axi_periph_M11_AXI_RDATA),
+        .s_axi_rready(microblaze_riscv_0_axi_periph_M11_AXI_RREADY),
+        .s_axi_rresp(microblaze_riscv_0_axi_periph_M11_AXI_RRESP),
+        .s_axi_rvalid(microblaze_riscv_0_axi_periph_M11_AXI_RVALID),
+        .s_axi_wdata(microblaze_riscv_0_axi_periph_M11_AXI_WDATA),
+        .s_axi_wready(microblaze_riscv_0_axi_periph_M11_AXI_WREADY),
+        .s_axi_wstrb(microblaze_riscv_0_axi_periph_M11_AXI_WSTRB),
+        .s_axi_wvalid(microblaze_riscv_0_axi_periph_M11_AXI_WVALID));
   design_1_axi_gpio_0_1 axi_gpio_1
        (.gpio2_io_i({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .gpio2_io_o(axi_gpio_1_gpio2_io_o),
@@ -851,9 +892,15 @@ module design_1
         .Data_Addr(microblaze_riscv_0_dlmb_1_ABUS),
         .Data_Read(microblaze_riscv_0_dlmb_1_READDBUS),
         .Data_Write(microblaze_riscv_0_dlmb_1_WRITEDBUS),
+        .Dbg_ARADDR({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Dbg_ARVALID(1'b0),
+        .Dbg_AWADDR({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Dbg_AWVALID(1'b0),
+        .Dbg_BREADY(1'b0),
         .Dbg_Capture(microblaze_riscv_0_debug_CAPTURE),
         .Dbg_Clk(microblaze_riscv_0_debug_CLK),
         .Dbg_Disable(microblaze_riscv_0_debug_DISABLE),
+        .Dbg_RREADY(1'b0),
         .Dbg_Reg_En(microblaze_riscv_0_debug_REG_EN),
         .Dbg_Shift(microblaze_riscv_0_debug_SHIFT),
         .Dbg_TDI(microblaze_riscv_0_debug_TDI),
@@ -861,6 +908,8 @@ module design_1
         .Dbg_Trig_Ack_In({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .Dbg_Trig_Out({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .Dbg_Update(microblaze_riscv_0_debug_UPDATE),
+        .Dbg_WDATA({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .Dbg_WVALID(1'b0),
         .Debug_Rst(microblaze_riscv_0_debug_RST),
         .ICE(microblaze_riscv_0_ilmb_1_CE),
         .IFetch(microblaze_riscv_0_ilmb_1_READSTROBE),
@@ -1115,6 +1164,23 @@ module design_1
         .M10_AXI_wready(microblaze_riscv_0_axi_periph_M10_AXI_WREADY),
         .M10_AXI_wstrb(microblaze_riscv_0_axi_periph_M10_AXI_WSTRB),
         .M10_AXI_wvalid(microblaze_riscv_0_axi_periph_M10_AXI_WVALID),
+        .M11_AXI_araddr(microblaze_riscv_0_axi_periph_M11_AXI_ARADDR),
+        .M11_AXI_arready(microblaze_riscv_0_axi_periph_M11_AXI_ARREADY),
+        .M11_AXI_arvalid(microblaze_riscv_0_axi_periph_M11_AXI_ARVALID),
+        .M11_AXI_awaddr(microblaze_riscv_0_axi_periph_M11_AXI_AWADDR),
+        .M11_AXI_awready(microblaze_riscv_0_axi_periph_M11_AXI_AWREADY),
+        .M11_AXI_awvalid(microblaze_riscv_0_axi_periph_M11_AXI_AWVALID),
+        .M11_AXI_bready(microblaze_riscv_0_axi_periph_M11_AXI_BREADY),
+        .M11_AXI_bresp(microblaze_riscv_0_axi_periph_M11_AXI_BRESP),
+        .M11_AXI_bvalid(microblaze_riscv_0_axi_periph_M11_AXI_BVALID),
+        .M11_AXI_rdata(microblaze_riscv_0_axi_periph_M11_AXI_RDATA),
+        .M11_AXI_rready(microblaze_riscv_0_axi_periph_M11_AXI_RREADY),
+        .M11_AXI_rresp(microblaze_riscv_0_axi_periph_M11_AXI_RRESP),
+        .M11_AXI_rvalid(microblaze_riscv_0_axi_periph_M11_AXI_RVALID),
+        .M11_AXI_wdata(microblaze_riscv_0_axi_periph_M11_AXI_WDATA),
+        .M11_AXI_wready(microblaze_riscv_0_axi_periph_M11_AXI_WREADY),
+        .M11_AXI_wstrb(microblaze_riscv_0_axi_periph_M11_AXI_WSTRB),
+        .M11_AXI_wvalid(microblaze_riscv_0_axi_periph_M11_AXI_WVALID),
         .S00_AXI_araddr(microblaze_riscv_0_axi_dp_ARADDR),
         .S00_AXI_arprot(microblaze_riscv_0_axi_dp_ARPROT),
         .S00_AXI_arready(microblaze_riscv_0_axi_dp_ARREADY),

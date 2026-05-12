@@ -183,3 +183,6 @@ int Prog_Offset_LUT(u16 col, u16* val);
 void recv_callback(void *arg, struct udp_pcb *tpcb, struct pbuf *p, struct ip4_addr *addr, u16_t port);
 
 void timer_callback();
+
+void debug_eth_fifo(void);
+static void software_reset(void);

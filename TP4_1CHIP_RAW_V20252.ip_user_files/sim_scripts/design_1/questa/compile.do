@@ -122,6 +122,7 @@ vlog -work blk_mem_gen_v8_4_12 -64 -incr -mfcu  "+incdir+../../../../TP4_1CHIP_R
 
 vlog -work xil_defaultlib -64 -incr -mfcu  "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" \
 "../../../bd/design_1/ip/design_1_lmb_bram_0/sim/design_1_lmb_bram_0.v" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/sim/bd_4194.v" \
 
 vcom -work proc_sys_reset_v5_0_17 -64 -93  \
 "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd" \
@@ -270,9 +271,13 @@ vlog -work xil_defaultlib -64 -incr -mfcu  -sv -L smartconnect_v1_0 -L axi_vip_v
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_100/sim/bd_4194_m10wn_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_101/sim/bd_4194_m10bn_0.sv" \
 "../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_102/sim/bd_4194_m10e_0.sv" \
-
-vlog -work xil_defaultlib -64 -incr -mfcu  "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" \
-"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/sim/bd_4194.v" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_103/sim/bd_4194_m11s2a_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_104/sim/bd_4194_m11arn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_105/sim/bd_4194_m11rn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_106/sim/bd_4194_m11awn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_107/sim/bd_4194_m11wn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_108/sim/bd_4194_m11bn_0.sv" \
+"../../../bd/design_1/ip/design_1_microblaze_riscv_0_axi_periph_0/bd_0/ip/ip_109/sim/bd_4194_m11e_0.sv" \
 
 vcom -work smartconnect_v1_0 -64 -93  \
 "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/cb42/hdl/sc_ultralite_v1_0_rfs.vhd" \
@@ -414,7 +419,8 @@ vlog -work util_vector_logic_v2_0_5 -64 -incr -mfcu  "+incdir+../../../../TP4_1C
 
 vlog -work xil_defaultlib -64 -incr -mfcu  "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/ip/ip_9/sim/bd_929b_util_vector_logic_0_0.v" \
-"../../../../../TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v" \
+"/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/bd_929b.v" \
+"../../../bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/sim/bd_929b.v" \
 "../../../bd/design_1/ip/design_1_axi_ethernet_0_0/sim/design_1_axi_ethernet_0_0.v" \
 
 vcom -work axi_fifo_mm_s_v4_3_7 -64 -93  \
@@ -505,6 +511,9 @@ vcom -work xil_defaultlib -64 -93  \
 
 vlog -work xil_defaultlib -64 -incr -mfcu  "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" \
 "../../../bd/design_1/sim/design_1.v" \
+
+vcom -work xil_defaultlib -64 -93  \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_4/sim/design_1_axi_gpio_0_4.vhd" \
 
 vlog -work xil_defaultlib \
 "glbl.v"
