@@ -23,7 +23,7 @@
     <Object name="xcvu37p_0" gui_info="">
       <Properties Property="FULL_PROBES.FILE" value=""/>
       <Properties Property="PROBES.FILE" value=""/>
-      <Properties Property="PROGRAM.HW_BITSTREAM" value="design_1_wrapper_out.bit"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="/opt/2025.2/data/xicom/cfgmem/bitfile/spi_xcvu37p_pullnone.bit"/>
       <Properties Property="PROGRAM.HW_CFGMEM_PART" value="mt25qu02g-spi-x1_x2_x4"/>
       <Properties Property="SLR.COUNT" value="3"/>
     </Object>

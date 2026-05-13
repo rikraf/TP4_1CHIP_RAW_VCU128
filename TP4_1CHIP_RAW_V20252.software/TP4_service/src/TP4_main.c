@@ -185,8 +185,8 @@ int main ()
 		 * xemac_add runs ~1s after the first — not enough. 15s mimics the
 		 * 10-15s SREC bootloader gap that makes MB_DDR_test work. */
 		Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0xFF);
-		xil_printf("Cold boot: waiting 15s for SGMII ISERDES to align...\r\n");
-		sleep(15);
+		xil_printf("Cold boot: waiting 30s for SGMII ISERDES to align...\r\n");
+		sleep(30);
 		xil_printf("Resetting...\r\n");
 		software_reset();
 	}
