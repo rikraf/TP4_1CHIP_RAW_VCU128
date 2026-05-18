@@ -1,0 +1,171 @@
+/*
+
+AMD Vivado v2025.2 (64-bit) [Major: 2025, Minor: 2]
+SW Build: 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+
+Process ID (PID): 3673
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Mon May 18 10:36:38 PDT 2026
+Time zone: 	Pacific Standard Time (America/Los_Angeles)
+
+OS: Ubuntu
+OS Version: 6.17.0-1020-oem
+OS Architecture: amd64
+Available processors (cores): 20
+LSB Release Description: DISTRIB_ID=Ubuntu
+
+Display: 0
+Screen size: 1920x1080
+Local screen bounds: x = 66, y = 32, width = 1854, height = 1048
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Open Sans,name=Open Sans,style=plain,size=13
+Scale size: 13
+OS font scaling: 100%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.5 64-bit
+
+Java home: 	/opt/2025.2/tps/lnx64/jre21.0.5_11
+Java executable: 	/opt/2025.2/tps/lnx64/jre21.0.5_11/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	richardraffanti
+User home directory: /home/richardraffanti
+User working directory: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/2025.2
+HDI_APPROOT: /opt/2025.2/Vivado
+RDI_DATADIR: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/:/opt/2025.2/data
+RDI_BINDIR: /opt/2025.2/Vivado/bin
+
+Vivado preferences file: /home/richardraffanti/.Xilinx/Vivado/2025.2/newvivado.xml
+Vivado preferences directory: /home/richardraffanti/.Xilinx/Vivado/2025.2/
+Vivado layouts directory: /home/richardraffanti/.Xilinx/Vivado/2025.2/data/layouts
+PlanAhead jar file: 	/opt/2025.2/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/vivado.log
+Vivado journal file: 	/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-3673-richardraffanti
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+GNOME_SHELL_SESSION_MODE: ubuntu
+RDI_APPROOT: /opt/2025.2/Vivado
+RDI_BASEROOT: /opt/2025.2
+RDI_BINROOT: /opt/2025.2/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/opt/2025.2/data
+RDI_INSTALLROOT: /opt
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.5_11
+RDI_LIBDIR: /opt/2025.2/Vivado/lib/lnx64.o/Ubuntu/24:/opt/2025.2/Vivado/lib/lnx64.o/Ubuntu:/opt/2025.2/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /opt/2025.2/Vitis/bin
+RDI_PROG: /opt/2025.2/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252:richardraffanti_1779125788_3583
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /opt/2025.2/Vivado/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+XILINX_DSP: 
+XILINX_HLS: /opt/2025.2/Vitis
+XILINX_PLANAHEAD: /opt/2025.2/Vivado
+XILINX_SDK: /opt/2025.2/Vitis
+XILINX_VITIS: /opt/2025.2/Vitis
+XILINX_VIVADO: /opt/2025.2/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 1,906 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,916 MB. GUI used memory: 63 MB. Current time: 5/18/26, 10:36:39 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:37:11 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:37:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:38:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:39:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:39:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:40:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:41:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:41:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:42:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:43:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,890 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:43:52 AM PDT
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // am (RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, Custom Commands)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // am (RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, Custom Commands)
+selectMenuItem(PAResourceCommand.PACommandNames_LAUNCH_VITIS_IDE, "Launch Vitis IDE"); // ap (PAResourceCommand.PACommandNames_LAUNCH_VITIS_IDE, launch_vitis_ide_menu)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+// Run Command: PAResourceCommand.PACommandNames_LAUNCH_VITIS_IDE
+dismissDialog("Launch Vitis IDE"); // bk (Launch Vitis IDE Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:44:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:45:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:45:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:46:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:47:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:47:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:48:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:49:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:49:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:50:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:51:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:51:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:52:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:53:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:53:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:54:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:55:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:55:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:56:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:57:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:57:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:58:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:59:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 10:59:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:00:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:01:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:01:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:02:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:03:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 63 MB. Current time: 5/18/26, 11:03:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:04:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:05:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:05:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:06:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:07:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:07:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:08:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 63 MB. Current time: 5/18/26, 11:09:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:09:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:10:32 AM PDT
+// [GUI Memory]: 66 MB (+66992kb) [00:34:29]
+// [Engine Memory]: 1,896 MB (+1836997kb) [00:34:29]
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:11:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:11:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:12:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 63 MB. Current time: 5/18/26, 11:13:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:13:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:14:32 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:15:12 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 62 MB. Current time: 5/18/26, 11:15:52 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,896 MB. GUI used memory: 63 MB. Current time: 5/18/26, 11:16:32 AM PDT

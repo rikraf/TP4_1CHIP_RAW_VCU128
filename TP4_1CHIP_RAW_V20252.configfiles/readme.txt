@@ -6,6 +6,7 @@ My file naming scheme is that the number goes with the gateware (Vivado) compile
 05b: Added the fixes suggested by Claude for the startup and unreliable 1GbE problems
 06a: Added more fixes suggested by Claude, and expanded BRAM to 1024kB
 07a: Fixed the startup problem.  In the hardware, added a GPIO port (for LEDs).  One bit of the port is used as a flag to indicate a first power-on boot.  The software reads the bit to do a software reset the first time through, thus starting up the 1GbE successfully.
-07b: Increased LWIP buffer sizes:mem_size from 32k to 128k, pbuf_pool_size from 32 to 256
+07b: Increased LWIP buffer sizes:mem_size from 32k to 128k, pbuf_pool_size from 32 to 256; increased first boot wait from 15 to 30 seconds
+07c: Fixed BUG in open shutter command which messed up subsequent ASIC responses
 
 

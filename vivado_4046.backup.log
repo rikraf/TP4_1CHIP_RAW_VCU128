@@ -3,8 +3,8 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Tue May  5 09:20:01 2026
-# Process ID         : 7041
+# Start of session at: Wed May 13 10:31:27 2026
+# Process ID         : 4046
 # Current directory  : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252
 # Command line       : vivado
 # Log file           : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/vivado.log
@@ -19,7 +19,7 @@
 # Host memory        : 66845 MB
 # Swap memory        : 8589 MB
 # Total Virtual      : 75435 MB
-# Available Virtual  : 71266 MB
+# Available Virtual  : 74032 MB
 #-----------------------------------------------------------
 start_gui
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:ac701:part0:1.4 available at /opt/2025.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/ac701/1.4/board.xml as part xc7a200tfbg676-2 specified in board_part file is either invalid or not available
@@ -92,6 +92,57 @@ WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 avail
 INFO: [Vivado 12-8231] Launching Vitis
 INFO: [Vivado 12-417] Running vitis
 INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \
+          -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \
+          -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \
+          -proc design_1_i/microblaze_riscv_0 \
+          -out design_1_wrapper_out.bit -force
+WARNING: [Common 17-259] Unknown Tcl command 'updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -proc design_1_i/microblaze_riscv_0 -out design_1_wrapper_out.bit -force' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+****** updatemem v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed May 13 10:58:08 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /opt/2025.2/Vivado/scripts/updatemem/main.tcl -notrace
+Command: update_mem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -proc design_1_i/microblaze_riscv_0 -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -out design_1_wrapper_out.bit -force
+Loading bitfile ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit
+Loading data files...
+Updating memory content...
+Creating bitstream...
+Bitstream compression saved 123457120 bits.
+Bitstream compression saved 163286464 bits.
+Bitstream compression saved 157035552 bits.
+Writing bitstream design_1_wrapper_out.bit...
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+update_mem completed successfully
+update_mem: Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1396.996 ; gain = 851.738 ; free physical = 55343 ; free virtual = 67260
+INFO: [Common 17-206] Exiting updatemem at Wed May 13 10:58:46 2026...
+write_cfgmem -format MCS -size 2048 -interface SPIx4 \
+             -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} \
+             -force TP4_1CHIP_RAW.mcs
+Command: write_cfgmem -format MCS -size 2048 -interface SPIx4 -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} -force TP4_1CHIP_RAW.mcs
+Creating config memory files...
+Creating bitstream load up from address 0x00000000
+Loading bitfile ./design_1_wrapper_out.bit
+Writing file ./TP4_1CHIP_RAW.mcs
+Writing log file ./TP4_1CHIP_RAW.prm
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               2048M
+Start Address      0x00000000
+End Address        0x7FFFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x01C263DB    May 13 10:58:46 2026    ./design_1_wrapper_out.bit
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_cfgmem completed successfully
 open_project /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.xpr
 Scanning sources...
 Finished scanning sources
@@ -170,7 +221,140 @@ WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4
 WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/sim/bd_929b.protoinst' referenced by design 'bd_929b' could not be found.
 WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/hw_handoff/design_1_axi_ethernet_0_0.hwh' referenced by design 'bd_929b' could not be found.
 WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/design_1_axi_ethernet_0_0.hwdef' referenced by design 'bd_929b' could not be found.
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2025.2
+  **** Build date : Oct 28 2025 at 16:07:00
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2025.2.0
+  ****** Build date   : Nov 13 2025-15:16:52
+    **** Build number : 2025.2.1763075812
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/design_1_wrapper_out.bit} [get_hw_devices xcvu37p_0]
+current_hw_device [get_hw_devices xcvu37p_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xcvu37p_0] 0]
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+create_hw_cfgmem -hw_device [get_hw_devices xcvu37p_0] -mem_dev [lindex [get_cfgmem_parts {mt25qu02g-spi-x1_x2_x4}] 0]
 update_compile_order -fileset sources_1
+set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+startgroup 
+create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 11013.953 ; gain = 0.000 ; free physical = 55218 ; free virtual = 67509
+INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
+program_hw_cfgmem -hw_cfgmem [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+Mfg ID : 20   Memory Type : bb   Memory Capacity : 22   Device ID 1 : 0   Device ID 2 : 0
+Performing Erase Operation...
+Erase Operation successful.
+Performing Program and Verify Operations...
+Program/Verify Operation successful.
+INFO: [Labtoolstcl 44-377] Flash programming completed successfully
+program_hw_cfgmem: Time (s): cpu = 00:00:10 ; elapsed = 00:11:37 . Memory (MB): peak = 11013.953 ; gain = 0.000 ; free physical = 55207 ; free virtual = 67493
+endgroup
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
+updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \
+          -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \
+          -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \
+          -proc design_1_i/microblaze_riscv_0 \
+          -out design_1_wrapper_out.bit -force
+WARNING: [Common 17-259] Unknown Tcl command 'updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -proc design_1_i/microblaze_riscv_0 -out design_1_wrapper_out.bit -force' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+****** updatemem v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed May 13 11:20:45 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /opt/2025.2/Vivado/scripts/updatemem/main.tcl -notrace
+Command: update_mem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -proc design_1_i/microblaze_riscv_0 -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -out design_1_wrapper_out.bit -force
+Loading bitfile ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit
+Loading data files...
+Updating memory content...
+Creating bitstream...
+Bitstream compression saved 123457120 bits.
+Bitstream compression saved 163286464 bits.
+Bitstream compression saved 157035552 bits.
+Writing bitstream design_1_wrapper_out.bit...
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+update_mem completed successfully
+update_mem: Time (s): cpu = 00:00:39 ; elapsed = 00:00:39 . Memory (MB): peak = 1396.996 ; gain = 851.738 ; free physical = 54516 ; free virtual = 66807
+INFO: [Common 17-206] Exiting updatemem at Wed May 13 11:21:24 2026...
+write_cfgmem -format MCS -size 2048 -interface SPIx4 \
+             -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} \
+             -force TP4_1CHIP_RAW.mcs
+Command: write_cfgmem -format MCS -size 2048 -interface SPIx4 -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} -force TP4_1CHIP_RAW.mcs
+Creating config memory files...
+Creating bitstream load up from address 0x00000000
+Loading bitfile ./design_1_wrapper_out.bit
+Writing file ./TP4_1CHIP_RAW.mcs
+Writing log file ./TP4_1CHIP_RAW.prm
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               2048M
+Start Address      0x00000000
+End Address        0x7FFFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x01C263DB    May 13 11:21:24 2026    ./design_1_wrapper_out.bit
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_cfgmem completed successfully
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+startgroup 
+create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 11013.953 ; gain = 0.000 ; free physical = 54910 ; free virtual = 67202
+INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
+program_hw_cfgmem -hw_cfgmem [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+Mfg ID : 20   Memory Type : bb   Memory Capacity : 22   Device ID 1 : 0   Device ID 2 : 0
+Performing Erase Operation...
+Erase Operation successful.
+Performing Program and Verify Operations...
+Program/Verify Operation successful.
+INFO: [Labtoolstcl 44-377] Flash programming completed successfully
+program_hw_cfgmem: Time (s): cpu = 00:00:09 ; elapsed = 00:11:39 . Memory (MB): peak = 11013.953 ; gain = 0.000 ; free physical = 54335 ; free virtual = 67011
+endgroup
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
 open_bd_design {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd}
 Reading block design file </home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd>...
 Adding component instance block -- xilinx.com:ip:microblaze_riscv:1.0 - microblaze_riscv_0
@@ -213,36 +397,38 @@ Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_1
 Adding component instance block -- xilinx.com:inline_hdl:ilconcat:1.0 - ilconcat_0
 Adding component instance block -- xilinx.com:inline_hdl:ilconstant:1.0 - ilconstant_1
 Adding component instance block -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
 Successfully read diagram <design_1> from block design file </home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd>
+WARNING: [IP_Flow 19-4331] Invalid usage of property - Setting range property is not allowed in procedure init_gui
 open_run impl_1
 INFO: [Device 21-403] Loading part xcvu37p-fsvh2892-2L-e
-Netlist sorting complete. Time (s): cpu = 00:00:00.23 ; elapsed = 00:00:00.22 . Memory (MB): peak = 11838.906 ; gain = 0.000 ; free physical = 48232 ; free virtual = 63133
+Netlist sorting complete. Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.24 . Memory (MB): peak = 12009.863 ; gain = 0.000 ; free physical = 52845 ; free virtual = 65667
 INFO: [Netlist 29-17] Analyzing 787 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-479] Netlist was created with Vivado 2025.2
 INFO: [Project 1-570] Preparing netlist for logic optimization
 WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/timepix4_command_out_0/serial_clk' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/util_ds_buf_0/IBUF_OUT[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
-Read ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 12175.227 ; gain = 0.000 ; free physical = 47816 ; free virtual = 62770
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 12350.184 ; gain = 0.000 ; free physical = 52468 ; free virtual = 65338
 INFO: [Timing 38-478] Restoring timing data from binary archive.
 INFO: [Timing 38-479] Binary timing data restore complete.
 INFO: [Project 1-856] Restoring constraints from binary archive.
 INFO: [Project 1-853] Binary constraint restore complete.
 INFO: [Designutils 20-5722] Start Reading Physical Databases.
 Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12756.309 ; gain = 0.000 ; free physical = 47306 ; free virtual = 62286
+Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 12923.684 ; gain = 0.000 ; free physical = 51969 ; free virtual = 64858
 Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 12756.309 ; gain = 0.000 ; free physical = 47305 ; free virtual = 62286
-Read PlaceDB: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.48 . Memory (MB): peak = 12787.762 ; gain = 29.070 ; free physical = 47267 ; free virtual = 62252
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12787.762 ; gain = 0.000 ; free physical = 47267 ; free virtual = 62252
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12923.684 ; gain = 0.000 ; free physical = 51969 ; free virtual = 64859
+Read PlaceDB: Time (s): cpu = 00:00:00.5 ; elapsed = 00:00:00.49 . Memory (MB): peak = 12953.754 ; gain = 30.070 ; free physical = 51937 ; free virtual = 64830
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12953.754 ; gain = 0.000 ; free physical = 51937 ; free virtual = 64830
 Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00.42 ; elapsed = 00:00:00.16 . Memory (MB): peak = 12815.770 ; gain = 28.008 ; free physical = 47244 ; free virtual = 62232
-Read Physdb Files: Time (s): cpu = 00:00:00.95 ; elapsed = 00:00:00.67 . Memory (MB): peak = 12815.770 ; gain = 59.461 ; free physical = 47244 ; free virtual = 62232
-Restored from archive | CPU: 1.150000 secs | Memory: 46.957115 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.86 . Memory (MB): peak = 12815.770 ; gain = 59.461 ; free physical = 47244 ; free virtual = 62232
+Read RouteStorage: Time (s): cpu = 00:00:00.48 ; elapsed = 00:00:00.16 . Memory (MB): peak = 12981.777 ; gain = 28.023 ; free physical = 51905 ; free virtual = 64803
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.69 . Memory (MB): peak = 12981.777 ; gain = 58.094 ; free physical = 51905 ; free virtual = 64803
+Restored from archive | CPU: 1.210000 secs | Memory: 47.234703 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.9 . Memory (MB): peak = 12981.777 ; gain = 58.094 ; free physical = 51905 ; free virtual = 64802
 Generating merged BMM file for the design top 'design_1_wrapper'...
 INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/data/riscv_bootloop.elf 
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 12815.770 ; gain = 0.000 ; free physical = 47250 ; free virtual = 62235
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12981.777 ; gain = 0.000 ; free physical = 51903 ; free virtual = 64801
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 377 instances were transformed.
   DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 4 instances
@@ -259,22 +445,140 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   RAM64M8 => RAM64M8 (RAMD64E(x8)): 52 instances
   RAM64X1D => RAM64X1D (RAMD64E(x2)): 176 instances
 
-open_run: Time (s): cpu = 00:00:24 ; elapsed = 00:00:18 . Memory (MB): peak = 13478.344 ; gain = 2228.227 ; free physical = 46021 ; free virtual = 61061
+open_run: Time (s): cpu = 00:00:24 ; elapsed = 00:00:18 . Memory (MB): peak = 13640.387 ; gain = 2382.578 ; free physical = 50716 ; free virtual = 63670
 WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
-CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'sgmii_phyclk_clk_n'; it is not accessible from the fabric routing.
-CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'sgmii_phyclk_clk_p'; it is not accessible from the fabric routing.
+set_property DIFF_TERM_ADV TERM_NONE [get_ports [list sgmii_phyclk_clk_p]]
 open_bd_design {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd}
+set_property DIFF_TERM_ADV TERM_100 [get_ports [list sgmii_phyclk_clk_p]]
+save_constraints
+reset_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 10
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
+INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
+[Wed May 13 15:16:22 2026] Launched impl_1...
+Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/runme.log
+create_ip_run [get_files -of_objects [get_fileset sources_1] /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci'
+create_ip_run [get_files -of_objects [get_fileset sources_1] /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci]
+INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci'
+create_ip_run [get_files -of_objects [get_fileset sources_1] /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd]
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.25 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49801 ; free virtual = 63427
+INFO: [Netlist 29-17] Analyzing 787 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/timepix4_command_out_0/serial_clk' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/util_ds_buf_0/IBUF_OUT[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49829 ; free virtual = 63433
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63426
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63426
+Read PlaceDB: Time (s): cpu = 00:00:00.51 ; elapsed = 00:00:00.49 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63428
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63428
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.43 ; elapsed = 00:00:00.15 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63429
+Read Physdb Files: Time (s): cpu = 00:00:00.96 ; elapsed = 00:00:00.67 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63429
+Restored from archive | CPU: 1.170000 secs | Memory: 48.720901 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.87 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49826 ; free virtual = 63428
+Generating merged BMM file for the design top 'design_1_wrapper'...
+INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/data/riscv_bootloop.elf 
+refresh_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:14 . Memory (MB): peak = 14193.176 ; gain = 0.000 ; free physical = 49468 ; free virtual = 63106
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \
+          -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \
+          -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \
+          -proc design_1_i/microblaze_riscv_0 \
+          -out design_1_wrapper_out.bit -force
+WARNING: [Common 17-259] Unknown Tcl command 'updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -proc design_1_i/microblaze_riscv_0 -out design_1_wrapper_out.bit -force' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+****** updatemem v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed May 13 15:24:33 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /opt/2025.2/Vivado/scripts/updatemem/main.tcl -notrace
+Command: update_mem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -proc design_1_i/microblaze_riscv_0 -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -out design_1_wrapper_out.bit -force
+Loading bitfile ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit
+Loading data files...
+Updating memory content...
+Creating bitstream...
+Bitstream compression saved 123457120 bits.
+Bitstream compression saved 163286464 bits.
+Bitstream compression saved 157035552 bits.
+Writing bitstream design_1_wrapper_out.bit...
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+update_mem completed successfully
+update_mem: Time (s): cpu = 00:00:39 ; elapsed = 00:00:39 . Memory (MB): peak = 1396.996 ; gain = 851.738 ; free physical = 48020 ; free virtual = 61618
+INFO: [Common 17-206] Exiting updatemem at Wed May 13 15:25:12 2026...
+write_cfgmem -format MCS -size 2048 -interface SPIx4 \
+             -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} \
+             -force TP4_1CHIP_RAW.mcs
+Command: write_cfgmem -format MCS -size 2048 -interface SPIx4 -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} -force TP4_1CHIP_RAW.mcs
+Creating config memory files...
+Creating bitstream load up from address 0x00000000
+Loading bitfile ./design_1_wrapper_out.bit
+Writing file ./TP4_1CHIP_RAW.mcs
+Writing log file ./TP4_1CHIP_RAW.prm
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               2048M
+Start Address      0x00000000
+End Address        0x7FFFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x01C263DB    May 13 15:25:12 2026    ./design_1_wrapper_out.bit
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_cfgmem completed successfully
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/design_1_wrapper_out.bit} [get_hw_devices xcvu37p_0]
+program_hw_devices [get_hw_devices xcvu37p_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 15234.527 ; gain = 0.000 ; free physical = 48381 ; free virtual = 62010
+refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/design_1_wrapper_out.bit} [get_hw_devices xcvu37p_0]
+program_hw_devices [get_hw_devices xcvu37p_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 15234.527 ; gain = 0.000 ; free physical = 48492 ; free virtual = 62091
+refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_07b/TP4_1CHIP_RAW_07b.bit} [get_hw_devices xcvu37p_0]
+program_hw_devices [get_hw_devices xcvu37p_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 15234.527 ; gain = 0.000 ; free physical = 48296 ; free virtual = 61999
+refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0).
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+close_hw_manager
 open_hw_manager
 connect_hw_server -allow_non_jtag
 INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
-INFO: [Labtools 27-2222] Launching hw_server...
-INFO: [Labtools 27-2221] Launch Output:
-
-****** Xilinx hw_server v2025.2
-  **** Build date : Oct 28 2025 at 16:07:00
-    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
-
-
 INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
 INFO: [Labtools 27-3417] Launching cs_server...
 INFO: [Labtools 27-2221] Launch Output:
@@ -290,62 +594,29 @@ INFO: [Labtools 27-2221] Launch Output:
 
 open_hw_target
 INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
-set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit} [get_hw_devices xcvu37p_0]
+set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_07b/TP4_1CHIP_RAW_07b.bit} [get_hw_devices xcvu37p_0]
 current_hw_device [get_hw_devices xcvu37p_0]
 refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xcvu37p_0] 0]
-INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0).
 create_hw_cfgmem -hw_device [get_hw_devices xcvu37p_0] -mem_dev [lindex [get_cfgmem_parts {mt25qu02g-spi-x1_x2_x4}] 0]
-write_cfgmem  -format mcs -size 256 -interface SPIx4 -loadbit {up 0x00000000 "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.bit" } -file "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.mcs"
-Command: write_cfgmem -format mcs -size 256 -interface SPIx4 -loadbit {up 0x00000000 "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.bit" } -file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.mcs
-Creating config memory files...
-Creating bitstream load up from address 0x00000000
-Loading bitfile /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.bit
-Writing file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.mcs
-Writing log file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.prm
-===================================
-Configuration Memory information
-===================================
-File Format        MCS
-Interface          SPIX4
-Size               256M
-Start Address      0x00000000
-End Address        0x0FFFFFFF
-
-Addr1         Addr2         Date                    File(s)
-0x00000000    0x01C1CB67    May  5 11:25:48 2026    /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.bit
-0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
-write_cfgmem completed successfully
-set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_06a.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-startgroup 
-create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0).
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xcvu37p_0]
+set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/design_1_wrapper_out.bit} [get_hw_devices xcvu37p_0]
+program_hw_devices [get_hw_devices xcvu37p_0]
 INFO: [Labtools 27-3164] End of startup status: HIGH
-program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 14216.320 ; gain = 0.000 ; free physical = 44717 ; free virtual = 60277
-INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
-program_hw_cfgmem -hw_cfgmem [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-Mfg ID : 20   Memory Type : bb   Memory Capacity : 22   Device ID 1 : 0   Device ID 2 : 0
-Performing Erase Operation...
-Erase Operation successful.
-Performing Program and Verify Operations...
-Program/Verify Operation successful.
-INFO: [Labtoolstcl 44-377] Flash programming completed successfully
-program_hw_cfgmem: Time (s): cpu = 00:00:17 ; elapsed = 00:11:28 . Memory (MB): peak = 14226.285 ; gain = 9.965 ; free physical = 44717 ; free virtual = 60280
-endgroup
+program_hw_devices: Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 15234.527 ; gain = 0.000 ; free physical = 48353 ; free virtual = 62055
+refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
+INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+set_property DIFF_TERM_ADV TERM_NONE [get_ports [list sgmii_phyclk_clk_p]]
+save_constraints
 ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
 INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
 INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0).
 WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
 ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
-INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
-WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
-ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
 exit
-INFO: [Common 17-206] Exiting Vivado at Tue May  5 12:20:34 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed May 13 16:02:14 2026...

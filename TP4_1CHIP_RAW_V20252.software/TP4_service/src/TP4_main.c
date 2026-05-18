@@ -20,6 +20,7 @@
 #include "xintc.h"
 #include "xtmrctr.h"
 #include "TP4_main.h"
+#include "xaxiethernet_hw.h"
 
 //////////////////// GLOBAL VARIABLES ///////////////////////////////
 static u8 send_buf[UDP_SEND_BUFSIZE];
@@ -99,17 +100,17 @@ u32 GPIO_CENT_port2_reg = 0;
 XTmrCtr TimerCounter; /* The instance of the timer counter */
 XIntc  InterruptController;
 
-XAxiEthernet *xaxiemacp;
+//XAxiEthernet *xaxiemacp;
 
 //u32 loop_count = 0;
 int main ()
 {
 	xil_printf("\n\r****************TP4 service loop********* ***********\n\r");
-	/* Read LED GPIO before anything writes to it.
+	/* Read LED GPIO MSB before anything writes to it.
 	 * After hardware reset (power-on, CPU_RESET): reads 0x00.
 	 * After software reset (jump to 0): retains the value we wrote last time.
 	 * Used to detect cold boot vs warm software reset. */
-	u32 boot_flag = Xil_In32(XPAR_AXI_GPIO_0_BASEADDR);
+	u32 boot_flag = Xil_In32(XPAR_AXI_GPIO_0_BASEADDR) & 0x80;
 
 
 	XTmrCtr *TmrPtr = &TimerCounter;
@@ -151,11 +152,6 @@ int main ()
 	my_netif_ptr = &my_netif;
 	//init_platform();
 	
-	// From Claude: Allow SGMII PHY time to complete auto-negotiation before xemac_add() reads link speed.
-	// Without this, speed is read as 10/100 Mbps on first power-on and the MAC is misconfigured.
-	// After a CPU reset the PHY has already negotiated, which is why reset-workaround works.
-	//xil_printf("Waiting for SGMII PHY auto-negotiation...\r\n");
-	//for (volatile u32 phy_wait = 0; phy_wait < 200000000; phy_wait++);
 
 	lwip_init();
 
@@ -176,7 +172,7 @@ int main ()
 		return -1;
 		
 	}
-
+	u8 count;
 	if (boot_flag == 0) {
 		/* Cold boot: xemac_add just switched the DP83867IS from RGMII strap
 		 * mode to SGMII, starting the 625 MHz LVDS clock. The SGMII ISERDES
@@ -184,17 +180,22 @@ int main ()
 		 * again (which resets the AXI Ethernet). Without this delay the second
 		 * xemac_add runs ~1s after the first — not enough. 15s mimics the
 		 * 10-15s SREC bootloader gap that makes MB_DDR_test work. */
-		Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0xFF);
+		Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0x80);
 		xil_printf("Cold boot: waiting 30s for SGMII ISERDES to align...\r\n");
-		sleep(30);
+		//Flash some LEDs so we know something is going on
+		for (count = 0; count < 60; count++){
+			msleep(500);
+			Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0x80 | count);
+		}
 		xil_printf("Resetting...\r\n");
 		software_reset();
 	}
 	xil_printf("Waiting for copper link...\r\n");
-	sleep(4);
+		for (count = 0; count < 40; count++){
+			msleep(100);
+			Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0x80 | count);
+		}
 	xil_printf("Copper link wait done.\r\n");
-
-
 
 
 	netif_set_default(my_netif_ptr);
@@ -570,8 +571,10 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      //  At 40MHz, a byte takes 200ns.  So we'd like to wait something like
 	      //  .2*(5+4*len)us.  Maybe 2 clocks per count, = 20ns.
 	      //  So count to (1*.8len)*50 = 50 +40*len
-	      u32 wait_time = 50+40*(p->len);
-	      for (delay = 0; delay < wait_time; delay++);
+	      //u32 wait_time = 50+40*(p->len);
+	      //for (delay = 0; delay < wait_time; delay++);
+		  u32 wait_time = 0.8*(p->len) + 1;  //in us
+		  usleep(wait_time);
 
 #ifdef ENABLE_RESEND
 	      cmd = cmdp[4] << 8 | cmdp[5];   // build 16 bit command from bytes 4 and 5
@@ -619,8 +622,10 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      //  At 40MHz, a byte takes 200ns.  So we'd like to wait something like
 	      //  .2*(5+4*len)us.  Maybe 2 clocks per count, = 20ns.
 	      //  So count to (1*.8len)*50 = 50 +40*len
-	      wait_time = 50+40*(p->len);
-	      for (delay = 0; delay < wait_time; delay++);
+	      //wait_time = 50+40*(p->len);
+	      //for (delay = 0; delay < wait_time; delay++);
+		  wait_time = 0.8*(p->len) + 1;  //in us
+		  usleep(wait_time);
 #ifdef PRINT_PKT_MSG
 	      xil_printf("\n\r");               // do some delay, then check what respose we got
 #endif
@@ -682,7 +687,7 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	        Xil_Out32(T0_SYNC_ADDR, 1);
 	        Xil_Out32(T0_SYNC_ADDR, 0);
 	        //Try the T0Sync Start Command
-	      WriteASICReg32(0x8051, 0x9);
+	      //WriteASICReg32(0x8051, 0x9);
 	      Xil_Out32(SHUTTER_ADDR, 1);
 	      xil_printf("Opening Shutter\n\r");
 	      break;
@@ -1328,4 +1333,10 @@ static void software_reset(void)
     Xil_ICacheInvalidate();
     riscv_disable_interrupts();
     ((void (*)(void))0x00000000)();
+}
+void print_eth_stats(void) {
+    u32 base = XPAR_AXI_ETHERNET_0_BASEADDR;
+    xil_printf("ETH RX good=%u FCS_err=%u\r\n",
+        Xil_In32(base + XAE_RXFL_OFFSET),       // 0x290
+        Xil_In32(base + XAE_RXFCSERL_OFFSET));  // 0x298
 }
