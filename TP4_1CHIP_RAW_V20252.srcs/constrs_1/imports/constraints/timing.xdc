@@ -131,3 +131,5 @@ set_property MARK_DEBUG false [get_nets design_1_i/axi_ethernet_0_fifo_s2mm_prmr
 set_property DIFF_TERM_ADV TERM_NONE [get_ports sgmii_phyclk_clk_p]
 set_property DIFF_TERM_ADV TERM_NONE [get_ports sgmii_phyclk_clk_n]
 
+
+set_property MARK_DEBUG false [get_nets design_1_i/axi_ethernet_0/inst/pcs_pma/inst/clock_reset_i/ClockIn_se_out]

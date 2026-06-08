@@ -3,35 +3,22 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Tue May 12 14:19:35 2026
-# Process ID         : 51009
+# Start of session at: Thu May 21 15:54:00 2026
+# Process ID         : 19666
 # Current directory  : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252
 # Command line       : updatemem -mode batch -source /opt/2025.2/Vivado/scripts/updatemem/main.tcl -notrace -tclargs -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -proc design_1_i/microblaze_riscv_0 -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -out design_1_wrapper_out.bit -force
 # Log file           : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/updatemem.log
 # Journal file       : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/updatemem.jou
 # Running On         : richardraffanti
 # Platform           : Ubuntu
-# Operating System   : Ubuntu 24.04.3 LTS
+# Operating System   : Ubuntu 24.04.4 LTS
 # Processor Detail   : Intel(R) Core(TM) Ultra 7 265K
-# CPU Frequency      : 1817.841 MHz
+# CPU Frequency      : 5087.935 MHz
 # CPU Physical cores : 20
 # CPU Logical cores  : 20
 # Host memory        : 66845 MB
 # Swap memory        : 8589 MB
 # Total Virtual      : 75435 MB
-# Available Virtual  : 67667 MB
+# Available Virtual  : 69079 MB
 #-----------------------------------------------------------
 source /opt/2025.2/Vivado/scripts/updatemem/main.tcl -notrace
-Command: update_mem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf -proc design_1_i/microblaze_riscv_0 -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit -out design_1_wrapper_out.bit -force
-Loading bitfile ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit
-Loading data files...
-Updating memory content...
-Creating bitstream...
-Bitstream compression saved 121879360 bits.
-Bitstream compression saved 163286464 bits.
-Bitstream compression saved 157035552 bits.
-Writing bitstream design_1_wrapper_out.bit...
-0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
-update_mem completed successfully
-update_mem: Time (s): cpu = 00:00:39 ; elapsed = 00:00:39 . Memory (MB): peak = 1396.367 ; gain = 851.109 ; free physical = 49740 ; free virtual = 64258
-INFO: [Common 17-206] Exiting updatemem at Tue May 12 14:20:15 2026...

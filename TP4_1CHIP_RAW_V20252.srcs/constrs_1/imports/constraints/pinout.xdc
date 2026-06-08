@@ -11,6 +11,7 @@ set_property PACKAGE_PIN F26 [get_ports SC_clk_in_P]
 
 set_property PACKAGE_PIN F18 [get_ports T0_sync_P]
 set_property PACKAGE_PIN E17 [get_ports T0_sync_N]
+
 #### End of actual locations and standards to connect to Timepix4
 
 
@@ -34,8 +35,14 @@ set_property PACKAGE_PIN A19 [get_ports pwr_en]
 
 
 set_property PACKAGE_PIN A25 [get_ports shutter_P]
-set_property PACKAGE_PIN B26 [get_ports {TP4_testpoint_buf[0]}]
-set_property PACKAGE_PIN BK26 [get_ports TP4_testpoint_p]
+
+#Testpoint output from ASIC, input to FPGA (from ASIC TOP):
+set_property PACKAGE_PIN B26 [get_ports TP4_testpoint_p]
+set_property IOSTANDARD SLVS_400_18 [get_ports TP4_testpoint_p]
+
+#Output to VCU128 SMA J12
+set_property PACKAGE_PIN BK26 [get_ports {TP4_testpoint_buf[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {TP4_testpoint_buf[0]}]
 
 
 
@@ -76,8 +83,6 @@ set_property IOSTANDARD LVCMOS18 [get_ports pwr_en]
 set_property IOSTANDARD LVCMOS18 [get_ports pwr_good]
 set_property IOSTANDARD LVDS [get_ports shutter_P]
 set_property IOSTANDARD LVDS [get_ports shutter_N]
-set_property IOSTANDARD SLVS_400_18 [get_ports TP4_testpoint_p]
-set_property IOSTANDARD LVCMOS18 [get_ports {TP4_testpoint_buf[0]}]
 
 set_property PACKAGE_PIN BL6 [get_ports qsfp3_resetl]
 set_property PACKAGE_PIN BN4 [get_ports qsfp3_lpmode]
@@ -89,6 +94,9 @@ set_property IOSTANDARD LVCMOS18 [get_ports qsfp3_lpmode]
 ####################################################################################
 
 
+
+set_property PACKAGE_PIN BL25 [get_ports clk312_out]
+set_property IOSTANDARD LVCMOS18 [get_ports clk312_out]
 
 
 

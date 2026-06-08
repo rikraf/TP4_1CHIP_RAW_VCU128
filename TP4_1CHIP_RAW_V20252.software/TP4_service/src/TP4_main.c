@@ -595,7 +595,7 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      break;
 	    case 0x17:        //Single Timepix read command
 	      // Commands come in with hex encoding
-	      // AA 00 01 80 71 FF FF   - read 0xFFFF to register 0x8071
+	      // AA 00 01 80 71 FF FF   - read register 0x8071
 #ifdef PRINT_PKT_MSG
 	      xil_printf("RD ");
 #endif
@@ -687,8 +687,10 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	        Xil_Out32(T0_SYNC_ADDR, 1);
 	        Xil_Out32(T0_SYNC_ADDR, 0);
 	        //Try the T0Sync Start Command
-	      //WriteASICReg32(0x8051, 0x9);
+	      WriteASICReg32(0x8051, 0x9);
 	      Xil_Out32(SHUTTER_ADDR, 1);
+		  //Clear out the ASIC response to the WriteASIC command
+		  empty_fifo(); 
 	      xil_printf("Opening Shutter\n\r");
 	      break;
 	    case 0x31:       // close shutter
@@ -747,12 +749,12 @@ int read_response(int cmd, int words)
 #define UDP_SEND_BUFSIZE 1440
   u8 send_buf[UDP_SEND_BUFSIZE];
   int i,j,k;
-  int fifo_empty;
+  //int fifo_empty;
   int read;
   int cmd_resp;   // command response sent to Xilinx
-  int expected;   // expected number of words in read read response value
-
-  fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;    // The LSB is the command response FIFO Empty flag
+  //int expected;   // expected number of words in read read response value
+  u8 read_from_packfifo = (cmd == 0x4203) || (cmd == 0xc203);
+  //fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;    // The LSB is the command response FIFO Empty flag
 
   i=0;      // index into 32 bit values
   k=0;      // index into nibble counter
@@ -788,10 +790,11 @@ int read_response(int cmd, int words)
   if (cmd != cmd_resp) return 2;    // wrong command response
   if (!read) return 3;              // not a read
 
-  // Finally, read in values from FIFO
+  // Finally, read in values from either the command or the packet FIFO
   i=0;
   while (i < words) {
-    buf = Xil_In32(SC_IN_ADDR);
+    //buf = Xil_In32(SC_IN_ADDR);
+    buf = read_from_packfifo ? Xil_In32(SC_IN_ADDR + 0xc): Xil_In32(SC_IN_ADDR);
 #ifdef PRINT_PKT_MSG
     xil_printf("%x ", buf);
 #endif

@@ -8,5 +8,21 @@ My file naming scheme is that the number goes with the gateware (Vivado) compile
 07a: Fixed the startup problem.  In the hardware, added a GPIO port (for LEDs).  One bit of the port is used as a flag to indicate a first power-on boot.  The software reads the bit to do a software reset the first time through, thus starting up the 1GbE successfully.
 07b: Increased LWIP buffer sizes:mem_size from 32k to 128k, pbuf_pool_size from 32 to 256; increased first boot wait from 15 to 30 seconds
 07c: Fixed BUG in open shutter command which messed up subsequent ASIC responses
+07d: Sped up the ACK response after an ASIC read or write; added some flashing LEDs during power up to tell us that something is going on.
+07e: Restored the command removed in 7c, but added a empty_fifo() after:
+	    case 0x30:       // open shutter
+	    	//Pulse the T0_Sync high then low
+	        Xil_Out32(T0_SYNC_ADDR, 1);
+	        Xil_Out32(T0_SYNC_ADDR, 0);
+	        //Try the T0Sync Start Command
+	      WriteASICReg32(0x8051, 0x9);
+	      Xil_Out32(SHUTTER_ADDR, 1);
+		  //Clear out the ASIC response to the WriteASIC command
+		  empty_fifo(); 
+	      xil_printf("Opening Shutter\n\r");
+	      break;
+08a: I brought out the 312.5MHz clock on VCU128 J13 (trying to figure out the 1GbE flakiness).
+	Fixed the pinout of the ASIC test_out buffer: this now comes out on VCU128 J12 (previous compiles were non-functional, I think)
+	Changed the MB software to read from the SC packet FIFO, rather than the command FIFO, for 0x4203, 0xC203 (the packet registers)  
 
 

@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xA96D42707F033059",
+      "boundary_crc": "0x94408897EDD3CF23",
       "device": "xcvu37p-fsvh2892-2L-e",
       "gen_directory": "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -470,7 +470,33 @@
       "TP4_testpoint_n": {
         "direction": "I"
       },
+      "clk312_out": {
+        "type": "clk",
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "bd_929b_pcs_pma_0_clk312_out",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "312500000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0",
+            "value_src": "const_prop"
+          }
+        }
+      },
       "TP4_testpoint_buf": {
+        "type": "clk",
         "direction": "O",
         "left": "0",
         "right": "0",
@@ -483,9 +509,17 @@
             "value": "100000000",
             "value_src": "ip_prop"
           },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
           "PHASE": {
             "value": "0.0",
-            "value_src": "default_prop"
+            "value_src": "default"
           }
         }
       }
@@ -3100,29 +3134,13 @@
         "interface_ports": [
           "axi_ethernet_0_fifo/AXI_STR_TXC",
           "axi_ethernet_0/s_axis_txc"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
+        ]
       },
       "axi_ethernet_0_fifo_AXI_STR_TXD": {
         "interface_ports": [
           "axi_ethernet_0_fifo/AXI_STR_TXD",
           "axi_ethernet_0/s_axis_txd"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
+        ]
       },
       "axi_ethernet_0_m_axis_rxd": {
         "interface_ports": [
@@ -3334,62 +3352,36 @@
           "util_ds_buf_0/IBUF_DS_P"
         ]
       },
+      "axi_ethernet_0_clk312_out": {
+        "ports": [
+          "axi_ethernet_0/clk312_out",
+          "clk312_out"
+        ]
+      },
       "axi_ethernet_0_fifo_interrupt": {
         "ports": [
           "axi_ethernet_0_fifo/interrupt",
           "microblaze_riscv_0_xlconcat/In1"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
+        ]
       },
       "axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n": {
         "ports": [
           "axi_ethernet_0_fifo/mm2s_cntrl_reset_out_n",
           "axi_ethernet_0/axi_txc_arstn"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
+        ]
       },
       "axi_ethernet_0_fifo_mm2s_prmry_reset_out_n": {
         "ports": [
           "axi_ethernet_0_fifo/mm2s_prmry_reset_out_n",
           "axi_ethernet_0/axi_txd_arstn"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
+        ]
       },
       "axi_ethernet_0_fifo_s2mm_prmry_reset_out_n": {
         "ports": [
           "axi_ethernet_0_fifo/s2mm_prmry_reset_out_n",
           "axi_ethernet_0/axi_rxd_arstn",
           "axi_ethernet_0/axi_rxs_arstn"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
+        ]
       },
       "axi_ethernet_0_interrupt": {
         "ports": [
@@ -3449,12 +3441,6 @@
         "ports": [
           "breakout1_0/do_3",
           "cmac_usplus_0/ctl_tx_send_lfi"
-        ]
-      },
-      "breakout1_0_do_31_20": {
-        "ports": [
-          "breakout1_0/do_31_20",
-          "cmac_usplus_0/gt_loopback_in"
         ]
       },
       "breakout1_0_do_4": {
@@ -3545,6 +3531,12 @@
         "ports": [
           "breakout1_0/do_19",
           "qsfp3_lpmode"
+        ]
+      },
+      "breakout1_0_do_31_20": {
+        "ports": [
+          "breakout1_0/do_31_20",
+          "cmac_usplus_0/gt_loopback_in"
         ]
       },
       "clk_wiz_1_clk_20": {

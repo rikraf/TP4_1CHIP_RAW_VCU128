@@ -20,7 +20,7 @@
 			"pathMap": [],
 			"targetSetup": {
 				"resetSystem": true,
-				"programDevice": false,
+				"programDevice": true,
 				"partialBitstream": false,
 				"skipRevisionCheck": false,
 				"device": {
