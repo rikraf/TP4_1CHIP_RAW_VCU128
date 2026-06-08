@@ -403,7 +403,7 @@ lwip220_arp_queueing:STRING=1
 lwip220_arp_table_size:STRING=10
 
 //Turn on lwIP Debug?
-lwip220_debug:BOOL=OFF
+lwip220_debug:BOOL=ON
 
 //Turn on lwIP Debug?
 lwip220_debug_options:BOOL=ON
@@ -480,7 +480,7 @@ lwip220_mem_size:STRING=131072
 
 //Number of memp struct pbufs. Set this high if application sends
 // lot of data out of ROM
-lwip220_memp_n_pbuf:STRING=16
+lwip220_memp_n_pbuf:STRING=8
 
 //Number of simultaneously active timeouts
 lwip220_memp_n_sys_timeout:STRING=8
@@ -546,13 +546,13 @@ lwip220_socket_mode_thread_prio:STRING=2
 lwip220_stats:BOOL=OFF
 
 //Turn on lwIP statistics?
-lwip220_stats_options:BOOL=ON
+lwip220_stats_options:BOOL=OFF
 
 //Debug sys arch layer
 lwip220_sys_debug:BOOL=OFF
 
 //Is TCP required ?
-lwip220_tcp:BOOL=ON
+lwip220_tcp:BOOL=OFF
 
 //Debug TCP layer
 lwip220_tcp_debug:BOOL=OFF
@@ -641,10 +641,10 @@ proc_compiler:STRING=riscv64-unknown-elf-gcc
 // gcc tries to link the code, which will fail because there is
 // no application involved during libgen.'-O2' can be overwritten
 // by extra compile flags.
-proc_compiler_flags:STRING=  -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT;-c
+proc_compiler_flags:STRING=  -march=rv32i_zicsr_zifencei -mabi=ilp32 -DSDT;-c
 
 //Extra Compiler Flags used in BSP and library generation
-proc_extra_compiler_flags:STRING= -O2 -g -ffunction-sections -fdata-sections -Wall -Wextra -fno-tree-loop-distribute-patterns
+proc_extra_compiler_flags:STRING=-O0 -g -ffunction-sections -fdata-sections -Wall -Wextra -fno-tree-loop-distribute-patterns
 
 //Enable fixed link for GEM SGMII at 1Gbps
 sgmii_fixed_link:STRING=0

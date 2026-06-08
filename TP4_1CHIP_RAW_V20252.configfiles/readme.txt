@@ -24,5 +24,5 @@ My file naming scheme is that the number goes with the gateware (Vivado) compile
 08a: I brought out the 312.5MHz clock on VCU128 J13 (trying to figure out the 1GbE flakiness).
 	Fixed the pinout of the ASIC test_out buffer: this now comes out on VCU128 J12 (previous compiles were non-functional, I think)
 	Changed the MB software to read from the SC packet FIFO, rather than the command FIFO, for 0x4203, 0xC203 (the packet registers)  
-
+09a: Eliminated writing to the packet fifo in tpx4_sc_in.vhd, and made SW changes to treat all reads the same (no special treatment for 0x4203, 0xc203)
 

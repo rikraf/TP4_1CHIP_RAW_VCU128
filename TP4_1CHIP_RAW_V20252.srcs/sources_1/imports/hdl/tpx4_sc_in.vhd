@@ -10,7 +10,7 @@
 -- Write response (from Timepix4):
 --Field Name      Size (bits) Description
 --sync_header     8           Input header (A2 or AA)
---chip id         15          not used (15’b0)
+--chip id         15          not used (15ï¿½b0)
 --R/W             1           1: read, 0: write
 --reg address     16          register address
 --status          8           contains possible error information
@@ -18,7 +18,7 @@
 -- Read Response  (from Timepix4):
 --Field Name      Size (bits) Description
 --sync_header     8           Input header (A2 or AA)
---chip id         15          not used (15’b0)
+--chip id         15          not used (15ï¿½b0)
 --R/W             1           1: read, 0: write
 --reg address     16          register address
 --status          8           contains possible error information
@@ -223,10 +223,11 @@ begin
                  (cmd_sr(22 downto 8) = 15x"4203") then
                 word_cnt <= x"07";     -- bits <= 256;
               end if;
+              -- NO!  Just save all to the same fifo  RJR 6/8/26
               -- C203 and 4203 data saved to different FIFO
-              if (cmd_sr(22 downto 8) = 15x"4203") then
-                packet_data <= '1';
-              end if;
+              -- if (cmd_sr(22 downto 8) = 15x"4203") then
+                --packet_data <= '1';
+              --end if;
             else
               cmd_st <= st_idle;
               irq <= '1';

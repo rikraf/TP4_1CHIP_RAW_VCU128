@@ -1,4 +1,4 @@
-# 2026-06-08T09:59:06.718642574
+# 2026-06-08T12:54:26.636166622
 import vitis
 
 client = vitis.create_client()
@@ -10,5 +10,11 @@ status = platform.build()
 comp = client.get_component(name="TP4_service")
 comp.build()
 
-vitis.dispose()
+status = platform.update_hw(hw_design = "$COMPONENT_LOCATION/../../TP4_1CHIP_RAW_V20252.hw_export/design_1_wrapper_09.xsa")
+
+status = platform.build()
+
+status = platform.build()
+
+comp.build()
 

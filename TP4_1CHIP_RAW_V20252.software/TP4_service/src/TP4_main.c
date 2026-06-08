@@ -744,6 +744,7 @@ void empty_fifo()
 int read_response(int cmd, int words)
 {
   u32 fifo_count;
+  u32 packet_fifo_count;
   u32 buf;
   char temp[9];
 #define UDP_SEND_BUFSIZE 1440
@@ -753,7 +754,8 @@ int read_response(int cmd, int words)
   int read;
   int cmd_resp;   // command response sent to Xilinx
   //int expected;   // expected number of words in read read response value
-  u8 read_from_packfifo = (cmd == 0x4203) || (cmd == 0xc203);
+  //u8 read_from_packfifo = (cmd == 0x4203) || (cmd == 0xc203);
+  u8 read_from_packfifo = 0;
   //fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;    // The LSB is the command response FIFO Empty flag
 
   i=0;      // index into 32 bit values
@@ -761,6 +763,7 @@ int read_response(int cmd, int words)
   send_buf[k++] = 0x88;                           // mark data as register readback
   do {
     fifo_count = Xil_In32(SC_IN_ADDR+8) & 0x7FF;  // The bottom 11 bits are the count of words
+  	packet_fifo_count = (Xil_In32(SC_IN_ADDR+8)>>16) & 0x7FF;
     i++;
     //From Claude:
     if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting
