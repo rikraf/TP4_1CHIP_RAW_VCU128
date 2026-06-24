@@ -186,3 +186,8 @@ void timer_callback();
 
 void debug_eth_fifo(void);
 static void software_reset(void);
+void PHY_DumpRegs(void);
+void PHY_Write(u32 reg, u16 data);
+void PHY_WriteExt(u32 reg, u16 data);
+
+

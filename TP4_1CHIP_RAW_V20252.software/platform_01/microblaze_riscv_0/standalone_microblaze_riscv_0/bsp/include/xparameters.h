@@ -72,7 +72,7 @@
 #define XPAR_AXI_GPIO_0_BASEADDR 0x40020000
 #define XPAR_AXI_GPIO_0_HIGHADDR 0x4002ffff
 #define XPAR_AXI_GPIO_0_INTERRUPT_PRESENT 0x0
-#define XPAR_AXI_GPIO_0_IS_DUAL 0x0
+#define XPAR_AXI_GPIO_0_IS_DUAL 0x1
 #define XPAR_AXI_GPIO_0_GPIO_WIDTH 0x8
 
 /* Canonical definitions for peripheral AXI_GPIO_0 */
@@ -81,7 +81,7 @@
 #define XPAR_XGPIO_0_COMPATIBLE "xlnx,axi-gpio-2.0"
 #define XPAR_XGPIO_0_GPIO_WIDTH 0x8
 #define XPAR_XGPIO_0_INTERRUPT_PRESENT 0x0
-#define XPAR_XGPIO_0_IS_DUAL 0x0
+#define XPAR_XGPIO_0_IS_DUAL 0x1
 
 /* Definitions for peripheral AXI_GPIO_1 */
 #define XPAR_AXI_GPIO_1_COMPATIBLE "xlnx,axi-gpio-2.0"

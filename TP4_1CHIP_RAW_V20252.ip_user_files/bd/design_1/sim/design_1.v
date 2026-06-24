@@ -2,15 +2,15 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Mon May 11 17:40:25 2026
-//Host        : richardraffanti running 64-bit Ubuntu 24.04.3 LTS
+//Date        : Mon Jun 15 11:36:22 2026
+//Host        : richardraffanti running 64-bit Ubuntu 24.04.4 LTS
 //Command     : generate_target design_1.bd
 //Design      : design_1
 //Purpose     : IP block netlist
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=42,numReposBlks=41,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=5,numPkgbdBlks=0,bdsource=USER,da_aeth_cnt=1,da_axi4_cnt=14,da_board_cnt=11,da_cmac_usplus_cnt=1,da_microblaze_riscv_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
+(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=43,numReposBlks=42,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=6,numPkgbdBlks=0,bdsource=USER,da_aeth_cnt=1,da_axi4_cnt=14,da_board_cnt=11,da_cmac_usplus_cnt=1,da_microblaze_riscv_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
 module design_1
    (CLK_IN1_D_0_clk_n,
     CLK_IN1_D_0_clk_p,
@@ -35,7 +35,9 @@ module design_1
     TP4_testpoint_buf,
     TP4_testpoint_n,
     TP4_testpoint_p,
-    digitalpixel,
+    digitalpixel_b,
+    digitalpixel_t,
+    digpix_drive_in,
     dummy_port_in,
     gt_ref_clk_0_clk_n,
     gt_ref_clk_0_clk_p,
@@ -91,10 +93,12 @@ module design_1
   output SC_data_in_P;
   output T0_sync_N;
   output T0_sync_P;
-  output [0:0]TP4_testpoint_buf;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.TP4_TESTPOINT_BUF CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.TP4_TESTPOINT_BUF, CLK_DOMAIN design_1_util_ds_buf_0_0_IBUF_OUT, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) output [0:0]TP4_testpoint_buf;
   input TP4_testpoint_n;
   input TP4_testpoint_p;
-  output [1:0]digitalpixel;
+  output [1:0]digitalpixel_b;
+  output [1:0]digitalpixel_t;
+  input digpix_drive_in;
   (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.DUMMY_PORT_IN RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.DUMMY_PORT_IN, INSERT_VIP 0, POLARITY ACTIVE_HIGH" *) input dummy_port_in;
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 gt_ref_clk_0 CLK_N" *) (* X_INTERFACE_MODE = "Slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME gt_ref_clk_0, CAN_DEBUG false, FREQ_HZ 156250000" *) input gt_ref_clk_0_clk_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 gt_ref_clk_0 CLK_P" *) input gt_ref_clk_0_clk_p;
@@ -155,26 +159,27 @@ module design_1
   wire [0:0]TP4_testpoint_buf;
   wire TP4_testpoint_n;
   wire TP4_testpoint_p;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXC_TDATA;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXC_TLAST;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXC_TREADY;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXC_TVALID;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXD_TDATA;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXD_TLAST;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXD_TREADY;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_AXI_STR_TXD_TVALID;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_interrupt;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_mm2s_prmry_reset_out_n;
-  (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_ethernet_0_fifo_s2mm_prmry_reset_out_n;
+  wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXC_TDATA;
+  wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXC_TKEEP;
+  wire axi_ethernet_0_fifo_AXI_STR_TXC_TLAST;
+  wire axi_ethernet_0_fifo_AXI_STR_TXC_TREADY;
+  wire axi_ethernet_0_fifo_AXI_STR_TXC_TVALID;
+  wire [31:0]axi_ethernet_0_fifo_AXI_STR_TXD_TDATA;
+  wire [3:0]axi_ethernet_0_fifo_AXI_STR_TXD_TKEEP;
+  wire axi_ethernet_0_fifo_AXI_STR_TXD_TLAST;
+  wire axi_ethernet_0_fifo_AXI_STR_TXD_TREADY;
+  wire axi_ethernet_0_fifo_AXI_STR_TXD_TVALID;
+  wire axi_ethernet_0_fifo_interrupt;
+  wire axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n;
+  wire axi_ethernet_0_fifo_mm2s_prmry_reset_out_n;
+  wire axi_ethernet_0_fifo_s2mm_prmry_reset_out_n;
   wire axi_ethernet_0_interrupt;
   wire [31:0]axi_ethernet_0_m_axis_rxd_TDATA;
   wire [3:0]axi_ethernet_0_m_axis_rxd_TKEEP;
   wire axi_ethernet_0_m_axis_rxd_TLAST;
   wire axi_ethernet_0_m_axis_rxd_TREADY;
   wire axi_ethernet_0_m_axis_rxd_TVALID;
+  wire [3:0]axi_gpio_0_gpio2_io_o;
   wire [31:0]axi_gpio_1_gpio2_io_o;
   wire [31:0]axi_gpio_cmac_gpio_io_o;
   wire axi_timer_0_interrupt;
@@ -203,7 +208,9 @@ module design_1
   wire cmac_usplus_0_gt_txusrclk2;
   wire cmac_usplus_0_stat_rx_aligned;
   wire cmac_usplus_0_tx_axis_tready;
-  wire [1:0]digitalpixel;
+  wire [1:0]digitalpixel_b;
+  wire [1:0]digitalpixel_t;
+  wire digpix_drive_in;
   wire dummy_port_in;
   wire gt_ref_clk_0_clk_n;
   wire gt_ref_clk_0_clk_p;
@@ -642,7 +649,8 @@ module design_1
         .s_axi_wstrb(microblaze_riscv_0_axi_periph_M03_AXI_WSTRB),
         .s_axi_wvalid(microblaze_riscv_0_axi_periph_M03_AXI_WVALID));
   design_1_axi_gpio_0_4 axi_gpio_0
-       (.gpio_io_o(led_8bits_tri_o),
+       (.gpio2_io_o(axi_gpio_0_gpio2_io_o),
+        .gpio_io_o(led_8bits_tri_o),
         .s_axi_aclk(microblaze_riscv_0_Clk),
         .s_axi_araddr(microblaze_riscv_0_axi_periph_M11_AXI_ARADDR),
         .s_axi_aresetn(rst_clk_wiz_1_100M_peripheral_aresetn),
@@ -854,6 +862,11 @@ module design_1
         .tx_axis_tuser(1'b0),
         .tx_axis_tvalid(mod0_tx_tvalid),
         .tx_preamblein({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}));
+  design_1_digpix_select_0_0 digpix_select_0
+       (.dp_b_out(digitalpixel_b),
+        .dp_t_out(digitalpixel_t),
+        .drive_in(digpix_drive_in),
+        .sel_dp({1'b0,1'b0,1'b0,1'b0}));
   assign ilconcat_0_dout = {ilconstant_1_dout, cmac_usplus_0_stat_rx_aligned, mod0_idle};
   assign ilconstant_0_dout = 1'h0;
   assign ilconstant_1_dout = 30'h00000000;
@@ -1347,7 +1360,6 @@ module design_1
         .S_AXI_WVALID(microblaze_riscv_0_axi_periph_M06_AXI_WVALID),
         .T0_sync_N(T0_sync_N),
         .T0_sync_P(T0_sync_P),
-        .digitalpixel(digitalpixel),
         .int_reset_n(timepix_gpio_AXI_0_int_reset_n),
         .pwr_en(pwr_en),
         .pwr_good(pwr_good),

@@ -22,6 +22,8 @@
 #include "TP4_main.h"
 #include "xaxiethernet_hw.h"
 
+//Comment this out when building for flash
+#define SKIP_REBOOT
 //////////////////// GLOBAL VARIABLES ///////////////////////////////
 static u8 send_buf[UDP_SEND_BUFSIZE];
 
@@ -173,6 +175,7 @@ int main ()
 		
 	}
 	u8 count;
+	#ifndef SKIP_REBOOT
 	if (boot_flag == 0) {
 		/* Cold boot: xemac_add just switched the DP83867IS from RGMII strap
 		 * mode to SGMII, starting the 625 MHz LVDS clock. The SGMII ISERDES
@@ -190,14 +193,16 @@ int main ()
 		xil_printf("Resetting...\r\n");
 		software_reset();
 	}
+	#endif
 	xil_printf("Waiting for copper link...\r\n");
 		for (count = 0; count < 40; count++){
 			msleep(100);
 			Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR, 0x80 | count);
 		}
 	xil_printf("Copper link wait done.\r\n");
-
-
+	PHY_WriteExt(0x0170, 0x80F);
+	PHY_WriteExt(0x1D5, 0xf508);
+	PHY_DumpRegs();
 	netif_set_default(my_netif_ptr);
 
 	/* specify that the network if is up */
@@ -538,6 +543,8 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      xil_printf("WR ");
 #endif
 	      reg_addr = (cmdp[4]<<8) + cmdp[5];
+		  //When turning HB on or off, read out the PHY regs
+		  //if (reg_addr == 0x4c02) PHY_DumpRegs();
 	      i = 1;
 	      while (i < p->len) {
 		    if (i == 1)
@@ -562,8 +569,10 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	        i += 4;
 	      }
 	      //xil_printf("Ser_no = %d \n\r", ser_no);
-	      if ((ser_no != last_cmd_pkt_ser_no + 1))// && (last_cmd_pkt_ser_no != -1))
-	    	  xil_printf("Error, ser_no %d, skipped %d packets\n\r",ser_no, ser_no - last_cmd_pkt_ser_no - 1);
+	      if (ser_no == last_cmd_pkt_ser_no )// && (last_cmd_pkt_ser_no != -1))
+	    	  xil_printf("Error, ser_no %04x, repeated, reg %04x, \n\r",ser_no, reg_addr);
+	      else if ((ser_no != last_cmd_pkt_ser_no + 1))// && (last_cmd_pkt_ser_no != -1))
+	    	  xil_printf("Error, ser_no %04x, skipped %d packets\n\r",ser_no, ser_no - last_cmd_pkt_ser_no - 1);
 	      last_cmd_pkt_ser_no = ser_no;
 	      Xil_Out32(SEND_CMD_ADDR,0);     // a write here sends the command
 	      //Make this blocking, by waiting a time proportional to the
@@ -584,7 +593,7 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	          write_resp_errors++;
 	       }
 	        else {
-	  //        xil_printf("Success %x\n", cmd);
+	  //If all is well, send the ACK
 	          send_ok(ser_no);
 	        }
 
@@ -610,7 +619,9 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	        word |= cmdp[i+1] << 16;
 	        word |= cmdp[i+2] << 8;
 	        word |= cmdp[i+3];
-#ifdef PRINT_PKT_MSG
+#ifdef PRINT_PKT_MSG	      if (ser_no == last_cmd_pkt_ser_no)// && (last_cmd_pkt_ser_no != -1))
+	    	  xil_printf("Error, ser_no %d, repeated \n\r",ser_no);
+
 	        if (i < 8) xil_printf("%08x ", word);
 #endif
 	        Xil_Out32(CMD_OUT_ADDR,word);
@@ -620,10 +631,7 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      //Make this blocking, by waiting a time proportional to the
 	      //  command length.  Commands are 5 bytes + the payload length.
 	      //  At 40MHz, a byte takes 200ns.  So we'd like to wait something like
-	      //  .2*(5+4*len)us.  Maybe 2 clocks per count, = 20ns.
-	      //  So count to (1*.8len)*50 = 50 +40*len
-	      //wait_time = 50+40*(p->len);
-	      //for (delay = 0; delay < wait_time; delay++);
+	      //  .2*(5+4*len)us.  
 		  wait_time = 0.8*(p->len) + 1;  //in us
 		  usleep(wait_time);
 #ifdef PRINT_PKT_MSG
@@ -639,6 +647,8 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      }
 	     break;
 	    case 0x20:
+			//PHY_DumpRegs();
+
 	    	hk_interval_timer = 0;
 	    	HK_rate = cmdp[1];
 	    	//I added the following to read out some of the TEMAC registers to understand why
@@ -684,13 +694,13 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 
 	    case 0x30:       // open shutter
 	    	//Pulse the T0_Sync high then low
-	        Xil_Out32(T0_SYNC_ADDR, 1);
-	        Xil_Out32(T0_SYNC_ADDR, 0);
+	        //Xil_Out32(T0_SYNC_ADDR, 1);
+	        //Xil_Out32(T0_SYNC_ADDR, 0);
 	        //Try the T0Sync Start Command
-	      WriteASICReg32(0x8051, 0x9);
+	      //WriteASICReg32(0x8051, 0x9);
 	      Xil_Out32(SHUTTER_ADDR, 1);
 		  //Clear out the ASIC response to the WriteASIC command
-		  empty_fifo(); 
+		  //empty_fifo(); 
 	      xil_printf("Opening Shutter\n\r");
 	      break;
 	    case 0x31:       // close shutter
@@ -709,7 +719,12 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	    	Write_GPIO(3, CENTROID_EPS_MASK, *(u16*)(cmdp+4));
 	    	Write_GPIO(2, CENTROID_LOW_PIX_MASK, *(u16*)(cmdp+6));
 	    	Write_GPIO(2, CENTROID_HIGH_PIX_MASK, *(u16*)(cmdp+8));
+			break;
 #endif
+		case 0x41:
+		//Turn on (or off) one or more of the DIGPIX bits
+		Xil_Out32(XPAR_AXI_GPIO_0_BASEADDR + 8, cmdp[1] & 0xf);
+
 		}
 		pbuf_free(p);
 
@@ -831,24 +846,25 @@ int check_wresponse(int cmd)
   i=0;      // index into 32 bit values
   k=0;      // index into nibble counter
 
+//Wait for data in the FIFO, maximum of 500us for most writes, 60s for ADC trigger
   do {
     fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;  // The LSB is the FIFO Empty flag
     i++;
-    //From Claude:
-	if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting    
-	if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
+ 	u16 sleeptime = (cmd == 0xa033) ? 6000 : 50;
+	usleep(sleeptime);
+	if (i > 10) return 1;             // Timeout after trying long enough
   } while (fifo_empty);
-  for (delay=0; delay<800; delay++) {}                  // wait for more data to come in
-  i=0;
+// Chec that it is a write command
   read = Xil_In32(SC_IN_ADDR) & 1;        // read or write response
+  i=0;
+//Wait a maximum of 100us for the rest of the data
   do {
     fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;  // The LSB is the FIFO Empty flag
     i++;
-    //From Claude:
-    if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting
-    if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
-  }
-  while (fifo_empty);
+	usleep(10);
+    if (i > 10) return 1;             // Timeout after trying long enough
+  }while (fifo_empty);
+  //Read out the address word for comparison to commaded valu
   cmd_resp = Xil_In32(SC_IN_ADDR) >> 8;   // command being responded to
   if (read) {
     return 1;
@@ -1346,3 +1362,144 @@ void print_eth_stats(void) {
         Xil_In32(base + XAE_RXFL_OFFSET),       // 0x290
         Xil_In32(base + XAE_RXFCSERL_OFFSET));  // 0x298
 }
+
+/* ---------- DP83867IS PHY register debug access ----------
+ * Five functions callable directly from the JTAG/GDB debugger while paused
+ * anywhere after xemac_add() has run (i.e. inside the main loop).
+ *
+ * Debugger quick-start (Vitis "Expressions" pane or GDB console):
+ *   PHY_DumpRegs()               -- full register dump to UART
+ *   PHY_Read(0x11)               -- PHYSTS: speed/duplex/link decoded
+ *   PHY_Read(0x01)               -- BMSR: check link-up and autoneg-complete
+ *   PHY_Write(0x00, 0x9140)      -- SW reset + restart autoneg
+ *   PHY_ReadExt(0x0032)          -- SGMII/RGMII control extended register
+ *   PHY_WriteExt(0x00D3, 0x0080) -- force SGMII autoneg enable in ext reg
+ *
+ * The XAxiEthernet instance is heap-allocated by the lwIP adapter and reached
+ * via my_netif_ptr->state (struct xemac_s) -> state (xaxiemacif_s).
+ * phyaddrforemac: set by lwIP detect_phy() during xemac_add().
+ * Extended helpers: in xaxiemacif_physpeed.c, no public header.
+ */
+extern u32_t phyaddrforemac;
+
+extern void XAxiEthernet_PhyReadExtended(XAxiEthernet *InstancePtr,
+        u32 PhyAddress, u32 RegisterNum, u16 *PhyDataPtr);
+extern void XAxiEthernet_PhyWriteExtended(XAxiEthernet *InstancePtr,
+        u32 PhyAddress, u32 RegisterNum, u16 PhyData);
+
+static XAxiEthernet *phy_get_mac(void)
+{
+    struct xemac_s *xemac = (struct xemac_s *)my_netif_ptr->state;
+    xaxiemacif_s   *axif  = (xaxiemacif_s *)xemac->state;
+    return &axif->axi_ethernet;
+}
+
+u16 PHY_Read(u32 reg)
+{
+    u16 val;
+    XAxiEthernet_PhyRead(phy_get_mac(), phyaddrforemac, reg, &val);
+    xil_printf("PHY[%02x] = 0x%04x\r\n", (unsigned)reg, (unsigned)val);
+    return val;
+}
+
+void PHY_Write(u32 reg, u16 data)
+{
+    XAxiEthernet_PhyWrite(phy_get_mac(), phyaddrforemac, reg, data);
+    xil_printf("PHY[%02x] <= 0x%04x\r\n", (unsigned)reg, (unsigned)data);
+}
+
+/* Extended registers use MMD DEVAD=0x1F (TI vendor space) via REGCR/ADDAR. */
+u16 PHY_ReadExt(u32 reg)
+{
+    u16 val;
+    XAxiEthernet_PhyReadExtended(phy_get_mac(), phyaddrforemac, reg, &val);
+    xil_printf("PHY_EXT[%04x] = 0x%04x\r\n", (unsigned)reg, (unsigned)val);
+    return val;
+}
+
+void PHY_WriteExt(u32 reg, u16 data)
+{
+    XAxiEthernet_PhyWriteExtended(phy_get_mac(), phyaddrforemac, reg, data);
+    xil_printf("PHY_EXT[%04x] <= 0x%04x\r\n", (unsigned)reg, (unsigned)data);
+}
+
+void PHY_DumpRegs(void)
+{
+    xil_printf("\r\n=== DP83867IS PHY Dump (MDIO addr=%u) ===\r\n",
+               (unsigned)phyaddrforemac);
+    xil_printf("-- Standard IEEE 802.3 Clause-22 --\r\n");
+    PHY_Read(0x00);  /* BMCR:   autoneg en, speed sel, duplex, sw-reset */
+    PHY_Read(0x01);  /* BMSR:   link status, autoneg complete, caps     */
+    PHY_Read(0x02);  /* PHYID1: expect 0x2000 (TI OUI)                 */
+    PHY_Read(0x03);  /* PHYID2: expect 0xA231 (DP83867)                */
+    PHY_Read(0x04);  /* ANAR:   speeds/duplex we advertise              */
+    PHY_Read(0x05);  /* ANLPAR: link partner's advertisement            */
+    PHY_Read(0x06);  /* ANER:   autoneg expansion / page received       */
+    PHY_Read(0x09);  /* 1KTCR:  1G ctrl (master/slave cfg, 1G advert)  */
+    PHY_Read(0x0A);  /* 1KSTSR: 1G status (master/slave resolved)      */
+    PHY_Read(0x0F);  /* ESTSR:  extended status (1000BASE-X caps)      */
+    xil_printf("-- DP83867 Vendor-Specific Regs --\r\n");
+    PHY_Read(0x10);  /* PHYCR:  SGMII_EN[11], auto-MDIX[5:0]          */
+    PHY_Read(0x11);  /* PHYSTS: speed/duplex/link decoded (read-only)  */
+    PHY_Read(0x12);  /* MICR:   interrupt mask control                 */
+    PHY_Read(0x13);  /* ISR:    interrupt status (clears on read!)     */
+    PHY_Read(0x14);  /* FC:     false carrier sense counter            */
+    PHY_Read(0x15);  /* RECR:   receive error counter                  */
+    PHY_Read(0x16);  /* BISCR:  BIST and loopback control              */
+    PHY_Read(0x17);  /* MII interrupt status 2                         */
+    PHY_Read(0x1C);  /* CDCR:   cable diagnostic control/result        */
+    PHY_Read(0x1F);  /* PHY Control 2                                  */
+    xil_printf("-- Extended Regs (MMD DEVAD=0x1F) --\r\n");
+    PHY_ReadExt(0x0032); /* SGMII/RGMII ctrl: SGMII_EN at bit 11      */
+    PHY_ReadExt(0x0086); /* RGMII delay control                        */
+    PHY_ReadExt(0x00D3); /* SGMII autoneg type (bit 7 = autoneg en)   */
+    PHY_ReadExt(0x0170); /* SGMII Clock MUX   */
+    PHY_ReadExt(0x01D5); /* Prog Gain   */
+    PHY_ReadExt(0x225); /* MSE regs   */
+    PHY_ReadExt(0x265); /* MSE regs   */
+    PHY_ReadExt(0x2A5); /* MSE regs   */
+    PHY_ReadExt(0x2E5); /* MSE regs   */
+    xil_printf("=== End PHY Dump ===\r\n\r\n");
+}
+/*
+int check_wresponse(int cmd)
+{
+  int i,j,k;
+  int fifo_empty;
+  int read;
+  int cmd_resp;
+
+  i=0;      // index into 32 bit values
+  k=0;      // index into nibble counter
+
+  do {
+    fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;  // The LSB is the FIFO Empty flag
+    i++;
+    //From Claude:
+	if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting    
+	if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
+  } while (fifo_empty);
+  for (delay=0; delay<800; delay++) {}                  // wait for more data to come in
+  i=0;
+  read = Xil_In32(SC_IN_ADDR) & 1;        // read or write response
+  do {
+    fifo_empty = Xil_In32(SC_IN_ADDR+4) & 1;  // The LSB is the FIFO Empty flag
+    i++;
+    //From Claude:
+    if ((i & 0xFFF) == 0) xemacif_input(my_netif_ptr);  // keep draining Eth FIFO while waiting
+    if (i > 0xFFFFFF) return 1;             // Timeout after trying long enough
+  }while (fifo_empty);
+  cmd_resp = Xil_In32(SC_IN_ADDR) >> 8;   // command being responded to
+  if (read) {
+    return 1;
+  }
+//  xil_printf("Received register readback for %x\n", cmd_resp);
+  if (cmd_resp != cmd)
+  {
+	xil_printf("Write Resp Fail, cmd = %x resp = %x\n\r", cmd, cmd_resp);
+    return 1;
+  }
+  else
+    return 0;
+}
+*/

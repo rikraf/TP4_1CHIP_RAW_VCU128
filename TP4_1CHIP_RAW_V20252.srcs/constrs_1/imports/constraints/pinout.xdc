@@ -17,8 +17,10 @@ set_property PACKAGE_PIN E17 [get_ports T0_sync_N]
 
 set_property PACKAGE_PIN E26 [get_ports reset_P]
 set_property PACKAGE_PIN G21 [get_ports refclk_40_P]
-set_property PACKAGE_PIN D17 [get_ports {digitalpixel[0]}]
-set_property PACKAGE_PIN D16 [get_ports {digitalpixel[1]}]
+set_property PACKAGE_PIN D17 [get_ports {digitalpixel_b[0]}]
+set_property PACKAGE_PIN D16 [get_ports {digitalpixel_b[1]}]
+set_property PACKAGE_PIN B21 [get_ports {digitalpixel_t[0]}]
+set_property PACKAGE_PIN B20 [get_ports {digitalpixel_t[1]}]
 
 ## FOR THE WB BOARD
 set_property PACKAGE_PIN AV42 [get_ports GT_REFCLK_P]
@@ -76,8 +78,10 @@ set_property IOSTANDARD LVDS [get_ports reset_P]
 set_property IOSTANDARD LVDS [get_ports reset_N]
 set_property IOSTANDARD LVDS [get_ports refclk_40_P]
 set_property IOSTANDARD LVDS [get_ports refclk_40_N]
-set_property IOSTANDARD LVCMOS18 [get_ports {digitalpixel[0]}]
-set_property IOSTANDARD LVCMOS18 [get_ports {digitalpixel[1]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {digitalpixel_b[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {digitalpixel_b[1]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {digitalpixel_t[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {digitalpixel_t[1]}]
 set_property PULLTYPE PULLUP [get_ports pwr_en]
 set_property IOSTANDARD LVCMOS18 [get_ports pwr_en]
 set_property IOSTANDARD LVCMOS18 [get_ports pwr_good]
@@ -95,8 +99,10 @@ set_property IOSTANDARD LVCMOS18 [get_ports qsfp3_lpmode]
 
 
 
-set_property PACKAGE_PIN BL25 [get_ports clk312_out]
-set_property IOSTANDARD LVCMOS18 [get_ports clk312_out]
+#set_property PACKAGE_PIN BL25 [get_ports clk312_out]
+#set_property IOSTANDARD LVCMOS18 [get_ports clk312_out]
+set_property PACKAGE_PIN BL25 [get_ports digpix_drive_in]
+set_property IOSTANDARD LVCMOS18 [get_ports digpix_drive_in]
 
 
 

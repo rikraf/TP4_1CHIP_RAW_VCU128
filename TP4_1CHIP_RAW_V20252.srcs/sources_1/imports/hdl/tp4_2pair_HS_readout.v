@@ -65,10 +65,10 @@ module tp4_2pair_HS_readout(
     
 
     //Instantiate a SimpleRx module for one pair each top and bottom
-    wire [63:0] top_data_raw;
-    wire [63:0] bot_data_raw;
-    wire top_val;
-    wire bot_val;
+    (* keep="true" *) wire [63:0] top_data_raw;
+    (* keep="true" *) wire [63:0] bot_data_raw;
+    (* keep="true" *) wire top_val;
+    (* keep="true" *) wire bot_val;
     wire top_synced;
     wire bot_synced;
     wire ref_clk_top_out;

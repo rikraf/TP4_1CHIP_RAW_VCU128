@@ -511,12 +511,11 @@ vcom -work axi_uartlite_v2_0_39 -93  -incr \
 
 vcom -work xil_defaultlib -93  -incr \
 "../../../bd/design_1/ip/design_1_axi_uartlite_0_0/sim/design_1_axi_uartlite_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_4/sim/design_1_axi_gpio_0_4.vhd" \
 
 vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l microblaze_riscv_v1_0_7 -l xil_defaultlib -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_lite_ipif_v3_0_4 -l axi_intc_v4_1_22 -l mdm_riscv_v1_0_7 -l axi_timer_v2_0_37 -l axi_ethernet_buffer_v2_0_26 -l xbip_utils_v3_0_15 -l mult_gen_v12_0_24 -l tri_mode_ethernet_mac_v9_0_39 -l gig_ethernet_pcs_pma_v17_0_0 -l c_reg_fd_v12_0_11 -l c_shift_ram_v12_0_20 -l xbip_dsp48_wrapper_v3_0_7 -l xbip_pipe_v3_0_11 -l c_addsub_v12_0_21 -l c_counter_binary_v12_0_22 -l util_vector_logic_v2_0_5 -l axi_fifo_mm_s_v4_3_7 -l gtwizard_ultrascale_v1_7_22 -l cmac_usplus_v3_1_24 -l interrupt_control_v3_1_5 -l axi_gpio_v2_0_37 -l axi_iic_v2_1_11 -l axi_uartlite_v2_0_39 \
+"../../../bd/design_1/ip/design_1_digpix_select_0_0/sim/design_1_digpix_select_0_0.v" \
 "../../../bd/design_1/sim/design_1.v" \
-
-vcom -work xil_defaultlib -93  -incr \
-"../../../bd/design_1/ip/design_1_axi_gpio_0_4/sim/design_1_axi_gpio_0_4.vhd" \
 
 vlog -work xil_defaultlib \
 "glbl.v"

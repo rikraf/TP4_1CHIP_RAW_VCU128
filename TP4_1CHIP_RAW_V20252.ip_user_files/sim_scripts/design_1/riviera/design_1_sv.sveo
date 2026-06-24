@@ -92,6 +92,7 @@ design_1_sv your_instance_name (
   .IIC_0_sda_t(IIC_0_sda_t), // output wire IIC_0_sda_t
   .rs232_uart_0_rxd(rs232_uart_0_rxd), // input wire rs232_uart_0_rxd
   .rs232_uart_0_txd(rs232_uart_0_txd), // output wire rs232_uart_0_txd
+  .led_8bits_tri_o(led_8bits_tri_o), // output wire [7:0] led_8bits_tri_o
   .reset_0(reset_0), // input wire reset_0
   .dummy_port_in(dummy_port_in), // input wire dummy_port_in
   .qsfp3_resetl(qsfp3_resetl), // output wire qsfp3_resetl
@@ -102,7 +103,7 @@ design_1_sv your_instance_name (
   .SC_data_in_P(SC_data_in_P), // output wire SC_data_in_P
   .SC_data_in_N(SC_data_in_N), // output wire SC_data_in_N
   .refclk_40_N(refclk_40_N), // output wire refclk_40_N
-  .digitalpixel(digitalpixel), // output wire [1:0] digitalpixel
+  .digitalpixel_b(digitalpixel_b), // output wire [1:0] digitalpixel_b
   .reset_P(reset_P), // output wire reset_P
   .shutter_P(shutter_P), // output wire shutter_P
   .pwr_en(pwr_en), // output wire pwr_en
@@ -124,7 +125,8 @@ design_1_sv your_instance_name (
   .TP4_testpoint_p(TP4_testpoint_p), // input wire TP4_testpoint_p
   .TP4_testpoint_n(TP4_testpoint_n), // input wire TP4_testpoint_n
   .TP4_testpoint_buf(TP4_testpoint_buf), // output wire [0:0] TP4_testpoint_buf
-  .led_8bits_tri_o(led_8bits_tri_o) // output wire [7:0] led_8bits_tri_o
+  .digitalpixel_t(digitalpixel_t), // output wire [1:0] digitalpixel_t
+  .digpix_drive_in(digpix_drive_in) // input wire digpix_drive_in
 );
 // INST_TAG_END ------  End cut for WRAPPER INSTANTIATION Template  ------
 

@@ -159,6 +159,7 @@ verilog xil_defaultlib -i "../../../../../../../../opt/2025.2/data/rsb/busdef" -
 "../../../bd/design_1/ip/design_1_timepix_gpio_AXI_0_0/sim/design_1_timepix_gpio_AXI_0_0.v" \
 "../../../bd/design_1/ip/design_1_timepix4_sc_in_AXI_0_0/sim/design_1_timepix4_sc_in_AXI_0_0.v" \
 "../../../bd/design_1/ip/design_1_mod0_0/sim/design_1_mod0_0.v" \
+"../../../bd/design_1/ip/design_1_digpix_select_0_0/sim/design_1_digpix_select_0_0.v" \
 "../../../bd/design_1/sim/design_1.v" \
 
 verilog xil_defaultlib "glbl.v"

@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x94408897EDD3CF23",
+      "boundary_crc": "0x6B478B3C2ED25B51",
       "device": "xcvu37p-fsvh2892-2L-e",
       "gen_directory": "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -53,7 +53,8 @@
       "ilconcat_0": "",
       "ilconstant_1": "",
       "axi_uartlite_0": "",
-      "axi_gpio_0": ""
+      "axi_gpio_0": "",
+      "digpix_select_0": ""
     },
     "interface_ports": {
       "CLK_IN1_D_0": {
@@ -383,7 +384,7 @@
       "refclk_40_N": {
         "direction": "O"
       },
-      "digitalpixel": {
+      "digitalpixel_b": {
         "direction": "O",
         "left": "1",
         "right": "0"
@@ -470,31 +471,6 @@
       "TP4_testpoint_n": {
         "direction": "I"
       },
-      "clk312_out": {
-        "type": "clk",
-        "direction": "O",
-        "parameters": {
-          "CLK_DOMAIN": {
-            "value": "bd_929b_pcs_pma_0_clk312_out",
-            "value_src": "default_prop"
-          },
-          "FREQ_HZ": {
-            "value": "312500000"
-          },
-          "FREQ_TOLERANCE_HZ": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "PHASE": {
-            "value": "0",
-            "value_src": "const_prop"
-          }
-        }
-      },
       "TP4_testpoint_buf": {
         "type": "clk",
         "direction": "O",
@@ -522,6 +498,14 @@
             "value_src": "default"
           }
         }
+      },
+      "digitalpixel_t": {
+        "direction": "O",
+        "left": "1",
+        "right": "0"
+      },
+      "digpix_drive_in": {
+        "direction": "I"
       }
     },
     "components": {
@@ -3114,11 +3098,53 @@
         "inst_hier_path": "axi_gpio_0",
         "has_run_ip_tcl": "true",
         "parameters": {
+          "C_ALL_OUTPUTS_2": {
+            "value": "1"
+          },
+          "C_GPIO2_WIDTH": {
+            "value": "4"
+          },
+          "C_IS_DUAL": {
+            "value": "1"
+          },
           "GPIO_BOARD_INTERFACE": {
             "value": "led_8bits"
           },
           "USE_BOARD_FLOW": {
             "value": "true"
+          }
+        }
+      },
+      "digpix_select_0": {
+        "vlnv": "xilinx.com:module_ref:digpix_select:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_digpix_select_0_0",
+        "xci_path": "ip/design_1_digpix_select_0_0/design_1_digpix_select_0_0.xci",
+        "inst_hier_path": "digpix_select_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "digpix_select",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "drive_in": {
+            "direction": "I"
+          },
+          "sel_dp": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "dp_t_out": {
+            "direction": "O",
+            "left": "1",
+            "right": "0"
+          },
+          "dp_b_out": {
+            "direction": "O",
+            "left": "1",
+            "right": "0"
           }
         }
       }
@@ -3352,12 +3378,6 @@
           "util_ds_buf_0/IBUF_DS_P"
         ]
       },
-      "axi_ethernet_0_clk312_out": {
-        "ports": [
-          "axi_ethernet_0/clk312_out",
-          "clk312_out"
-        ]
-      },
       "axi_ethernet_0_fifo_interrupt": {
         "ports": [
           "axi_ethernet_0_fifo/interrupt",
@@ -3387,6 +3407,12 @@
         "ports": [
           "axi_ethernet_0/interrupt",
           "microblaze_riscv_0_xlconcat/In2"
+        ]
+      },
+      "axi_gpio_0_gpio2_io_o": {
+        "ports": [
+          "axi_gpio_0/gpio2_io_o",
+          "digpix_select_0/sel_dp"
         ]
       },
       "axi_gpio_1_gpio2_io_o": {
@@ -3441,6 +3467,12 @@
         "ports": [
           "breakout1_0/do_3",
           "cmac_usplus_0/ctl_tx_send_lfi"
+        ]
+      },
+      "breakout1_0_do_31_20": {
+        "ports": [
+          "breakout1_0/do_31_20",
+          "cmac_usplus_0/gt_loopback_in"
         ]
       },
       "breakout1_0_do_4": {
@@ -3533,12 +3565,6 @@
           "qsfp3_lpmode"
         ]
       },
-      "breakout1_0_do_31_20": {
-        "ports": [
-          "breakout1_0/do_31_20",
-          "cmac_usplus_0/gt_loopback_in"
-        ]
-      },
       "clk_wiz_1_clk_20": {
         "ports": [
           "clk_wiz_1/clk_20",
@@ -3580,6 +3606,24 @@
         "ports": [
           "cmac_usplus_0/tx_axis_tready",
           "mod0/tx_tready"
+        ]
+      },
+      "digpix_select_0_dp_b_out": {
+        "ports": [
+          "digpix_select_0/dp_b_out",
+          "digitalpixel_b"
+        ]
+      },
+      "digpix_select_0_dp_t_out": {
+        "ports": [
+          "digpix_select_0/dp_t_out",
+          "digitalpixel_t"
+        ]
+      },
+      "drive_in_0_1": {
+        "ports": [
+          "digpix_drive_in",
+          "digpix_select_0/drive_in"
         ]
       },
       "dummy_port_in_1": {
@@ -3703,8 +3747,8 @@
           "axi_iic_0/s_axi_aclk",
           "axi_gpio_1/s_axi_aclk",
           "axi_uartlite_0/s_axi_aclk",
-          "mod0/clk100",
-          "axi_gpio_0/s_axi_aclk"
+          "axi_gpio_0/s_axi_aclk",
+          "mod0/clk100"
         ]
       },
       "microblaze_riscv_0_intr": {
@@ -3839,12 +3883,6 @@
         "ports": [
           "timepix_gpio_AXI_0/T0_sync_P",
           "T0_sync_P"
-        ]
-      },
-      "timepix_gpio_AXI_0_digitalpixel": {
-        "ports": [
-          "timepix_gpio_AXI_0/digitalpixel",
-          "digitalpixel"
         ]
       },
       "timepix_gpio_AXI_0_int_reset_n": {

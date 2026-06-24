@@ -508,12 +508,11 @@ vcom -work axi_uartlite_v2_0_39 -64 -93  \
 
 vcom -work xil_defaultlib -64 -93  \
 "../../../bd/design_1/ip/design_1_axi_uartlite_0_0/sim/design_1_axi_uartlite_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_4/sim/design_1_axi_gpio_0_4.vhd" \
 
 vlog -work xil_defaultlib -64 -incr -mfcu  "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/f0b6/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/00fe/hdl/verilog" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../../../../../opt/2025.2/data/rsb/busdef" "+incdir+/opt/2025.2/data/xilinx_vip/include" \
+"../../../bd/design_1/ip/design_1_digpix_select_0_0/sim/design_1_digpix_select_0_0.v" \
 "../../../bd/design_1/sim/design_1.v" \
-
-vcom -work xil_defaultlib -64 -93  \
-"../../../bd/design_1/ip/design_1_axi_gpio_0_4/sim/design_1_axi_gpio_0_4.vhd" \
 
 vlog -work xil_defaultlib \
 "glbl.v"
