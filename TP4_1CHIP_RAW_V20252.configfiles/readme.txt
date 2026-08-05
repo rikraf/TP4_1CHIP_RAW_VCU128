@@ -33,4 +33,5 @@ My file naming scheme is that the number goes with the gateware (Vivado) compile
 		Pattern[2]  	"	DP_T[0]		
 		Pattern[3]  	"	DP_T[1]
 	(312.5MHz clock no longer output on J13)
+11b: Fixed first boot thing (had forgot to undefine SKIP_REBOOT)
 		

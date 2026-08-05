@@ -23,9 +23,10 @@
 #include "xaxiethernet_hw.h"
 
 //Comment this out when building for flash
-#define SKIP_REBOOT
+//#define SKIP_REBOOT
 //////////////////// GLOBAL VARIABLES ///////////////////////////////
 static u8 send_buf[UDP_SEND_BUFSIZE];
+static u8 hk_send_buf[64];
 
 //These timers are used for TCP
 volatile int TcpFastTmrFlag;
@@ -646,6 +647,45 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      	  read_resp_errors++;
 	      }
 	     break;
+
+		case 0x18:
+			//Bulk pixel read through the slow control system
+			//We send a read request to reg 0x4203/0xC203 32 times,
+			// each time reading back 32B (256b) of data, plus 8B of overhead, from the register
+			//After the 32 read requests, there shoul be 32 * 40B = 1280B in the SC FIFO
+			//We package this up into a UDP packet and send it.
+			//We do the above 112 times, so 112 UDP packets
+			delay = 0;  //Weird, compiler needs a statement before a variable def?
+			u8 num_packets = 0;
+			u8 num_reads = 0;
+			u8 top = cmdp[1] & 1;
+  			u8 send_buf[UDP_SEND_BUFSIZE];
+			for (num_packets = 0; num_packets < 112; num_packets++)
+				{
+				xil_printf("sending bulk read command\n\r");
+				for (num_reads = 0; num_reads < 32; num_reads++)
+					{
+						//The word to be shifted out starts with the 0xaa header, then 16'h0001 (= read)
+						// then teh 16b register address
+						Xil_Out32(CMD_OUT_ADDR,0xaa000100 | (top ? 0xC2 : 0x42));
+						Xil_Out32(CMD_OUT_ADDR,0x03000000);
+	      				Xil_Out32(SEND_CMD_ADDR,0);     // a write here sends the command
+						//we need to wait for the ata to come back before sending another command
+						// the response is 256 + 40b overhead, 296b at 40MHz, 7.4us
+						usleep(10);
+					}
+					Status = read_bulk_resp(send_buf);
+					if (Status !=0) xil_printf("read_bulk_resp error code %d\n\r", Status);
+					else
+					{
+						cmd_pbuf = pbuf_alloc(PBUF_TRANSPORT, 1280, PBUF_RAM);
+						memcpy(cmd_pbuf->payload,send_buf,1280);
+						udp_send(cmd_pcb, cmd_pbuf);
+						pbuf_free(cmd_pbuf);
+					}
+				}
+				break;
+				
 	    case 0x20:
 			//PHY_DumpRegs();
 
@@ -691,6 +731,7 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      break;
 	    case 0x25:        // Write i2c MUX
 	      SetIICMux(1);
+		  break;
 
 	    case 0x30:       // open shutter
 	    	//Pulse the T0_Sync high then low
@@ -762,8 +803,8 @@ int read_response(int cmd, int words)
   u32 packet_fifo_count;
   u32 buf;
   char temp[9];
-#define UDP_SEND_BUFSIZE 1440
-  u8 send_buf[UDP_SEND_BUFSIZE];
+//#define UDP_SEND_BUFSIZE 1440 // this is defined in TP4_main.h
+  //u8 send_buf[UDP_SEND_BUFSIZE];  //defined globally
   int i,j,k;
   //int fifo_empty;
   int read;
@@ -880,7 +921,7 @@ int check_wresponse(int cmd)
 }
 static void send_ok(u16 ser_no)
 {
-  u8 send_buf[24];
+  //u8 send_buf[24];
   //xil_printf("%d ",ser_no);
   //if (ser_no != last_write_resp_serno+1)xil_printf("***\n ");
   //last_write_resp_serno = ser_no;
@@ -900,7 +941,7 @@ static void udp_hk_packet_send(int len)
 	//debug_eth_fifo();
 	xil_printf("Sending HK packet\n\r");
 	cmd_pbuf = pbuf_alloc(PBUF_TRANSPORT, len, PBUF_RAM);
-	memcpy(cmd_pbuf->payload,send_buf,len);
+	memcpy(cmd_pbuf->payload,hk_send_buf,len);
 	err_t err = udp_send(hk_pcb, cmd_pbuf);
 	if (err != ERR_OK) xil_printf("Error %d", err);
 	pbuf_free(cmd_pbuf);
@@ -917,9 +958,9 @@ void SendHK(void)
 			xil_printf("Error waiting for bus!\n");
 			break;
 			}
-		XIic_Recv(IIC_BASE_ADDRESS, TEMPSENSOR1 + which_temp, send_buf + 2*which_temp, 2, XIIC_STOP);
-		//xil_printf("%d %d \n\r", send_buf[2*which_temp],send_buf[2*which_temp+1]);
-		//xil_printf("Temp%d %d \n\r", which_temp, ((send_buf[2*which_temp])<<4) + ((send_buf[2*which_temp+1])>>4));
+		XIic_Recv(IIC_BASE_ADDRESS, TEMPSENSOR1 + which_temp, hk_send_buf + 2*which_temp, 2, XIIC_STOP);
+		//xil_printf("%d %d \n\r", hk_send_buf[2*which_temp],hk_send_buf[2*which_temp+1]);
+		//xil_printf("Temp%d %d \n\r", which_temp, ((hk_send_buf[2*which_temp])<<4) + ((hk_send_buf[2*which_temp+1])>>4));
 		if (XIic_WaitBusFree(IIC_BASE_ADDRESS) != XST_SUCCESS) {
 			xil_printf("Error waiting for bus 2!\n");
 			break;
@@ -968,8 +1009,8 @@ void SendHK(void)
 		u32 adc_val = Read_TP4_ADC();
 		//xil_printf("HK val %d = %d\n", which_temp, adc_val);
 		//ADC values are 32b but just keep the top 16 and pack them Big-Endian
-		*(send_buf + 8 + 2*which_temp) = adc_val>>24;
-		*(send_buf + 9 + 2*which_temp) = adc_val>>16;
+		*(hk_send_buf + 8 + 2*which_temp) = adc_val>>24;
+		*(hk_send_buf + 9 + 2*which_temp) = adc_val>>16;
 	}
 #endif
 	udp_hk_packet_send(20);
@@ -1461,6 +1502,30 @@ void PHY_DumpRegs(void)
     PHY_ReadExt(0x2E5); /* MSE regs   */
     xil_printf("=== End PHY Dump ===\r\n\r\n");
 }
+//After we've sent 32 commands to read the CRW reg (0x4203 or 0xC203)
+// we call this to read out the SC FIFO and put it in sendbuf
+int read_bulk_resp(u8* send_buf)
+{
+  u32 fifo_count;
+  u32 i;
+  u32* p32 = (u32*)send_buf;
+  i=0;      
+  //After the 32 commands are sent, there should be 1280B in the fifo, or 320 words
+  do {
+    fifo_count = Xil_In32(SC_IN_ADDR+8) & 0x7FF;  // The bottom 11 bits are the count of words
+	xil_printf("SC FIFO count = %d\n\r", fifo_count);
+	usleep(100);
+    i++;
+    if (i > 10) return 1;                   // Timeout after trying long enough
+  } while (fifo_count < 320);                  
+//We'll just pass the whole thing along, with the headers, etc
+i = 0;
+do {
+  	*(p32+i++) =  Xil_In32(SC_IN_ADDR);
+} while (i < 320);
+return 0;
+}
+
 /*
 int check_wresponse(int cmd)
 {

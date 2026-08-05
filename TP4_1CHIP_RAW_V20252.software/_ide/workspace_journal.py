@@ -1,4 +1,4 @@
-# 2026-06-19T16:53:43.854623442
+# 2026-08-05T10:42:27.294836817
 import vitis
 
 client = vitis.create_client()
@@ -38,5 +38,7 @@ status = platform.build()
 
 comp.build()
 
-vitis.dispose()
+status = platform.build()
+
+comp.build()
 
