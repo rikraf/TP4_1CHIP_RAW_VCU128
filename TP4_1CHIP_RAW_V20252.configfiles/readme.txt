@@ -34,4 +34,6 @@ My file naming scheme is that the number goes with the gateware (Vivado) compile
 		Pattern[3]  	"	DP_T[1]
 	(312.5MHz clock no longer output on J13)
 11b: Fixed first boot thing (had forgot to undefine SKIP_REBOOT)
+11c: Implemented bulk slow control read function
+11d: Fixed that function: added 113th packet and EOC packet
 		

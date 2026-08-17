@@ -660,7 +660,7 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 			u8 num_reads = 0;
 			u8 top = cmdp[1] & 1;
   			u8 send_buf[UDP_SEND_BUFSIZE];
-			for (num_packets = 0; num_packets < 112; num_packets++)
+			for (num_packets = 0; num_packets < 113; num_packets++)
 				{
 				xil_printf("sending bulk read command\n\r");
 				for (num_reads = 0; num_reads < 32; num_reads++)
@@ -684,6 +684,14 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 						pbuf_free(cmd_pbuf);
 					}
 				}
+				//Now send an EOC packet
+						cmd_pbuf = pbuf_alloc(PBUF_TRANSPORT, 4, PBUF_RAM);
+						u32* p32 = (u32*)send_buf;
+						*p32 = 0xFFFFFFFE;
+						memcpy(cmd_pbuf->payload,send_buf,4);
+						udp_send(cmd_pcb, cmd_pbuf);
+						pbuf_free(cmd_pbuf);
+				
 				break;
 				
 	    case 0x20:
