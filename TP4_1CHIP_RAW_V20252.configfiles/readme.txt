@@ -36,4 +36,5 @@ My file naming scheme is that the number goes with the gateware (Vivado) compile
 11b: Fixed first boot thing (had forgot to undefine SKIP_REBOOT)
 11c: Implemented bulk slow control read function
 11d: Fixed that function: added 113th packet and EOC packet
+12a: I removed the debug cores and added some timing constraints to resolve the methodology errors.
 		

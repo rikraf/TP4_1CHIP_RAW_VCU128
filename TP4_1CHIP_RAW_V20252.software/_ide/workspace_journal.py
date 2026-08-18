@@ -10,3 +10,5 @@ status = platform.build()
 comp = client.get_component(name="TP4_service")
 comp.build()
 
+vitis.dispose()
+

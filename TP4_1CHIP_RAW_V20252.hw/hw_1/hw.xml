@@ -13,7 +13,7 @@
       <Properties Property="PROGRAM.CFG_PROGRAM" value="1"/>
       <Properties Property="PROGRAM.CHECKSUM" value="0"/>
       <Properties Property="PROGRAM.ERASE" value="1"/>
-      <Properties Property="PROGRAM.FILES" value="$_project_name_.configfiles/TP4_1CHIP_RAW_11d.mcs"/>
+      <Properties Property="PROGRAM.FILES" value="$_project_name_.configfiles/TP4_1CHIP_RAW_12a.mcs"/>
       <Properties Property="PROGRAM.PRM_FILE" value=""/>
       <Properties Property="PROGRAM.UNUSED_PIN_TERMINATION" value="pull-none"/>
       <Properties Property="PROGRAM.VERIFY" value="1"/>
@@ -23,7 +23,7 @@
     <Object name="xcvu37p_0" gui_info="">
       <Properties Property="FULL_PROBES.FILE" value="$_project_name_.runs/impl_1/design_1_wrapper.ltx"/>
       <Properties Property="PROBES.FILE" value="$_project_name_.runs/impl_1/design_1_wrapper.ltx"/>
-      <Properties Property="PROGRAM.HW_BITSTREAM" value=""/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="/opt/2025.2/data/xicom/cfgmem/bitfile/spi_xcvu37p_pullnone.bit"/>
       <Properties Property="PROGRAM.HW_CFGMEM_PART" value="mt25qu02g-spi-x1_x2_x4"/>
       <Properties Property="SLR.COUNT" value="3"/>
     </Object>
@@ -56,7 +56,7 @@
     <Object name="SysMon" gui_info="dashboard_1=[TEMPERATURE=-130826;SCAN_RATE=1000;TRACK_TIME=1;]"/>
   </ObjectList>
   <probeset name="hw project" active="false">
-    <probe type="ila" busType="bus" source="user" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="user" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq8&apos;hXX"/>
         <Option Id="CELL_HINT" value="u_ila_0"/>
@@ -489,7 +489,7 @@
         <net name="design_1_i/mod0/inst/TOP_CC_FIFO/wr_en"/>
       </nets>
     </probe>
-    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq64&apos;hXXXX_XXXX_XXXX_XXXX"/>
         <Option Id="COMPARE_VALUE.0" value="eq64&apos;hXXXX_XXXX_XXXX_XXXX"/>
@@ -594,7 +594,7 @@
         <net name="design_1_i/mod0/inst/bot_val"/>
       </nets>
     </probe>
-    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="netlist" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq64&apos;hXXXX_XXXX_XXXX_XXXX"/>
         <Option Id="COMPARE_VALUE.0" value="eq64&apos;hXXXX_XXXX_XXXX_XXXX"/>
@@ -699,7 +699,7 @@
         <net name="design_1_i/mod0/inst/top_val"/>
       </nets>
     </probe>
-    <probe type="ila" busType="bus" source="user" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="user" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq8&apos;hXX"/>
         <Option Id="CELL_HINT" value="u_ila_0"/>
@@ -728,7 +728,7 @@
         <net name="user_probe_0[0]"/>
       </nets>
     </probe>
-    <probe type="ila" busType="bus" source="user" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="user" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq8&apos;hXX"/>
         <Option Id="CELL_HINT" value="u_ila_0"/>
@@ -757,7 +757,7 @@
         <net name="user_probe_1[0]"/>
       </nets>
     </probe>
-    <probe type="ila" busType="bus" source="user" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="user" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq8&apos;hXX"/>
         <Option Id="CELL_HINT" value="u_ila_0"/>
@@ -786,7 +786,7 @@
         <net name="user_probe_2[0]"/>
       </nets>
     </probe>
-    <probe type="ila" busType="bus" source="user" spec="ILA_V2_RT">
+    <probe type="ila" busType="net" source="user" spec="ILA_V2_RT">
       <probeOptions Id="DebugProbeParams">
         <Option Id="CAPTURE_COMPARE_VALUE" value="eq8&apos;hXX"/>
         <Option Id="CELL_HINT" value="u_ila_1"/>
