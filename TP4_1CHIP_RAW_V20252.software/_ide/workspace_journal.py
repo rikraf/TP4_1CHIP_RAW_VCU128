@@ -1,4 +1,4 @@
-# 2026-08-17T10:28:07.898705204
+# 2026-08-31T11:21:17.207944352
 import vitis
 
 client = vitis.create_client()
@@ -10,5 +10,23 @@ status = platform.build()
 comp = client.get_component(name="TP4_service")
 comp.build()
 
-vitis.dispose()
+status = platform.build()
+
+comp.build()
+
+status = platform.build()
+
+comp.build()
+
+status = platform.build()
+
+comp.build()
+
+status = platform.build()
+
+comp.build()
+
+status = platform.build()
+
+comp.build()
 

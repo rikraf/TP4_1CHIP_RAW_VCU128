@@ -3,8 +3,8 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Tue Aug 18 12:09:08 2026
-# Process ID         : 4856
+# Start of session at: Mon Aug 31 11:20:45 2026
+# Process ID         : 370449
 # Current directory  : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252
 # Command line       : vivado
 # Log file           : /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/vivado.log
@@ -13,13 +13,13 @@
 # Platform           : Ubuntu
 # Operating System   : Ubuntu 24.04.4 LTS
 # Processor Detail   : Intel(R) Core(TM) Ultra 7 265K
-# CPU Frequency      : 800.000 MHz
+# CPU Frequency      : 5360.610 MHz
 # CPU Physical cores : 20
 # CPU Logical cores  : 20
 # Host memory        : 66845 MB
 # Swap memory        : 8589 MB
 # Total Virtual      : 75435 MB
-# Available Virtual  : 74064 MB
+# Available Virtual  : 73230 MB
 #-----------------------------------------------------------
 start_gui
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:ac701:part0:1.4 available at /opt/2025.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/ac701/1.4/board.xml as part xc7a200tfbg676-2 specified in board_part file is either invalid or not available
@@ -168,388 +168,9 @@ WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4
 WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/hw_handoff/design_1_axi_ethernet_0_0.hwh' referenced by design 'bd_929b' could not be found.
 WARNING: [BD 41-2576] File '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_2026/TP4_100Gb.gen/sources_1/bd/design_1/ip/design_1_axi_ethernet_0_0/bd_0/synth/design_1_axi_ethernet_0_0.hwdef' referenced by design 'bd_929b' could not be found.
 update_compile_order -fileset sources_1
-open_bd_design {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd}
-Reading block design file </home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd>...
-Adding component instance block -- xilinx.com:ip:microblaze_riscv:1.0 - microblaze_riscv_0
-Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - dlmb_v10
-Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - ilmb_v10
-Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - dlmb_bram_if_cntlr
-Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - ilmb_bram_if_cntlr
-Adding component instance block -- xilinx.com:ip:blk_mem_gen:8.4 - lmb_bram
-Adding component instance block -- xilinx.com:ip:smartconnect:1.0 - microblaze_riscv_0_axi_periph
-Adding component instance block -- xilinx.com:ip:axi_intc:4.1 - microblaze_riscv_0_axi_intc
-Adding component instance block -- xilinx.com:inline_hdl:ilconcat:1.0 - microblaze_riscv_0_xlconcat
-Adding component instance block -- xilinx.com:ip:mdm_riscv:1.0 - mdm_1
-Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_1
-Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_clk_wiz_1_100M
-Adding component instance block -- xilinx.com:ip:axi_timer:2.0 - axi_timer_0
-Adding component instance block -- xilinx.com:ip:axi_ethernet:8.0 - axi_ethernet_0
-Adding component instance block -- xilinx.com:ip:axi_fifo_mm_s:4.3 - axi_ethernet_0_fifo
-Adding component instance block -- xilinx.com:ip:cmac_usplus:3.1 - cmac_usplus_0
-Adding component instance block -- xilinx.com:inline_hdl:ilconstant:1.0 - ilconstant_0
-Adding component instance block -- xilinx.com:module_ref:breakout1:1.0 - breakout1_0
-Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_cmac
-Adding component instance block -- xilinx.com:module_ref:timepix4_command_out_AXI:1.0 - timepix4_command_out_0
-Adding component instance block -- xilinx.com:module_ref:timepix_gpio_AXI:1.0 - timepix_gpio_AXI_0
-Adding component instance block -- xilinx.com:module_ref:timepix4_sc_in_AXI:1.0 - timepix4_sc_in_AXI_0
-Adding component instance block -- xilinx.com:ip:axi_iic:2.1 - axi_iic_0
-Adding component instance block -- xilinx.com:ip:util_ds_buf:2.2 - util_ds_buf_0
-Adding component instance block -- xilinx.com:module_ref:tp4_2pair_HS_readout:1.0 - mod0
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_0
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_7a
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_8a
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_9a
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_10a
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_1
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_11a
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_20
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_2
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_3
-Adding component instance block -- xilinx.com:inline_hdl:ilslice:1.0 - ilslice_19_12
-Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_1
-Adding component instance block -- xilinx.com:inline_hdl:ilconcat:1.0 - ilconcat_0
-Adding component instance block -- xilinx.com:inline_hdl:ilconstant:1.0 - ilconstant_1
-Adding component instance block -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
-Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
-Adding component instance block -- xilinx.com:module_ref:digpix_select:1.0 - digpix_select_0
-Successfully read diagram <design_1> from block design file </home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd>
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp with file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/design_1_wrapper.dcp
-launch_runs synth_1 -jobs 10
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-[Tue Aug 18 12:11:26 2026] Launched synth_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/runme.log
-launch_runs impl_1 -jobs 10
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-[Tue Aug 18 12:12:07 2026] Launched impl_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/runme.log
-open_run impl_1
-INFO: [Device 21-403] Loading part xcvu37p-fsvh2892-2L-e
-Netlist sorting complete. Time (s): cpu = 00:00:00.23 ; elapsed = 00:00:00.23 . Memory (MB): peak = 11912.812 ; gain = 0.000 ; free physical = 56111 ; free virtual = 67921
-INFO: [Netlist 29-17] Analyzing 787 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-INFO: [Project 1-479] Netlist was created with Vivado 2025.2
-INFO: [Project 1-570] Preparing netlist for logic optimization
-WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/timepix4_command_out_0/serial_clk' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
-WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/util_ds_buf_0/IBUF_OUT[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
-Read ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 12250.070 ; gain = 0.000 ; free physical = 55783 ; free virtual = 67593
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-INFO: [Designutils 20-5722] Start Reading Physical Databases.
-Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 12831.402 ; gain = 0.000 ; free physical = 55314 ; free virtual = 67124
-Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 12831.402 ; gain = 0.000 ; free physical = 55307 ; free virtual = 67117
-Read PlaceDB: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.48 . Memory (MB): peak = 12860.473 ; gain = 29.070 ; free physical = 55277 ; free virtual = 67088
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 12860.473 ; gain = 0.000 ; free physical = 55277 ; free virtual = 67088
-Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00.45 ; elapsed = 00:00:00.16 . Memory (MB): peak = 12887.496 ; gain = 27.023 ; free physical = 55252 ; free virtual = 67064
-Read Physdb Files: Time (s): cpu = 00:00:00.97 ; elapsed = 00:00:00.67 . Memory (MB): peak = 12887.496 ; gain = 56.094 ; free physical = 55252 ; free virtual = 67064
-Restored from archive | CPU: 1.190000 secs | Memory: 47.537605 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.86 . Memory (MB): peak = 12887.496 ; gain = 56.094 ; free physical = 55252 ; free virtual = 67064
-Generating merged BMM file for the design top 'design_1_wrapper'...
-INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/data/riscv_bootloop.elf 
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 12887.496 ; gain = 0.000 ; free physical = 55254 ; free virtual = 67065
-INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 378 instances were transformed.
-  DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 4 instances
-  IBUF => IBUF (IBUFCTRL, INBUF): 5 instances
-  IBUFDS => IBUFDS (DIFFINBUF, IBUFCTRL): 4 instances
-  IBUFDS_DIFF_OUT => IBUFDS_DIFF_OUT (DIFFINBUF, IBUFCTRL(x2)): 1 instance 
-  IBUFGDS => IBUFDS (DIFFINBUF, IBUFCTRL): 1 instance 
-  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 3 instances
-  LUT6_2 => LUT6_2 (LUT5, LUT6): 78 instances
-  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUF(x2)): 1 instance 
-  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
-  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
-  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 3 instances
-  RAM64M8 => RAM64M8 (RAMD64E(x8)): 52 instances
-  RAM64X1D => RAM64X1D (RAMD64E(x2)): 176 instances
-
-open_run: Time (s): cpu = 00:00:27 ; elapsed = 00:00:18 . Memory (MB): peak = 13503.297 ; gain = 2188.375 ; free physical = 54169 ; free virtual = 66036
-WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
-set_clock_groups -asynchronous -group [get_clocks SC_CLK_OUT_P] -group [get_clocks CLK_IN1_D_0]
-WARNING: [Vivado 12-627] No clocks matched 'CLK_IN1_D_0'.
-INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks.
-CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group [get_clocks CLK_IN1_D_0]'.
-Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group '.
-Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-ERROR: [Vivado 12-5201] set_clock_groups: cannot set the clock group when only one non-empty group remains.
-set_clock_groups
-ERROR: [Vivado 12-2242] set_clock_groups: No group specified. You must specify at least one group using '-group' option.
-set_clock_groups -h
-set_clock_groups
-
-Description: 
-Set exclusive or asynchronous clock groups
-
-Syntax: 
-set_clock_groups  [-name <arg>] [-logically_exclusive] [-physically_exclusive]
-                  [-asynchronous] [-group <args>] [-quiet] [-verbose]
-
-Usage: 
-  Name                     Description
-  ------------------------------------
-  [-name]                  Name for clock grouping
-  [-logically_exclusive]   Specify logically exclusive clock groups
-  [-physically_exclusive]  Specify physically exclusive clock groups
-  [-asynchronous]          Specify asynchronous clock groups
-  [-group]                 Clocks List
-  [-quiet]                 Ignore command errors
-  [-verbose]               Suspend message limits during command execution
-
-Categories: 
-SDC, XDC
-
-Description:
-
-  Note: The XDC > Timing Constraints language templates and the Timing
-  Constraints Wizard in the Vivado IDE offer timing diagrams and additional
-  details around defining specific timing constraints. You can refer to these
-  sources for additional information.
-
-  Define clocks, or groups of clocks, that are exclusive with or asynchronous
-  to other clocks in the design. Exclusive clocks are not active at the same
-  time, and paths between them can be ignored during timing analysis.
-  Asynchronous clocks are clocks with no known phase relationship, which
-  typically happens when they do not share the same primary clock or do not
-  have a common period.
-
-  Using this command is similar to defining false path constraints for data
-  paths moving between exclusive or asynchronous clock domains. See the
-  Vivado Design Suite User Guide: Using Constraints (UG903) for more
-  information.
-
-  If only one group is specified, the clocks in that group are asynchronous
-  or exclusive to all other clocks in the design, but not to each other. If a
-  new clock is created after the set_clock_groups command, it is asynchronous
-  to that group as well.
-
-  This command can also be used for multiple clocks that are derived from a
-  single BUFGMUX as both of the clocks will not be active at the same time.
-
-  Note: This command operates silently and does not return direct feedback of
-  its operation.
-
-Arguments:
-
-  -name <group_name> - (Optional) Name of the clock group to be created. A
-  name will be automatically assigned if one is not specified.
-
-  -logically_exclusive - (Optional) The specified clocks are logically
-  exclusive.
-
-  Note: -logically_exclusive, -physically_exclusive and -asynchronous are
-  mutually exclusive arguments.
-
-  -physically_exclusive - (Optional) The specified clocks are physically
-  exclusive, and cannot exist in the design at the same time.
-
-  -asynchronous - (Optional) The specified clocks are asynchronous to one
-  another.
-
-  -group <args> - (Optional) The list of clocks to be included in the clock
-  group. Each group of clocks is exclusive with or asynchronous with the
-  clocks specified in all other groups.
-
-  Note: If only one group of clocks is specified, that group is exclusive
-  with or asynchronous to all other clocks in the design. Clocks can be
-  specified by name, or as clock objects returned by the get_clocks command.
-
-  -quiet - (Optional) Execute the command quietly, returning no messages from
-  the command. The command also returns TCL_OK regardless of any errors
-  encountered during execution.
-
-  Note: Any errors encountered on the command-line, while launching the
-  command, will be returned. Only errors occurring inside the command will be
-  trapped.
-
-  -verbose - (Optional) Temporarily override any message limits and return
-  all messages from this command.
-
-  Note: Message limits can be defined with the set_msg_config command.
-
-Examples:
-
-  Group all the elements driven by src_clk and sync_clk into separate clock
-  groups. The clock groups are asynchronous to each other:
-
-    set_clock_groups -group src_clk -group sync_clk -asynchronous 
-    
-
-  The following example includes the generated clocks of the specified
-  clocks, and adds those to the clock group:
-
-    set_clock_groups -group [get_clocks -include_generated_clocks src_clk] \  
-    -group [get_clocks -include_generated_clocks sync_clk]  -asynchronous 
-    
-
-  Note: In the preceding example, src_clk and sync_clk, and all their
-  generated clocks, are asynchronous. Otherwise the generated clocks would be
-  timed against each other and the other master clock.
-
-  In this example, the specified clocks are grouped together, and are
-  asynchronous to all other clocks in the design:
-
-    set_clock_groups -async -group [get_clocks {J_CLK U_CLK}] 
-    
-
-See Also:
-
-   *  get_clocks
-   *  set_false_path
-INFO: [Constraints 18-483] create_clock: no pin(s)/port(s)/net(s) specified as objects, only virtual clock 'VIRTUAL_clk_40_design_1_clk_wiz_1_0' will be created. If you don't want this, please specify pin(s)/ports(s)/net(s) as objects to the command.
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-INFO: [Timing 38-35] Done setting XDC timing constraints.
-INFO: [Timing 38-2] Deriving generated clocks
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-INFO: [Timing 38-2] Deriving generated clocks
-INFO: [Constraints 18-483] create_clock: no pin(s)/port(s)/net(s) specified as objects, only virtual clock 'VIRTUAL_clk_40_design_1_clk_wiz_1_0' will be created. If you don't want this, please specify pin(s)/ports(s)/net(s) as objects to the command.
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_BOT/aurora_64b66b_0_multi_gt_i/GTY_BOT.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_bot_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[1].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-WARNING: [Timing 38-277] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
-WARNING: [Timing 38-278] The instance 'design_1_i/mod0/inst/RX_TOP/aurora_64b66b_0_multi_gt_i/GTY_BLOCK_TOP.aurora_64b66b_0_gt_i/inst/gen_gtwizard_gtye4_top.aurora_64b66b_0_gt_gtwizard_gtye4_inst/gen_gtwizard_gtye4.gen_channel_container[0].gen_enabled_channel.gtye4_channel_wrapper_inst/channel_inst/gtye4_channel_gen.gen_gtye4_channel_inst[0].GTYE4_CHANNEL_PRIM_INST' has TXRATE pins that are not constant, so the worst case divide value of 1 will be used for automatic derivation of generated clocks
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp with file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/design_1_wrapper.dcp
-launch_runs impl_1 -jobs 10
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-[Tue Aug 18 13:10:59 2026] Launched synth_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/runme.log
-[Tue Aug 18 13:10:59 2026] Launched impl_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/runme.log
-close_design
-open_run impl_1
-Netlist sorting complete. Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.24 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 49968 ; free virtual = 64586
-INFO: [Netlist 29-17] Analyzing 787 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-INFO: [Project 1-479] Netlist was created with Vivado 2025.2
-INFO: [Project 1-570] Preparing netlist for logic optimization
-WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/timepix4_command_out_0/serial_clk' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
-WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/util_ds_buf_0/IBUF_OUT[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
-Read ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50000 ; free virtual = 64603
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-INFO: [Designutils 20-5722] Start Reading Physical Databases.
-Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50011 ; free virtual = 64614
-Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50010 ; free virtual = 64613
-Read PlaceDB: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.48 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50005 ; free virtual = 64610
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50005 ; free virtual = 64610
-Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.15 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50009 ; free virtual = 64614
-Read Physdb Files: Time (s): cpu = 00:00:00.95 ; elapsed = 00:00:00.67 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50009 ; free virtual = 64614
-Restored from archive | CPU: 1.100000 secs | Memory: 47.800018 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.79 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50009 ; free virtual = 64614
-Generating merged BMM file for the design top 'design_1_wrapper'...
-INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/data/riscv_bootloop.elf 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 14721.582 ; gain = 0.000 ; free physical = 50014 ; free virtual = 64619
-INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 378 instances were transformed.
-  DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 4 instances
-  IBUF => IBUF (IBUFCTRL, INBUF): 5 instances
-  IBUFDS => IBUFDS (DIFFINBUF, IBUFCTRL): 4 instances
-  IBUFDS_DIFF_OUT => IBUFDS_DIFF_OUT (DIFFINBUF, IBUFCTRL(x2)): 1 instance 
-  IBUFGDS => IBUFDS (DIFFINBUF, IBUFCTRL): 1 instance 
-  IOBUF => IOBUF (IBUFCTRL, INBUF, OBUFT): 3 instances
-  LUT6_2 => LUT6_2 (LUT5, LUT6): 78 instances
-  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUF(x2)): 1 instance 
-  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
-  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 18 instances
-  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 3 instances
-  RAM64M8 => RAM64M8 (RAMD64E(x8)): 52 instances
-  RAM64X1D => RAM64X1D (RAMD64E(x2)): 176 instances
-
-open_run: Time (s): cpu = 00:00:18 ; elapsed = 00:00:13 . Memory (MB): peak = 14741.621 ; gain = 20.039 ; free physical = 49601 ; free virtual = 64255
-CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
-WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
-open_bd_design {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd}
-set_false_path -from [get_clocks -of_objects [get_pins design_1_i/clk_wiz_1/inst/mmcme4_adv_inst/CLKOUT0]] -to [get_clocks CLK_IN1_D_0_clk_p]
-save_constraints
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/timepix4_sc_in_AXI.v:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/tpx4_sc_in.vhd:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/tpx4_sc_in.vhd:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/tpx4_sc_in.vhd:]
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp with file /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/design_1_wrapper.dcp
-launch_runs impl_1 -jobs 10
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-[Tue Aug 18 13:33:40 2026] Launched synth_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/synth_1/runme.log
-[Tue Aug 18 13:33:40 2026] Launched impl_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/timepix4_sc_in_AXI.v:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/tpx4_sc_in.vhd:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/timepix4_sc_in_AXI.v:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/imports/hdl/timepix4_sc_in_AXI.v:]
-create_ip_run [get_files -of_objects [get_fileset sources_1] /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci]
-INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci'
-create_ip_run [get_files -of_objects [get_fileset sources_1] /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci]
-INFO: [Vivado 12-3453] The given sub-design is up-to-date, no action was taken.  If a run is still desired, use the '-force' option for the file:'/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci'
-create_ip_run [get_files -of_objects [get_fileset sources_1] /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/bd/design_1/design_1.bd]
-refresh_design
-Netlist sorting complete. Time (s): cpu = 00:00:00.29 ; elapsed = 00:00:00.24 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49580 ; free virtual = 64273
-INFO: [Netlist 29-17] Analyzing 787 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-INFO: [Project 1-479] Netlist was created with Vivado 2025.2
-INFO: [Project 1-570] Preparing netlist for logic optimization
-WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/timepix4_command_out_0/serial_clk' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
-WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/util_ds_buf_0/IBUF_OUT[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
-Read ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49611 ; free virtual = 64273
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-INFO: [Designutils 20-5722] Start Reading Physical Databases.
-Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49614 ; free virtual = 64277
-Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49614 ; free virtual = 64277
-Read PlaceDB: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.47 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49611 ; free virtual = 64276
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49611 ; free virtual = 64276
-Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00.42 ; elapsed = 00:00:00.14 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49611 ; free virtual = 64276
-Read Physdb Files: Time (s): cpu = 00:00:00.94 ; elapsed = 00:00:00.65 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49611 ; free virtual = 64276
-Restored from archive | CPU: 1.100000 secs | Memory: 46.923943 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.79 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49611 ; free virtual = 64276
-Generating merged BMM file for the design top 'design_1_wrapper'...
-INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1/ip/design_1_microblaze_riscv_0_0/data/riscv_bootloop.elf 
-refresh_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:14 . Memory (MB): peak = 14897.652 ; gain = 0.000 ; free physical = 49351 ; free virtual = 64067
-WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
-launch_runs impl_1 -to_step write_bitstream -jobs 10
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_512x256/fifo_512x256.xci' is already up-to-date
-INFO: [Vivado 12-4149] The synthesis checkpoint for IP '/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci' is already up-to-date
-[Tue Aug 18 13:46:34 2026] Launched impl_1...
-Run output will be captured here: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/runme.log
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
 updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \
           -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \
           -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \
@@ -561,7 +182,7 @@ WARNING: [Common 17-259] Unknown Tcl command 'updatemem -meminfo ./TP4_1CHIP_RAW
   **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
   **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
   **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-  **** Start of session at: Tue Aug 18 13:48:47 2026
+  **** Start of session at: Mon Aug 31 14:30:55 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -577,8 +198,8 @@ Bitstream compression saved 158100544 bits.
 Writing bitstream design_1_wrapper_out.bit...
 0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 update_mem completed successfully
-update_mem: Time (s): cpu = 00:00:36 ; elapsed = 00:00:36 . Memory (MB): peak = 1396.617 ; gain = 851.359 ; free physical = 47776 ; free virtual = 63327
-INFO: [Common 17-206] Exiting updatemem at Tue Aug 18 13:49:23 2026...
+update_mem: Time (s): cpu = 00:00:36 ; elapsed = 00:00:36 . Memory (MB): peak = 1396.617 ; gain = 851.359 ; free physical = 45615 ; free virtual = 64667
+INFO: [Common 17-206] Exiting updatemem at Mon Aug 31 14:31:32 2026...
 write_cfgmem -format MCS -size 2048 -interface SPIx4 \
              -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} \
              -force TP4_1CHIP_RAW.mcs
@@ -598,7 +219,7 @@ Start Address      0x00000000
 End Address        0x7FFFFFFF
 
 Addr1         Addr2         Date                    File(s)
-0x00000000    0x01C1E32B    Aug 18 13:49:23 2026    ./design_1_wrapper_out.bit
+0x00000000    0x01C1E32B    Aug 31 14:31:32 2026    ./design_1_wrapper_out.bit
 0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 write_cfgmem completed successfully
 open_hw_manager
@@ -628,54 +249,6 @@ INFO: [Labtools 27-2221] Launch Output:
 open_hw_target
 INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
 set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit} [get_hw_devices xcvu37p_0]
-refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
-WARNING: [Xicom 50-38] xicom: No CseXsdb register file specified for CseXsdb slave type: 0, cse driver version: 0. Slave initialization skipped.
-WARNING: [Xicom 50-38] xicom: No CseXsdb register file specified for CseXsdb slave type: 0, cse driver version: 0. Slave initialization skipped.
-INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
-ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx
-refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
-INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
-ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx
-close_hw_manager
-open_hw_manager
-connect_hw_server -allow_non_jtag
-INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
-INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
-INFO: [Labtools 27-3417] Launching cs_server...
-INFO: [Labtools 27-2221] Launch Output:
-
-
-******** Xilinx cs_server v2025.2.0
-  ****** Build date   : Nov 13 2025-15:16:52
-    **** Build number : 2025.2.1763075812
-      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
-      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
-
-
-
-open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
-set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit} [get_hw_devices xcvu37p_0]
-close_hw_manager
-open_hw_manager
-connect_hw_server -allow_non_jtag
-INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
-INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
-INFO: [Labtools 27-3417] Launching cs_server...
-INFO: [Labtools 27-2221] Launch Output:
-
-
-******** Xilinx cs_server v2025.2.0
-  ****** Build date   : Nov 13 2025-15:16:52
-    **** Build number : 2025.2.1763075812
-      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
-      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
-
-
-
-open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
-set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit} [get_hw_devices xcvu37p_0]
 create_hw_cfgmem -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [lindex [get_cfgmem_parts {mt25qu02g-spi-x1_x2_x4}] 0]
 set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
 set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
@@ -683,12 +256,10 @@ set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [ge
 set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
 set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
 refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
-WARNING: [Xicom 50-38] xicom: No CseXsdb register file specified for CseXsdb slave type: 0, cse driver version: 0. Slave initialization skipped.
-WARNING: [Xicom 50-38] xicom: No CseXsdb register file specified for CseXsdb slave type: 0, cse driver version: 0. Slave initialization skipped.
 INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
 ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx
 set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
-set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12a.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
 set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
 set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
 set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
@@ -699,7 +270,119 @@ set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_h
 startgroup 
 create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
 INFO: [Labtools 27-3164] End of startup status: HIGH
-program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 15232.254 ; gain = 0.000 ; free physical = 47723 ; free virtual = 63596
+program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45780 ; free virtual = 65002
 INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
 ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx
+set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+startgroup 
+create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45767 ; free virtual = 64990
+INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
+ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx
+set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+startgroup 
+create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45793 ; free virtual = 65015
+INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
+ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0).
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2025.2.0
+  ****** Build date   : Nov 13 2025-15:16:52
+    **** Build number : 2025.2.1763075812
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Xilinx/721946112242A.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors.
+close_hw_manager
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2025.2.0
+  ****** Build date   : Nov 13 2025-15:16:52
+    **** Build number : 2025.2.1763075812
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Xilinx/721946112242A.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors.
+create_hw_cfgmem -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [lindex [get_cfgmem_parts {mt25qu02g-spi-x1_x2_x4}] 0]
+set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]
+INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+startgroup 
+create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0];
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45752 ; free virtual = 64977
+INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s).
+program_hw_cfgmem -hw_cfgmem [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]]
+Mfg ID : 20   Memory Type : bb   Memory Capacity : 22   Device ID 1 : 0   Device ID 2 : 0
+Performing Erase Operation...
+Erase Operation successful.
+Performing Program and Verify Operations...
+Program/Verify Operation successful.
+INFO: [Labtoolstcl 44-377] Flash programming completed successfully
+program_hw_cfgmem: Time (s): cpu = 00:00:10 ; elapsed = 00:11:29 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45702 ; free virtual = 64940
+endgroup
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A
 close_hw_manager

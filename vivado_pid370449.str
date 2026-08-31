@@ -1,0 +1,902 @@
+/*
+
+AMD Vivado v2025.2 (64-bit) [Major: 2025, Minor: 2]
+SW Build: 6299465 on Fri Nov 14 12:34:56 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+
+Process ID (PID): 370449
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Mon Aug 31 11:20:53 PDT 2026
+Time zone: 	Pacific Standard Time (America/Los_Angeles)
+
+OS: Ubuntu
+OS Version: 6.17.0-1032-oem
+OS Architecture: amd64
+Available processors (cores): 20
+LSB Release Description: DISTRIB_ID=Ubuntu
+
+Display: 0
+Screen size: 1920x1080
+Local screen bounds: x = 66, y = 32, width = 1854, height = 1048
+Screen resolution (DPI): 100
+Available screens: 1
+Default font: family=Open Sans,name=Open Sans,style=plain,size=13
+Scale size: 13
+OS font scaling: 100%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.5 64-bit
+
+Java home: 	/opt/2025.2/tps/lnx64/jre21.0.5_11
+Java executable: 	/opt/2025.2/tps/lnx64/jre21.0.5_11/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m, -Xrs]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	richardraffanti
+User home directory: /home/richardraffanti
+User working directory: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/2025.2
+HDI_APPROOT: /opt/2025.2/Vivado
+RDI_DATADIR: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/:/opt/2025.2/data
+RDI_BINDIR: /opt/2025.2/Vivado/bin
+
+Vivado preferences file: /home/richardraffanti/.Xilinx/Vivado/2025.2/newvivado.xml
+Vivado preferences directory: /home/richardraffanti/.Xilinx/Vivado/2025.2/
+Vivado layouts directory: /home/richardraffanti/.Xilinx/Vivado/2025.2/data/layouts
+PlanAhead jar file: 	/opt/2025.2/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/vivado.log
+Vivado journal file: 	/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-370449-richardraffanti
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+GNOME_SHELL_SESSION_MODE: ubuntu
+RDI_APPROOT: /opt/2025.2/Vivado
+RDI_BASEROOT: /opt/2025.2
+RDI_BINROOT: /opt/2025.2/Vivado/bin
+RDI_BUILD: yes
+RDI_DATADIR: :/opt/2025.2/data
+RDI_INSTALLROOT: /opt
+RDI_INSTALLVER: Vivado
+RDI_JAVA_PLATFORM: 
+RDI_JAVA_VERSION: 21.0.5_11
+RDI_LIBDIR: /opt/2025.2/Vivado/lib/lnx64.o/Ubuntu/24:/opt/2025.2/Vivado/lib/lnx64.o/Ubuntu:/opt/2025.2/Vivado/lib/lnx64.o
+RDI_OPT_EXT: .o
+RDI_PATCHROOT: 
+RDI_PLATFORM: lnx64
+RDI_PREPEND_PATH: /opt/2025.2/Vitis/bin
+RDI_PROG: /opt/2025.2/Vivado/bin/unwrapped/lnx64.o/vivado
+RDI_SESSION_INFO: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252:richardraffanti_1788200444_370359
+RDI_SHARED_DATA: 
+RDI_TPS_ROOT: /opt/2025.2/Vivado/tps/lnx64
+RDI_USE_JDK21: True
+SHELL: /bin/bash
+XILINX_DSP: 
+XILINX_HLS: /opt/2025.2/Vitis
+XILINX_PLANAHEAD: /opt/2025.2/Vivado
+XILINX_SDK: /opt/2025.2/Vitis
+XILINX_VITIS: /opt/2025.2/Vitis
+XILINX_VIVADO: /opt/2025.2/Vivado
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 1,938 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+selectList(PAResourceTtoZ.UpgradedSyntheticaGettingStartedView_RECENT_PROJECTS, "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.xpr$Virtex UltraScale+ HBM, xcvu37p-fsvh2892-2L-e", 1); // b.c (PAResourceTtoZ.UpgradedSyntheticaGettingStartedView_RECENT_PROJECTS)
+// Opening Vivado Project: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.xpr. Version: Vivado v2025.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 1,974 MB. GUI used memory: 63 MB. Current time: 8/31/26, 11:20:54 AM PDT
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 110 MB (+113067kb) [00:00:09]
+// [Engine Memory]: 2,028 MB (+1975413kb) [00:00:09]
+// [GUI Memory]: 119 MB (+3718kb) [00:00:09]
+// [Engine Memory]: 2,195 MB (+68401kb) [00:00:09]
+// [GUI Memory]: 133 MB (+7729kb) [00:00:10]
+// [Engine Memory]: 3,099 MB (+832795kb) [00:00:10]
+// WARNING: HEventQueue.dispatchEvent() is taking  1209 ms.
+// Tcl Message: open_project /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/2025.2/data/ip'. 
+// [GUI Memory]: 142 MB (+3049kb) [00:00:10]
+// Project name: TP4_1CHIP_RAW_V20252; location: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252; part: xcvu37p-fsvh2892-2L-e
+dismissDialog("Open Project"); // bk (Open Project Progress)
+// TclEventType: FILE_SET_CHANGE
+// [GUI Memory]: 159 MB (+10139kb) [00:00:12]
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_STALE
+// [Engine Memory]: 3,291 MB (+38834kb) [00:00:14]
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: DG_GRAPH_GENERATED
+// Tcl Message: update_compile_order -fileset sources_1 
+// [GUI Memory]: 171 MB (+4650kb) [00:00:16]
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // am (RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, Custom Commands)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // am (RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, Custom Commands)
+selectMenuItem(PAResourceCommand.PACommandNames_LAUNCH_VITIS_IDE, "Launch Vitis IDE"); // ap (PAResourceCommand.PACommandNames_LAUNCH_VITIS_IDE, launch_vitis_ide_menu)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // ah (PAResourceItoN.MainMenuMgr_TOOLS, Tools)
+// Run Command: PAResourceCommand.PACommandNames_LAUNCH_VITIS_IDE
+dismissDialog("Launch Vitis IDE"); // bk (Launch Vitis IDE Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,140 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:21:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:22:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:22:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:23:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:24:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:24:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:25:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:26:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:26:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:27:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:28:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:28:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:29:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:30:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:30:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:31:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:32:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:32:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:33:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:34:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:34:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:35:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:36:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:36:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:37:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:38:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:38:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:39:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:40:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:40:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:41:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:42:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:42:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:43:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:44:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:44:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:45:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:46:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:46:47 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:47:27 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:48:07 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:48:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:49:28 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:50:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:50:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:51:28 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:52:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:52:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:53:28 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:54:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:54:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:55:28 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:56:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:56:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:57:28 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:58:08 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:58:48 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 11:59:28 AM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:00:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:00:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:01:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:02:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:02:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:03:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:04:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:04:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:05:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:06:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:06:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:07:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:08:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:08:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:09:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:10:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:10:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:11:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:12:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:12:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:13:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:14:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:14:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:15:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:16:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:16:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:17:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:18:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:18:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:19:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:20:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:20:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:21:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:22:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:22:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:23:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:24:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:24:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:25:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:26:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:26:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:27:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:28:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:28:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:29:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:30:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:30:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:31:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:32:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:32:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:33:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:34:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:34:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:35:28 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:36:08 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:36:48 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:37:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:38:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:38:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:39:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:40:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:40:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:41:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:42:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:42:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:43:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:44:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:44:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:45:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:46:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:46:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:47:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:48:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:48:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:49:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:50:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:50:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:51:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:52:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:52:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:53:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:54:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:54:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:55:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 96 MB. Current time: 8/31/26, 12:56:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:56:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:57:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:58:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:58:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 12:59:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 1:00:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 1:00:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 1:01:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 94 MB. Current time: 8/31/26, 1:02:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:02:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:03:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:04:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:04:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:05:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:06:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:06:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:07:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:08:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:08:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:09:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:10:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:10:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:11:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:12:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:12:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:13:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:14:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:14:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:15:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:16:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:16:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:17:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:18:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:18:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:19:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:20:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:20:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:21:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:22:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:22:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:23:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:24:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:24:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:25:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:26:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:26:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:27:29 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:28:09 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:28:49 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:29:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:30:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:30:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:31:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:32:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:32:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:33:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:34:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:34:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:35:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:36:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:36:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:37:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:38:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:38:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:39:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:40:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:40:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:41:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:42:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:42:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:43:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:44:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:44:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:45:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:46:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:46:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:47:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:48:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,312 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:48:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:49:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:50:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:50:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:51:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:52:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:52:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:53:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:54:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:54:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:55:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:56:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:56:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:57:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:58:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 62 MB. Current time: 8/31/26, 1:58:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,320 MB. GUI used memory: 63 MB. Current time: 8/31/26, 1:59:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:00:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:00:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:01:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:02:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:02:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:03:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:04:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:04:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:05:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:06:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:06:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:07:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:08:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:08:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:09:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:10:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:10:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:11:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:12:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:12:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:13:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:14:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:14:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:15:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:16:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:16:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:17:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:18:10 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:18:50 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:19:31 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:20:11 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:20:51 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:21:31 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:22:11 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:22:51 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:23:31 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:24:11 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:24:51 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:25:31 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:26:11 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:26:51 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:27:31 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:28:11 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:28:51 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 64 MB. Current time: 8/31/26, 2:29:31 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,336 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:30:11 PM PDT
+// Elapsed time: 11383 seconds
+selectTab((HResource) null, (HResource) null, "Tcl Console", 0); // ab
+// HMemoryUtils.trashcanNow. Engine heap size: 2,342 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:30:51 PM PDT
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // h.b (RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE)
+// Tcl Command: 'updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \;           -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \;           -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \;           -proc design_1_i/microblaze_riscv_0 \;           -out design_1...'
+// Tcl Command: 'updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \;           -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \;           -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \;           -proc design_1_i/microblaze_riscv_0 \;           -out design_1_wrapper_out.bit -force'
+// Tcl Message: updatemem -meminfo ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.mmi \           -data ./TP4_1CHIP_RAW_V20252.software/TP4_service/build/TP4_raw.elf \           -bit ./TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit \           -proc design_1_i/microblaze_riscv_0 \           -out design_1_wrapper_out.bit -force 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,342 MB. GUI used memory: 64 MB. Current time: 8/31/26, 2:31:25 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,342 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:31:31 PM PDT
+// Elapsed Time for: 'b.c': 37s
+// Elapsed time: 39 seconds
+dismissDialog("Tcl Command"); // bk (Tcl Command Progress)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 227, 110); // cE (RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR)
+// Elapsed time: 23 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // h.b (RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE)
+// Tcl Command: 'write_cfgmem -format MCS -size 2048 -interface SPIx4 \;              -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} \;              -force TP4_1CHIP_RAW.mcs'
+// Tcl Message: write_cfgmem -format MCS -size 2048 -interface SPIx4 \              -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} \              -force TP4_1CHIP_RAW.mcs 
+// Tcl Message: Command: write_cfgmem -format MCS -size 2048 -interface SPIx4 -loadbit {up 0x00000000 ./design_1_wrapper_out.bit} -force TP4_1CHIP_RAW.mcs Creating config memory files... Creating bitstream load up from address 0x00000000 Loading bitfile ./design_1_wrapper_out.bit 
+// Tcl Message: Writing file ./TP4_1CHIP_RAW.mcs 
+// Tcl Message: Writing log file ./TP4_1CHIP_RAW.prm =================================== Configuration Memory information =================================== File Format        MCS Interface          SPIX4 Size               2048M Start Address      0x00000000 End Address        0x7FFFFFFF  Addr1         Addr2         Date                    File(s) 0x00000000    0x01C1E32B    Aug 31 14:31:32 2026    ./design_1_wrapper_out.bit 0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered. write_cfgmem completed successfully 
+dismissDialog("Tcl Command"); // bk (Tcl Command Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,642 MB. GUI used memory: 63 MB. Current time: 8/31/26, 2:32:12 PM PDT
+// Elapsed time: 11 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager]", 22, true); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree) - Node
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HARDWARE_MANAGER
+// Tcl (Dont Echo) Command: 'rdi::info_commands get_hw_probes'
+// Tcl (Dont Echo) Command: 'load_features labtools'
+// TclEventType: LOAD_FEATURE
+// TclEventType: HW_SESSION_OPEN
+// Tcl Message: open_hw_manager 
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+dismissDialog("Open Hardware Manager"); // bk (Open Hardware Manager Progress)
+selectButton(PAResourceOtoP.ProgramDebugTab_OPEN_TARGET, "Open target"); // h (PAResourceOtoP.ProgramDebugTab_OPEN_TARGET)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, "Auto Connect"); // ap (PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, auto_connect_target_menu)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: connect_hw_server -allow_non_jtag 
+// Tcl Message: INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121 INFO: [Labtools 27-2222] Launching hw_server... INFO: [Labtools 27-2221] Launch Output:  ****** Xilinx hw_server v2025.2   **** Build date : Oct 28 2025 at 16:07:00     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.   INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0 INFO: [Labtools 27-3417] Launching cs_server... 
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: INFO: [Labtools 27-2221] Launch Output:   ******** Xilinx cs_server v2025.2.0   ****** Build date   : Nov 13 2025-15:16:52     **** Build number : 2025.2.1763075812       ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.       ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.    
+// TclEventType: HW_TARGET_CHANGE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_ADD
+// TclEventType: HW_TARGET_UPDATE
+// Tcl Message: open_hw_target 
+// Tcl Message: INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.FILE {/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.bit} [get_hw_devices xcvu37p_0] 
+// CommandFailedException: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx 
+dismissDialog("Auto Connect"); // bk (Auto Connect Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,337 MB. GUI used memory: 66 MB. Current time: 8/31/26, 2:32:52 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,677 MB. GUI used memory: 66 MB. Current time: 8/31/26, 2:33:32 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,677 MB. GUI used memory: 66 MB. Current time: 8/31/26, 2:34:12 PM PDT
+// Elapsed time: 120 seconds
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "xcvu37p_0 (1) ; Programmed", 2, "xcvu37p_0 (1)", 0, true); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE) - Node
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "xcvu37p_0 (1) ; Programmed", 2, "xcvu37p_0 (1)", 0, true, false, false, false, true, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE) - Popup Trigger - Node
+selectMenuItem(PAResourceCommand.PACommandNames_ADD_CONFIG_MEMORY, "Add Configuration Memory Device..."); // ap (PAResourceCommand.PACommandNames_ADD_CONFIG_MEMORY, add_config_memory_menu)
+// Run Command: PAResourceCommand.PACommandNames_ADD_CONFIG_MEMORY
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_MANUFACTURER_CHOOSER, "manufacturerChooser", "Micron", 5); // b.k (PAResourceAtoD.CfgMemPartChooser_MANUFACTURER_CHOOSER, manufacturerChooser)
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_DENSITY_CHOOSER, "densityChooser", "2048", 4); // b.f (PAResourceAtoD.CfgMemPartChooser_DENSITY_CHOOSER, densityChooser)
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_TYPE_CHOOSER, "typeChooser", "spi", 2); // b.p (PAResourceAtoD.CfgMemPartChooser_TYPE_CHOOSER, typeChooser)
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_WIDTH_CHOOSER, "widthChooser", "x1_x2_x4", 1); // b.s (PAResourceAtoD.CfgMemPartChooser_WIDTH_CHOOSER, widthChooser)
+selectTable(PAResourceAtoD.CfgMemPartChooser_TABLE, "mt25qu02g-spi-x1_x2_x4 ; mt25qu02g ; Micron ;  ; mt25qu ; spi ; 2048 ; x1_x2_x4", 0, "mt25qu02g-spi-x1_x2_x4", 0); // b.b (PAResourceAtoD.CfgMemPartChooser_TABLE)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Add Configuration Memory Device"); // f (RDIResource.BaseDialog_OK)
+// 'a' command handler elapsed time: 11 seconds
+dismissDialog("Add Configuration Memory Device"); // ac (dialog0)
+// TclEventType: HW_CFGMEM_CREATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_CFGMEM_PART_CHANGE
+// Tcl Message: create_hw_cfgmem -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [lindex [get_cfgmem_parts {mt25qu02g-spi-x1_x2_x4}] 0] 
+// Tcl Message: set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0] 
+// Tcl Message: INFO: [Labtools 27-1434] Device xcvu37p (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it. 
+// Tcl Message: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx 
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx  
+selectButton(RDIResource.BaseDialog_OK, "OK", "Add Configuration Memory Device Completed"); // f (RDIResource.BaseDialog_OK)
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY
+dismissDialog("Add Configuration Memory Device Completed"); // x (dialog1)
+selectMoreButton(PAResourceOtoP.ProgramCfgMemDialog_CONTENTS_OF_CONFIGURATION_FILE, (String) null, "Program Configuration Memory Device"); // s (PAResourceOtoP.ProgramCfgMemDialog_CONTENTS_OF_CONFIGURATION_FILE)
+setFileChooser("/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs");
+selectButton(RDIResource.BaseDialog_OK, "OK", "Program Configuration Memory Device"); // f (RDIResource.BaseDialog_OK)
+// 'T' command handler elapsed time: 6 seconds
+dismissDialog("Program Configuration Memory Device"); // T (dialog2)
+// Tcl Message: set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: startgroup  
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// Tcl Message: create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]; 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,682 MB. GUI used memory: 70 MB. Current time: 8/31/26, 2:34:52 PM PDT
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// Tcl Message: program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45780 ; free virtual = 65002 
+// Tcl Message: INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s). 
+// Tcl Message: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx 
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx  
+// TclEventType: HW_SERVER_UPDATE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_SERVER_UPDATE
+// Elapsed time: 32 seconds
+selectButton("OK", "OK", "Program Flash"); // JButton (OK)
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "mt25qu02g-spi-x1_x2_x4 ; ", 4, "mt25qu02g-spi-x1_x2_x4", 0, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE)
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "mt25qu02g-spi-x1_x2_x4 ; ", 4, "mt25qu02g-spi-x1_x2_x4", 0, false, false, false, false, true, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE) - Popup Trigger
+selectMenuItem(PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY, "Program Configuration Memory Device..."); // ap (PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY, program_config_memory_menu)
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY
+// HMemoryUtils.trashcanNow. Engine heap size: 2,683 MB. GUI used memory: 75 MB. Current time: 8/31/26, 2:35:32 PM PDT
+selectButton(RDIResource.BaseDialog_OK, "OK", "Program Configuration Memory Device"); // f (RDIResource.BaseDialog_OK)
+// 'T' command handler elapsed time: 8 seconds
+dismissDialog("Program Configuration Memory Device"); // T (dialog3)
+// Tcl Message: set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: startgroup  
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// Tcl Message: create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]; 
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// Tcl Message: program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45767 ; free virtual = 64990 
+// Tcl Message: INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s). 
+// Tcl Message: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx 
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx  
+// TclEventType: HW_SERVER_UPDATE
+// Elapsed time: 34 seconds
+selectButton("OK", "OK", "Program Flash"); // JButton (OK)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,683 MB. GUI used memory: 71 MB. Current time: 8/31/26, 2:36:12 PM PDT
+selectTab((HResource) null, (HResource) null, "Tcl Console", 0); // ab
+selectTab((HResource) null, (HResource) null, "Messages", 1); // ab
+selectTab((HResource) null, (HResource) null, "Tcl Console", 0); // ab
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "mt25qu02g-spi-x1_x2_x4 ; ", 4, "mt25qu02g-spi-x1_x2_x4", 0, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE)
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "mt25qu02g-spi-x1_x2_x4 ; ", 4, "mt25qu02g-spi-x1_x2_x4", 0, false, false, false, false, true, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE) - Popup Trigger
+selectMenuItem(PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY, "Program Configuration Memory Device..."); // ap (PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY, program_config_memory_menu)
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY
+// Elapsed time: 14 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK", "Program Configuration Memory Device"); // f (RDIResource.BaseDialog_OK)
+// 'T' command handler elapsed time: 14 seconds
+dismissDialog("Program Configuration Memory Device"); // T (dialog4)
+// Tcl Message: set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: startgroup  
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// Tcl Message: create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]; 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,693 MB. GUI used memory: 72 MB. Current time: 8/31/26, 2:36:53 PM PDT
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// Tcl Message: program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45793 ; free virtual = 65015 
+// Tcl Message: INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s). 
+// Tcl Message: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx 
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-48] File not found: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.runs/impl_1/design_1_wrapper.ltx  
+// TclEventType: HW_SERVER_UPDATE
+// Elapsed time: 26 seconds
+selectButton("OK", "OK", "Program Flash"); // JButton (OK)
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_SYSMON_DELETE
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: DEBUG_PROBE_DELETE
+// Tcl Message: ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A 
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 72 MB. Current time: 8/31/26, 2:37:33 PM PDT
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CHANGE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_ADD
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,693 MB. GUI used memory: 72 MB. Current time: 8/31/26, 2:38:13 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,693 MB. GUI used memory: 72 MB. Current time: 8/31/26, 2:38:53 PM PDT
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_SYSMON_DELETE
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: DEBUG_PROBE_DELETE
+// Tcl Message: ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A 
+// Elapsed time: 133 seconds
+selectButton(PAResourceOtoP.ProgramDebugTab_OPEN_TARGET, "Open target"); // h (PAResourceOtoP.ProgramDebugTab_OPEN_TARGET)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,693 MB. GUI used memory: 72 MB. Current time: 8/31/26, 2:39:33 PM PDT
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, "Auto Connect"); // ap (PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, auto_connect_target_menu)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET
+// TclEventType: HW_OBJECT_DELETE
+// TclEventType: HW_SERVER_CLOSE
+// TclEventType: HW_CFGMEM_DELETE
+// Tcl Message: disconnect_hw_server localhost:3121 
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: connect_hw_server -allow_non_jtag 
+// Tcl Message: INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121 INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0 INFO: [Labtools 27-3417] Launching cs_server... INFO: [Labtools 27-2221] Launch Output:   ******** Xilinx cs_server v2025.2.0   ****** Build date   : Nov 13 2025-15:16:52     **** Build number : 2025.2.1763075812       ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.       ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.    
+// TclEventType: HW_TARGET_CHANGE
+// Tcl Message: open_hw_target 
+// Tcl Message: INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A 
+// Tcl Message: ERROR: [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Xilinx/721946112242A. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register this hardware target. 
+// Tcl Message: ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors. 
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors.  
+dismissDialog("Auto Connect"); // bk (Auto Connect Progress)
+selectButton(PAResourceAtoD.CmdMsgDialog_OK, "OK", "Critical Messages"); // f (PAResourceAtoD.CmdMsgDialog_OK)
+dismissDialog("Critical Messages"); // a (dialog5)
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "xilinx_tcf/Xilinx/721946112242A (0) ; Open", 1, "xilinx_tcf/Xilinx/721946112242A (0)", 0, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE)
+selectButton(PAResourceTtoZ.TaskBanner_CLOSE, (String) null); // k (PAResourceTtoZ.TaskBanner_CLOSE)
+closeTask("Program and Debug", "Hardware Manager", "DesignTask.PROGRAM_DEBUG");
+// TclEventType: HW_OBJECT_DELETE
+// TclEventType: HW_SERVER_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: DEBUG_PROBE_DELETE
+// TclEventType: HW_SESSION_CLOSE
+// Tcl Message: close_hw_manager 
+dismissDialog("Close Hardware Manager"); // bk (Close Hardware Manager Progress)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager]", 22, true); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree) - Node
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HARDWARE_MANAGER
+// Tcl (Dont Echo) Command: 'rdi::info_commands get_hw_probes'
+// TclEventType: HW_SESSION_OPEN
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+// Tcl Message: open_hw_manager 
+// [Engine Memory]: 3,481 MB (+26232kb) [03:19:00]
+dismissDialog("Open Hardware Manager"); // bk (Open Hardware Manager Progress)
+selectButton(PAResourceOtoP.ProgramDebugTab_OPEN_TARGET, "Open target"); // h (PAResourceOtoP.ProgramDebugTab_OPEN_TARGET)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, "Auto Connect"); // ap (PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET, auto_connect_target_menu)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_TARGET
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: connect_hw_server -allow_non_jtag 
+// Tcl Message: INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121 INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0 INFO: [Labtools 27-3417] Launching cs_server... 
+// TclEventType: HW_SERVER_UPDATE
+// Tcl Message: INFO: [Labtools 27-2221] Launch Output:   ******** Xilinx cs_server v2025.2.0   ****** Build date   : Nov 13 2025-15:16:52     **** Build number : 2025.2.1763075812       ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.       ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.    
+// TclEventType: HW_TARGET_CHANGE
+// Tcl Message: open_hw_target 
+// Tcl Message: INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/721946112242A 
+// Tcl Message: ERROR: [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Xilinx/721946112242A. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register this hardware target. 
+// Tcl Message: ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors. 
+// CommandFailedException: ERROR: [Common 17-69] Command failed: ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors.  
+dismissDialog("Auto Connect"); // bk (Auto Connect Progress)
+dismissDialog("Critical Messages"); // a (dialog6)
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_ADD
+// TclEventType: HW_TARGET_UPDATE
+// HMemoryUtils.trashcanNow. Engine heap size: 3,481 MB. GUI used memory: 87 MB. Current time: 8/31/26, 2:40:14 PM PDT
+// Elapsed time: 48 seconds
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "xcvu37p_0 (1) ; Not programmed", 2, "xcvu37p_0 (1)", 0, true); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE) - Node
+selectTreeTable(PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE, "xcvu37p_0 (1) ; Not programmed", 2, "xcvu37p_0 (1)", 0, true, false, false, false, true, false); // m (PAResourceEtoH.HardwareTreePanel_HARDWARE_TREE_TABLE) - Popup Trigger - Node
+selectMenuItem(PAResourceCommand.PACommandNames_ADD_CONFIG_MEMORY, "Add Configuration Memory Device..."); // ap (PAResourceCommand.PACommandNames_ADD_CONFIG_MEMORY, add_config_memory_menu)
+// Run Command: PAResourceCommand.PACommandNames_ADD_CONFIG_MEMORY
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_MANUFACTURER_CHOOSER, "manufacturerChooser", "Micron", 5); // b.k (PAResourceAtoD.CfgMemPartChooser_MANUFACTURER_CHOOSER, manufacturerChooser)
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_DENSITY_CHOOSER, "densityChooser", "2048", 4); // b.f (PAResourceAtoD.CfgMemPartChooser_DENSITY_CHOOSER, densityChooser)
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_TYPE_CHOOSER, "typeChooser", "spi", 2); // b.p (PAResourceAtoD.CfgMemPartChooser_TYPE_CHOOSER, typeChooser)
+selectComboBox(PAResourceAtoD.CfgMemPartChooser_WIDTH_CHOOSER, "widthChooser", "x1_x2_x4", 1); // b.s (PAResourceAtoD.CfgMemPartChooser_WIDTH_CHOOSER, widthChooser)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Add Configuration Memory Device"); // f (RDIResource.BaseDialog_OK)
+// 'a' command handler elapsed time: 10 seconds
+dismissDialog("Add Configuration Memory Device"); // ac (dialog7)
+// TclEventType: HW_CFGMEM_CREATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_CFGMEM_PART_CHANGE
+// Tcl Message: create_hw_cfgmem -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [lindex [get_cfgmem_parts {mt25qu02g-spi-x1_x2_x4}] 0] 
+// Tcl Message: set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0] 
+// Tcl Message: INFO: [Labtools 27-1435] Device xcvu37p (JTAG device index = 0) is not programmed (DONE status = 0). 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,682 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:40:54 PM PDT
+selectButton(RDIResource.BaseDialog_OK, "OK", "Add Configuration Memory Device Completed"); // f (RDIResource.BaseDialog_OK)
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_CONFIG_MEMORY
+dismissDialog("Add Configuration Memory Device Completed"); // x (dialog8)
+selectButton(RDIResource.BaseDialog_OK, "OK", "Program Configuration Memory Device"); // f (RDIResource.BaseDialog_OK)
+// 'T' command handler elapsed time: 3 seconds
+dismissDialog("Program Configuration Memory Device"); // T (dialog9)
+// Tcl Message: set_property PROGRAM.ADDRESS_RANGE  {use_file} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.FILES [list "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_12b.mcs" ] [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.PRM_FILE {} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.UNUSED_PIN_TERMINATION {pull-none} [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.BLANK_CHECK  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.ERASE  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CFG_PROGRAM  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.VERIFY  1 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: set_property PROGRAM.CHECKSUM  0 [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: startgroup  
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: create_hw_bitstream -hw_device [lindex [get_hw_devices xcvu37p_0] 0] [get_property PROGRAM.HW_CFGMEM_BITFILE [ lindex [get_hw_devices xcvu37p_0] 0]]; program_hw_devices [lindex [get_hw_devices xcvu37p_0] 0]; refresh_hw_device [lindex [get_hw_devices xcvu37p_0] 0]; 
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// Tcl Message: program_hw_devices: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45752 ; free virtual = 64977 
+// Tcl Message: INFO: [Labtools 27-2302] Device xcvu37p (JTAG device index = 0) is programmed with a design that has 1 SPI core(s). 
+// TclEventType: HW_DEVICE_UPDATE
+// Tcl Message: program_hw_cfgmem -hw_cfgmem [ get_property PROGRAM.HW_CFGMEM [lindex [get_hw_devices xcvu37p_0] 0]] 
+// Tcl Message: Mfg ID : 20   Memory Type : bb   Memory Capacity : 22   Device ID 1 : 0   Device ID 2 : 0 Performing Erase Operation... 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:41:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:41:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:42:00 PM PDT
+// Tcl Message: Erase Operation successful. Performing Program and Verify Operations... 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:42:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:42:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:42:55 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:43:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:43:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:43:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:44:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:44:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:44:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:44:55 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:45:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:45:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:45:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:46:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:46:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:46:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:46:55 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:47:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 90 MB. Current time: 8/31/26, 2:47:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:47:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:48:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:48:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:48:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 90 MB. Current time: 8/31/26, 2:48:55 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:49:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:49:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:49:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:50:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:50:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:50:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:50:55 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:51:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:51:30 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:51:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:52:00 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:52:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:52:30 PM PDT
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: Program/Verify Operation successful. 
+// Tcl Message: INFO: [Labtoolstcl 44-377] Flash programming completed successfully 
+// Tcl Message: program_hw_cfgmem: Time (s): cpu = 00:00:10 ; elapsed = 00:11:29 . Memory (MB): peak = 10874.551 ; gain = 0.000 ; free physical = 45702 ; free virtual = 64940 
+// Tcl Message: endgroup 
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/T.a': 11m:42s
+// TclEventType: HW_SERVER_UPDATE
+// Elapsed time: 707 seconds
+selectButton("OK", "OK", "Program Flash"); // JButton (OK)
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// TclEventType: HW_TARGET_CLOSE
+// TclEventType: HW_SYSMON_DELETE
+// TclEventType: HW_TARGET_UPDATE
+// TclEventType: DEBUG_PROBE_DELETE
+// Tcl Message: ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Xilinx/721946112242A 
+// TclEventType: HW_TARGET_NEEDS_CLOSE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,692 MB. GUI used memory: 89 MB. Current time: 8/31/26, 2:52:55 PM PDT
+selectButton(PAResourceTtoZ.TaskBanner_CLOSE, (String) null); // k (PAResourceTtoZ.TaskBanner_CLOSE)
+closeTask("Program and Debug", "Hardware Manager", "DesignTask.PROGRAM_DEBUG");
+// TclEventType: HW_OBJECT_DELETE
+// TclEventType: HW_SERVER_CLOSE
+// TclEventType: HW_SESSION_CLOSE
+// Tcl Message: close_hw_manager 
+dismissDialog("Close Hardware Manager"); // bk (Close Hardware Manager Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 3,113 MB. GUI used memory: 90 MB. Current time: 8/31/26, 2:53:35 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,660 MB. GUI used memory: 90 MB. Current time: 8/31/26, 2:54:15 PM PDT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,660 MB. GUI used memory: 90 MB. Current time: 8/31/26, 2:54:55 PM PDT
