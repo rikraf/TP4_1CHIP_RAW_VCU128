@@ -23,9 +23,9 @@ set_property PACKAGE_PIN B21 [get_ports {digitalpixel_t[0]}]
 set_property PACKAGE_PIN B20 [get_ports {digitalpixel_t[1]}]
 
 ## FOR THE WB BOARD
-set_property PACKAGE_PIN AV42 [get_ports GT_REFCLK_P]
-set_property PACKAGE_PIN BB51 [get_ports rx_p_0]
-set_property PACKAGE_PIN AW53 [get_ports rx_p_1]
+set_property PACKAGE_PIN AV42 [get_ports top_refclk_p]
+set_property PACKAGE_PIN BB51 [get_ports top_p]
+set_property PACKAGE_PIN AW53 [get_ports bot_p]
 ## FOR THE BGA BOARD
 #set_property PACKAGE_PIN AR40 [get_ports GT_REFCLK_P]
 #set_property PACKAGE_PIN BB51 [get_ports rx_p_0]

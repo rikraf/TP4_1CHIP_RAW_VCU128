@@ -1,6 +1,6 @@
 sdt: hw_artifacts/microblaze_riscv_0_baremetal.dts
 family: virtexuplusHBM
-path: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp
+path: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_VCU128/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp
 config: None
 os: standalone
 os_info:

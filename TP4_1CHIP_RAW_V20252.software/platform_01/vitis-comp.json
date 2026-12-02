@@ -3,8 +3,8 @@
   "type": "PLATFORM",
   "configuration": {
     "description": "",
-    "xsa": "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.hw_export/design_1_wrapper_11.xsa",
-    "xsaPathInPlatform": "platform_01/hw/design_1_wrapper_11.xsa",
+    "xsa": "/home/richardraffanti/xilproj/TP4_1CHIP_multipair/TP4_1CHIP_multipair.hw_export/design_1_wrapper_04.xsa",
+    "xsaPathInPlatform": "platform_01/hw/design_1_wrapper_04.xsa",
     "emulationXsa": "",
     "emulationXsaPathInPlatform": "",
     "isCustomFSBL": false,

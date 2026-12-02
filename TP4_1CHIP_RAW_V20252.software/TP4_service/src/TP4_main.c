@@ -24,6 +24,8 @@
 
 //Comment this out when building for flash
 //#define SKIP_REBOOT
+//Comment this out when using the Single_ETU board
+#define TP4_COMPACT
 //////////////////// GLOBAL VARIABLES ///////////////////////////////
 static u8 send_buf[UDP_SEND_BUFSIZE];
 static u8 hk_send_buf[64];
@@ -747,11 +749,20 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
     		//cmdp[6:7] = Configuration register, big-endian
 			u8 which;
 			u8 tbuf[3];
+			u8 alert_polarity;
+			#ifdef TP4_COMPACT
+			//The TP4_COMPACT hardware has a single TEMP102, at address 0x49, and needs +true ALERT output
+			alert_polarity = 1;
+			for (which = 1; which < 2; which++)
+			#else
+			//The Single_ETU hardware has 4 TEMP102s, 0x48 to 0x4b, and needs -true ALERT output
+			alert_polarity = 0;
 			for (which = 0; which < 4; which++)
+			#endif 
 			{
 				// Configuration register first. Must keep TM=0 (comparator mode) and
 				// POL=0 (ALERT active low) or the hardware interlock will not work.
-				tbuf[0] = 0x01;  tbuf[1] = cmdp[6];  tbuf[2] = cmdp[7];
+				tbuf[0] = 0x01;  tbuf[1] = cmdp[6] | (alert_polarity << 2);  tbuf[2] = cmdp[7];
 				XIic_Send(IIC_BASE_ADDRESS, TEMPSENSOR1 + which, tbuf, 3, XIIC_STOP);
 				if (XIic_WaitBusFree(IIC_BASE_ADDRESS) != XST_SUCCESS) {
 				xil_printf("TMP102 %d: bus error writing CONFIG\n\r", which);
@@ -850,10 +861,10 @@ recv_callback(void *arg, struct udp_pcb *tpcb,
 	      break;
 #ifdef CRUNCHED
 	    case 0x32:
-	    	Prog_Gain_LUT((u16)*(cmdp+2),(u16*)(cmdp + 4));
+	    	Prog_Gain_LUT(cmdp[2] | (cmdp[3] << 8),(u16*)(cmdp + 4));
 	    	break;
 	    case 0x33:
-	    	Prog_Offset_LUT((u16)*(cmdp+2),(u16*)(cmdp + 4));
+	    	Prog_Offset_LUT(cmdp[2] | (cmdp[3] << 8),(u16*)(cmdp + 4));
 	    	break;
 	    case 0x40:
 	    	Write_GPIO(3, CENTROID_TIME_WIN_MASK, *(u16*)(cmdp+2));

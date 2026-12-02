@@ -67,7 +67,7 @@ endif()
 
 
 
-set(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include;/opt/2025.2/gnu/riscv/lin/x86_64-oesdk-linux/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include;/opt/2025.2/gnu/riscv/lin/x86_64-oesdk-linux/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed;/opt/2025.2/Vitis/gnu/riscv/lin/riscv32-xilinx-elf/usr/include")
+set(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES "/home/richardraffanti/xilproj/TP4_1CHIP_RAW_VCU128/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include;/opt/2025.2/gnu/riscv/lin/x86_64-oesdk-linux/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include;/opt/2025.2/gnu/riscv/lin/x86_64-oesdk-linux/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed;/opt/2025.2/Vitis/gnu/riscv/lin/riscv32-xilinx-elf/usr/include")
 set(CMAKE_C_IMPLICIT_LINK_LIBRARIES "")
 set(CMAKE_C_IMPLICIT_LINK_DIRECTORIES "")
 set(CMAKE_C_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")

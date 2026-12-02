@@ -242,7 +242,7 @@ rule C_STATIC_LIBRARY_LINKER__lwip220_
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /opt/2025.2/tps/lnx64/cmake-3.24.2/bin/cmake --regenerate-during-build -S/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp -B/home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp
+  command = /opt/2025.2/tps/lnx64/cmake-3.24.2/bin/cmake --regenerate-during-build -S/home/richardraffanti/xilproj/TP4_1CHIP_RAW_VCU128/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp -B/home/richardraffanti/xilproj/TP4_1CHIP_RAW_VCU128/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp
   description = Re-running CMake...
   generator = 1
 

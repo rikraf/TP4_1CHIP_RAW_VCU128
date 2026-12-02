@@ -52,7 +52,6 @@
 
 `timescale 1ns/1ps
 
-(* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module design_1_timepix_gpio_AXI_0_0 (
   int_reset_n,

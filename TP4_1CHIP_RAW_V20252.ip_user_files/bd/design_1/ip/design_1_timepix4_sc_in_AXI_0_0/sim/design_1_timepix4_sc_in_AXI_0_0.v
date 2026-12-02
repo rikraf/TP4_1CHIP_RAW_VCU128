@@ -52,7 +52,6 @@
 
 `timescale 1ns/1ps
 
-(* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module design_1_timepix4_sc_in_AXI_0_0 (
   tpx_reset_n,

@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x6B478B3C2ED25B51",
+      "boundary_crc": "0xA1961ADA2DE17540",
       "device": "xcvu37p-fsvh2892-2L-e",
       "gen_directory": "../../../../TP4_1CHIP_RAW_V20252.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -29,7 +29,7 @@
       "axi_ethernet_0": "",
       "axi_ethernet_0_fifo": "",
       "cmac_usplus_0": "",
-      "ilconstant_0": "",
+      "ground_0": "",
       "breakout1_0": "",
       "axi_gpio_cmac": "",
       "timepix4_command_out_0": "",
@@ -447,24 +447,6 @@
       "pwr_good": {
         "direction": "I"
       },
-      "GT_REFCLK_P": {
-        "direction": "I"
-      },
-      "rx_p_1": {
-        "direction": "I"
-      },
-      "rx_n_1": {
-        "direction": "I"
-      },
-      "rx_p_0": {
-        "direction": "I"
-      },
-      "rx_n_0": {
-        "direction": "I"
-      },
-      "GT_REFCLK_N": {
-        "direction": "I"
-      },
       "TP4_testpoint_p": {
         "direction": "I"
       },
@@ -505,6 +487,24 @@
         "right": "0"
       },
       "digpix_drive_in": {
+        "direction": "I"
+      },
+      "bot_p": {
+        "direction": "I"
+      },
+      "top_p": {
+        "direction": "I"
+      },
+      "top_n": {
+        "direction": "I"
+      },
+      "bot_n": {
+        "direction": "I"
+      },
+      "top_refclk_n": {
+        "direction": "I"
+      },
+      "top_refclk_p": {
         "direction": "I"
       }
     },
@@ -1639,7 +1639,7 @@
           }
         }
       },
-      "ilconstant_0": {
+      "ground_0": {
         "vlnv": "xilinx.com:inline_hdl:ilconstant:1.0",
         "parameters": {
           "CONST_VAL": {
@@ -1760,7 +1760,7 @@
             "parameters": {
               "DATA_WIDTH": {
                 "value": "32",
-                "value_src": "auto"
+                "value_src": "constant"
               },
               "PROTOCOL": {
                 "value": "AXI4LITE",
@@ -1776,7 +1776,7 @@
               },
               "ADDR_WIDTH": {
                 "value": "4",
-                "value_src": "auto"
+                "value_src": "constant"
               },
               "AWUSER_WIDTH": {
                 "value": "0",
@@ -2076,7 +2076,7 @@
             "parameters": {
               "DATA_WIDTH": {
                 "value": "32",
-                "value_src": "auto"
+                "value_src": "constant"
               },
               "PROTOCOL": {
                 "value": "AXI4LITE",
@@ -2092,7 +2092,7 @@
               },
               "ADDR_WIDTH": {
                 "value": "4",
-                "value_src": "auto"
+                "value_src": "constant"
               },
               "AWUSER_WIDTH": {
                 "value": "0",
@@ -2387,7 +2387,7 @@
             "parameters": {
               "DATA_WIDTH": {
                 "value": "32",
-                "value_src": "auto"
+                "value_src": "constant"
               },
               "PROTOCOL": {
                 "value": "AXI4LITE",
@@ -2403,7 +2403,7 @@
               },
               "ADDR_WIDTH": {
                 "value": "4",
-                "value_src": "auto"
+                "value_src": "constant"
               },
               "AWUSER_WIDTH": {
                 "value": "0",
@@ -2830,33 +2830,81 @@
           },
           "reset_all": {
             "type": "rst",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "reset_tx_pll_dp": {
             "type": "rst",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "reset_tx_dp": {
             "type": "rst",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "reset_rx_pll_dp": {
             "type": "rst",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "reset_rx_dp": {
             "type": "rst",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "fifo_reset": {
             "type": "rst",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "decode_addr": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "user_prop"
+              }
+            }
           },
           "decode_TOTTOA": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "user_prop"
+              }
+            }
           },
           "clk322": {
             "direction": "I",
@@ -2893,7 +2941,13 @@
             }
           },
           "write_header_word": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "user_prop"
+              }
+            }
           },
           "header_data": {
             "direction": "I",
@@ -2901,12 +2955,24 @@
             "right": "0"
           },
           "pause": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "user_prop"
+              }
+            }
           },
           "fake_rate": {
             "direction": "I",
             "left": "7",
-            "right": "0"
+            "right": "0",
+            "parameters": {
+              "PortWidth": {
+                "value": "8",
+                "value_src": "user_prop"
+              }
+            }
           },
           "idle": {
             "direction": "O"
@@ -3435,13 +3501,13 @@
       },
       "bot_n_0_1": {
         "ports": [
-          "rx_n_1",
+          "bot_n",
           "mod0/bot_n"
         ]
       },
       "bot_p_0_1": {
         "ports": [
-          "rx_p_1",
+          "bot_p",
           "mod0/bot_p"
         ]
       },
@@ -3640,12 +3706,12 @@
       },
       "ilconstant_0_dout": {
         "ports": [
-          "ilconstant_0/dout",
+          "ground_0/dout",
           "cmac_usplus_0/drp_clk",
           "cmac_usplus_0/core_drp_reset",
           "cmac_usplus_0/ctl_rx_force_resync",
-          "mod0/bot_refclk_p",
-          "mod0/bot_refclk_n"
+          "mod0/bot_refclk_n",
+          "mod0/bot_refclk_p"
         ]
       },
       "ilconstant_1_dout": {
@@ -3924,25 +3990,25 @@
       },
       "top_n_0_1": {
         "ports": [
-          "rx_n_0",
+          "top_n",
           "mod0/top_n"
         ]
       },
       "top_p_0_1": {
         "ports": [
-          "rx_p_0",
+          "top_p",
           "mod0/top_p"
         ]
       },
       "top_refclk_n_0_1": {
         "ports": [
-          "GT_REFCLK_N",
+          "top_refclk_n",
           "mod0/top_refclk_n"
         ]
       },
       "top_refclk_p_0_1": {
         "ports": [
-          "GT_REFCLK_P",
+          "top_refclk_p",
           "mod0/top_refclk_p"
         ]
       },

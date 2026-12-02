@@ -1,4 +1,4 @@
-# Install script for directory: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/lwip220/src/lwip-2.2.0/contrib/ports/xilinx/netif
+# Install script for directory: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_VCU128/TP4_1CHIP_RAW_V20252.software/platform_01/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/lwip220/src/lwip-2.2.0/contrib/ports/xilinx/netif
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

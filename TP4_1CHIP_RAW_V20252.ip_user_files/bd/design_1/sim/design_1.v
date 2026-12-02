@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-//Date        : Mon Jun 15 11:36:22 2026
+//Date        : Mon Sep 28 11:22:11 2026
 //Host        : richardraffanti running 64-bit Ubuntu 24.04.4 LTS
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -14,8 +14,6 @@
 module design_1
    (CLK_IN1_D_0_clk_n,
     CLK_IN1_D_0_clk_p,
-    GT_REFCLK_N,
-    GT_REFCLK_P,
     IIC_0_scl_i,
     IIC_0_scl_o,
     IIC_0_scl_t,
@@ -35,6 +33,8 @@ module design_1
     TP4_testpoint_buf,
     TP4_testpoint_n,
     TP4_testpoint_p,
+    bot_n,
+    bot_p,
     digitalpixel_b,
     digitalpixel_t,
     digpix_drive_in,
@@ -61,10 +61,6 @@ module design_1
     reset_P,
     rs232_uart_0_rxd,
     rs232_uart_0_txd,
-    rx_n_0,
-    rx_n_1,
-    rx_p_0,
-    rx_p_1,
     sgmii_lvds_rxn,
     sgmii_lvds_rxp,
     sgmii_lvds_txn,
@@ -72,11 +68,13 @@ module design_1
     sgmii_phyclk_clk_n,
     sgmii_phyclk_clk_p,
     shutter_N,
-    shutter_P);
+    shutter_P,
+    top_n,
+    top_p,
+    top_refclk_n,
+    top_refclk_p);
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 CLK_IN1_D_0 CLK_N" *) (* X_INTERFACE_MODE = "Slave" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK_IN1_D_0, CAN_DEBUG false, FREQ_HZ 100000000" *) input CLK_IN1_D_0_clk_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 CLK_IN1_D_0 CLK_P" *) input CLK_IN1_D_0_clk_p;
-  input GT_REFCLK_N;
-  input GT_REFCLK_P;
   (* X_INTERFACE_INFO = "xilinx.com:interface:iic:1.0 IIC_0 SCL_I" *) (* X_INTERFACE_MODE = "Master" *) input IIC_0_scl_i;
   (* X_INTERFACE_INFO = "xilinx.com:interface:iic:1.0 IIC_0 SCL_O" *) output IIC_0_scl_o;
   (* X_INTERFACE_INFO = "xilinx.com:interface:iic:1.0 IIC_0 SCL_T" *) output IIC_0_scl_t;
@@ -96,6 +94,8 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.TP4_TESTPOINT_BUF CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.TP4_TESTPOINT_BUF, CLK_DOMAIN design_1_util_ds_buf_0_0_IBUF_OUT, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) output [0:0]TP4_testpoint_buf;
   input TP4_testpoint_n;
   input TP4_testpoint_p;
+  input bot_n;
+  input bot_p;
   output [1:0]digitalpixel_b;
   output [1:0]digitalpixel_t;
   input digpix_drive_in;
@@ -122,10 +122,6 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 RST.RESET_P RST" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME RST.RESET_P, INSERT_VIP 0, POLARITY ACTIVE_LOW" *) output reset_P;
   (* X_INTERFACE_INFO = "xilinx.com:interface:uart:1.0 rs232_uart_0 RxD" *) (* X_INTERFACE_MODE = "Master" *) input rs232_uart_0_rxd;
   (* X_INTERFACE_INFO = "xilinx.com:interface:uart:1.0 rs232_uart_0 TxD" *) output rs232_uart_0_txd;
-  input rx_n_0;
-  input rx_n_1;
-  input rx_p_0;
-  input rx_p_1;
   (* X_INTERFACE_INFO = "xilinx.com:interface:sgmii:1.0 sgmii_lvds RXN" *) (* X_INTERFACE_MODE = "Master" *) input sgmii_lvds_rxn;
   (* X_INTERFACE_INFO = "xilinx.com:interface:sgmii:1.0 sgmii_lvds RXP" *) input sgmii_lvds_rxp;
   (* X_INTERFACE_INFO = "xilinx.com:interface:sgmii:1.0 sgmii_lvds TXN" *) output sgmii_lvds_txn;
@@ -134,11 +130,13 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:interface:diff_clock:1.0 sgmii_phyclk CLK_P" *) input sgmii_phyclk_clk_p;
   output shutter_N;
   output shutter_P;
+  input top_n;
+  input top_p;
+  input top_refclk_n;
+  input top_refclk_p;
 
   wire CLK_IN1_D_0_clk_n;
   wire CLK_IN1_D_0_clk_p;
-  wire GT_REFCLK_N;
-  wire GT_REFCLK_P;
   wire IIC_0_scl_i;
   wire IIC_0_scl_o;
   wire IIC_0_scl_t;
@@ -183,6 +181,8 @@ module design_1
   wire [31:0]axi_gpio_1_gpio2_io_o;
   wire [31:0]axi_gpio_cmac_gpio_io_o;
   wire axi_timer_0_interrupt;
+  wire bot_n;
+  wire bot_p;
   wire breakout1_0_do_0;
   wire breakout1_0_do_1;
   wire breakout1_0_do_10;
@@ -519,10 +519,6 @@ module design_1
   wire [0:0]rst_clk_wiz_1_100M_bus_struct_reset;
   wire rst_clk_wiz_1_100M_mb_reset;
   wire [0:0]rst_clk_wiz_1_100M_peripheral_aresetn;
-  wire rx_n_0;
-  wire rx_n_1;
-  wire rx_p_0;
-  wire rx_p_1;
   wire sgmii_lvds_rxn;
   wire sgmii_lvds_rxp;
   wire sgmii_lvds_txn;
@@ -533,6 +529,10 @@ module design_1
   wire shutter_P;
   wire timepix4_sc_in_AXI_0_sc_irq;
   wire timepix_gpio_AXI_0_int_reset_n;
+  wire top_n;
+  wire top_p;
+  wire top_refclk_n;
+  wire top_refclk_p;
 
   design_1_axi_ethernet_0_0 axi_ethernet_0
        (.axi_rxd_arstn(axi_ethernet_0_fifo_s2mm_prmry_reset_out_n),
@@ -866,9 +866,9 @@ module design_1
        (.dp_b_out(digitalpixel_b),
         .dp_t_out(digitalpixel_t),
         .drive_in(digpix_drive_in),
-        .sel_dp({1'b0,1'b0,1'b0,1'b0}));
-  assign ilconcat_0_dout = {ilconstant_1_dout, cmac_usplus_0_stat_rx_aligned, mod0_idle};
+        .sel_dp(axi_gpio_0_gpio2_io_o));
   assign ilconstant_0_dout = 1'h0;
+  assign ilconcat_0_dout = {ilconstant_1_dout, cmac_usplus_0_stat_rx_aligned, mod0_idle};
   assign ilconstant_1_dout = 30'h00000000;
   assign ilslice_0_Dout = Net[0:0];
   assign ilslice_1_Dout1 = Net[1:1];
@@ -1239,8 +1239,8 @@ module design_1
         .SYS_Rst(rst_clk_wiz_1_100M_bus_struct_reset));
   assign microblaze_riscv_0_intr = {timepix4_sc_in_AXI_0_sc_irq, axi_ethernet_0_interrupt, axi_ethernet_0_fifo_interrupt, axi_timer_0_interrupt};
   design_1_mod0_0 mod0
-       (.bot_n(rx_n_1),
-        .bot_p(rx_p_1),
+       (.bot_n(bot_n),
+        .bot_p(bot_p),
         .bot_refclk_n(ilconstant_0_dout),
         .bot_refclk_p(ilconstant_0_dout),
         .clk100(microblaze_riscv_0_Clk),
@@ -1259,10 +1259,10 @@ module design_1
         .reset_rx_pll_dp(ilslice_9a_Dout),
         .reset_tx_dp(ilslice_8a_Dout),
         .reset_tx_pll_dp(ilslice_1_Dout),
-        .top_n(rx_n_0),
-        .top_p(rx_p_0),
-        .top_refclk_n(GT_REFCLK_N),
-        .top_refclk_p(GT_REFCLK_P),
+        .top_n(top_n),
+        .top_p(top_p),
+        .top_refclk_n(top_refclk_n),
+        .top_refclk_p(top_refclk_p),
         .tx_tdata(mod0_tx_tdata),
         .tx_tkeep(mod0_tx_tkeep),
         .tx_tlast(mod0_tx_tlast),
