@@ -1,0 +1,15 @@
+TP4_1CHIP_RAW_13a  (ELF: /home/richardraffanti/xilproj/TP4_FPGA_software/TP4_service/build/TP4_raw.elf)
+magic          : TP4I
+layout version : 1
+hardware ID    : 0 (Single ETU)
+hardware rev   : 1
+gateware       : 13a (compile 13, software variant 'a')
+build time     : 1796679309 (2026-12-07 21:35:09 UTC)
+gateware commit: 4c684399 (uncommitted changes)
+software commit: 8f628f42 (uncommitted changes)
+label          : TP4_1CHIP_RAW_13a
+bytes          :
+  00: 54 50 34 49 01 00 01 03 00 0D 61 00 6B 17 26 8D
+  10: 4C 68 43 99 8F 62 8F 42 00 00 00 00 00 00 00 00
+  20: 54 50 34 5F 31 43 48 49 50 5F 52 41 57 5F 31 33
+  30: 61 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00

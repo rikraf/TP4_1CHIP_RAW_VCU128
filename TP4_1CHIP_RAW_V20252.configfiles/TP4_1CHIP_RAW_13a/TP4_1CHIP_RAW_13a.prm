@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               2048M
+Start Address      0x00000000
+End Address        0x7FFFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x01CA5C53    Dec  7 13:37:00 2026    /home/richardraffanti/xilproj/TP4_1CHIP_RAW_VCU128/TP4_1CHIP_RAW_V20252.configfiles/TP4_1CHIP_RAW_13a/TP4_1CHIP_RAW_13a.bit

@@ -9,8 +9,8 @@
    "Color Coded_ScaleFactor":"0.495708",
    "Color Coded_TopLeft":"71,436",
    "Default View_Layers":"/clk_wiz_1_clk_20:true|/clk_wiz_1_clk_200:true|/timepix_gpio_AXI_0_reset_N:true|/reset_0_1:true|/timepix_gpio_AXI_0_reset_P:true|/cmac_usplus_0_gt_txusrclk2:true|/microblaze_riscv_0_Clk:true|/dummy_port_in_1:true|/mdm_1_debug_sys_rst:true|/axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n:true|/axi_ethernet_0_fifo_mm2s_prmry_reset_out_n:true|/util_ds_buf_0_IBUF_OUT:true|/clk_wiz_1_clk_40:true|/rst_clk_wiz_1_100M_bus_struct_reset:true|/rst_clk_wiz_1_100M_peripheral_aresetn:true|/rst_clk_wiz_1_100M_mb_reset:true|/axi_ethernet_0_fifo_s2mm_prmry_reset_out_n:true|",
-   "Default View_ScaleFactor":"0.816162",
-   "Default View_TopLeft":"3172,1082",
+   "Default View_ScaleFactor":"0.638552",
+   "Default View_TopLeft":"1005,1538",
    "Display-IntfAXI4Lite":"true",
    "Display-IntfAXIStream":"true",
    "Display-IntfOthers":"true",
@@ -37,30 +37,30 @@
 #  -string -flagsOSRD
 preplace port CLK_IN1_D_0 -pg 1 -lvl 0 -x -70 -y 2160 -defaultsOSRD
 preplace port sgmii_phyclk -pg 1 -lvl 0 -x -70 -y 20 -defaultsOSRD
-preplace port mdio_mdc -pg 1 -lvl 11 -x 5370 -y 1030 -defaultsOSRD
-preplace port sgmii_lvds -pg 1 -lvl 11 -x 5370 -y 1060 -defaultsOSRD
+preplace port mdio_mdc -pg 1 -lvl 12 -x 5390 -y 1030 -defaultsOSRD
+preplace port sgmii_lvds -pg 1 -lvl 12 -x 5390 -y 1060 -defaultsOSRD
 preplace port gt_ref_clk_0 -pg 1 -lvl 0 -x -70 -y 50 -defaultsOSRD
-preplace port gt_serial_port_0 -pg 1 -lvl 11 -x 5370 -y 1310 -defaultsOSRD
-preplace port IIC_0 -pg 1 -lvl 11 -x 5370 -y 2190 -defaultsOSRD
-preplace port rs232_uart_0 -pg 1 -lvl 11 -x 5370 -y 2250 -defaultsOSRD
-preplace port led_8bits -pg 1 -lvl 11 -x 5370 -y 830 -defaultsOSRD
+preplace port gt_serial_port_0 -pg 1 -lvl 12 -x 5390 -y 1310 -defaultsOSRD
+preplace port IIC_0 -pg 1 -lvl 12 -x 5390 -y 2190 -defaultsOSRD
+preplace port rs232_uart_0 -pg 1 -lvl 12 -x 5390 -y 2250 -defaultsOSRD
+preplace port led_8bits -pg 1 -lvl 12 -x 5390 -y 830 -defaultsOSRD
 preplace port port-id_reset_0 -pg 1 -lvl 0 -x -70 -y 2190 -defaultsOSRD
 preplace port port-id_dummy_port_in -pg 1 -lvl 0 -x -70 -y 1570 -defaultsOSRD
-preplace port port-id_qsfp3_resetl -pg 1 -lvl 11 -x 5370 -y 1880 -defaultsOSRD
-preplace port port-id_qsfp3_lpmode -pg 1 -lvl 11 -x 5370 -y 1910 -defaultsOSRD
-preplace port port-id_refclk_40_P -pg 1 -lvl 11 -x 5370 -y 2430 -defaultsOSRD
-preplace port port-id_SC_clk_in_P -pg 1 -lvl 11 -x 5370 -y 2370 -defaultsOSRD
-preplace port port-id_SC_clk_in_N -pg 1 -lvl 11 -x 5370 -y 2400 -defaultsOSRD
-preplace port port-id_SC_data_in_P -pg 1 -lvl 11 -x 5370 -y 2310 -defaultsOSRD
-preplace port port-id_SC_data_in_N -pg 1 -lvl 11 -x 5370 -y 2340 -defaultsOSRD
-preplace port port-id_refclk_40_N -pg 1 -lvl 11 -x 5370 -y 2460 -defaultsOSRD
-preplace port port-id_reset_P -pg 1 -lvl 11 -x 5370 -y 2530 -defaultsOSRD
-preplace port port-id_shutter_P -pg 1 -lvl 11 -x 5370 -y 2810 -defaultsOSRD
-preplace port port-id_pwr_en -pg 1 -lvl 11 -x 5370 -y 2780 -defaultsOSRD
-preplace port port-id_T0_sync_N -pg 1 -lvl 11 -x 5370 -y 2720 -defaultsOSRD
-preplace port port-id_T0_sync_P -pg 1 -lvl 11 -x 5370 -y 2690 -defaultsOSRD
-preplace port port-id_reset_N -pg 1 -lvl 11 -x 5370 -y 2660 -defaultsOSRD
-preplace port port-id_shutter_N -pg 1 -lvl 11 -x 5370 -y 2840 -defaultsOSRD
+preplace port port-id_qsfp3_resetl -pg 1 -lvl 12 -x 5390 -y 1880 -defaultsOSRD
+preplace port port-id_qsfp3_lpmode -pg 1 -lvl 12 -x 5390 -y 1910 -defaultsOSRD
+preplace port port-id_refclk_40_P -pg 1 -lvl 12 -x 5390 -y 2430 -defaultsOSRD
+preplace port port-id_SC_clk_in_P -pg 1 -lvl 12 -x 5390 -y 2370 -defaultsOSRD
+preplace port port-id_SC_clk_in_N -pg 1 -lvl 12 -x 5390 -y 2400 -defaultsOSRD
+preplace port port-id_SC_data_in_P -pg 1 -lvl 12 -x 5390 -y 2310 -defaultsOSRD
+preplace port port-id_SC_data_in_N -pg 1 -lvl 12 -x 5390 -y 2340 -defaultsOSRD
+preplace port port-id_refclk_40_N -pg 1 -lvl 12 -x 5390 -y 2460 -defaultsOSRD
+preplace port port-id_reset_P -pg 1 -lvl 12 -x 5390 -y 2530 -defaultsOSRD
+preplace port port-id_shutter_P -pg 1 -lvl 12 -x 5390 -y 2810 -defaultsOSRD
+preplace port port-id_pwr_en -pg 1 -lvl 12 -x 5390 -y 2780 -defaultsOSRD
+preplace port port-id_T0_sync_N -pg 1 -lvl 12 -x 5390 -y 2720 -defaultsOSRD
+preplace port port-id_T0_sync_P -pg 1 -lvl 12 -x 5390 -y 2690 -defaultsOSRD
+preplace port port-id_reset_N -pg 1 -lvl 12 -x 5390 -y 2660 -defaultsOSRD
+preplace port port-id_shutter_N -pg 1 -lvl 12 -x 5390 -y 2840 -defaultsOSRD
 preplace port port-id_SC_DATA_OUT_P -pg 1 -lvl 0 -x -70 -y 2310 -defaultsOSRD
 preplace port port-id_SC_CLK_OUT_N -pg 1 -lvl 0 -x -70 -y 2280 -defaultsOSRD
 preplace port port-id_SC_DATA_OUT_N -pg 1 -lvl 0 -x -70 -y 2340 -defaultsOSRD
@@ -75,180 +75,183 @@ preplace port port-id_top_n -pg 1 -lvl 0 -x -70 -y 130 -defaultsOSRD
 preplace port port-id_bot_n -pg 1 -lvl 0 -x -70 -y 230 -defaultsOSRD
 preplace port port-id_top_refclk_n -pg 1 -lvl 0 -x -70 -y 320 -defaultsOSRD
 preplace port port-id_top_refclk_p -pg 1 -lvl 0 -x -70 -y 280 -defaultsOSRD
-preplace portBus digitalpixel_b -pg 1 -lvl 11 -x 5370 -y 2750 -defaultsOSRD
-preplace portBus TP4_testpoint_buf -pg 1 -lvl 11 -x 5370 -y 2600 -defaultsOSRD
-preplace portBus digitalpixel_t -pg 1 -lvl 11 -x 5370 -y 2630 -defaultsOSRD
-preplace inst microblaze_riscv_0 -pg 1 -lvl 4 -x 1320 -y 1820 -defaultsOSRD
-preplace inst microblaze_riscv_0_local_memory -pg 1 -lvl 5 -x 1930 -y 1830 -defaultsOSRD
-preplace inst microblaze_riscv_0_axi_periph -pg 1 -lvl 5 -x 1930 -y 2080 -defaultsOSRD
-preplace inst microblaze_riscv_0_axi_intc -pg 1 -lvl 3 -x 840 -y 2040 -defaultsOSRD
-preplace inst microblaze_riscv_0_xlconcat -pg 1 -lvl 2 -x 510 -y 2050 -defaultsOSRD
-preplace inst mdm_1 -pg 1 -lvl 3 -x 840 -y 1800 -defaultsOSRD
+preplace portBus digitalpixel_b -pg 1 -lvl 12 -x 5390 -y 2750 -defaultsOSRD
+preplace portBus TP4_testpoint_buf -pg 1 -lvl 12 -x 5390 -y 2600 -defaultsOSRD
+preplace portBus digitalpixel_t -pg 1 -lvl 12 -x 5390 -y 2630 -defaultsOSRD
+preplace inst microblaze_riscv_0 -pg 1 -lvl 5 -x 1510 -y 1820 -defaultsOSRD
+preplace inst microblaze_riscv_0_local_memory -pg 1 -lvl 6 -x 1990 -y 1830 -defaultsOSRD
+preplace inst microblaze_riscv_0_axi_periph -pg 1 -lvl 6 -x 1990 -y 2080 -defaultsOSRD
+preplace inst microblaze_riscv_0_axi_intc -pg 1 -lvl 3 -x 870 -y 2040 -defaultsOSRD
+preplace inst microblaze_riscv_0_xlconcat -pg 1 -lvl 2 -x 520 -y 2130 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -x 870 -y 1800 -defaultsOSRD
 preplace inst clk_wiz_1 -pg 1 -lvl 1 -x 130 -y 2180 -defaultsOSRD
-preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -x 510 -y 1800 -defaultsOSRD
-preplace inst axi_timer_0 -pg 1 -lvl 6 -x 2540 -y 1820 -defaultsOSRD
-preplace inst axi_ethernet_0 -pg 1 -lvl 7 -x 3195 -y 1440 -defaultsOSRD
-preplace inst axi_ethernet_0_fifo -pg 1 -lvl 6 -x 2540 -y 1180 -defaultsOSRD
-preplace inst cmac_usplus_0 -pg 1 -lvl 9 -x 4596 -y 1470 -defaultsOSRD
-preplace inst ground_0 -pg 1 -lvl 7 -x 3195 -y 1900 -defaultsOSRD
-preplace inst breakout1_0 -pg 1 -lvl 8 -x 3880 -y 1330 -defaultsOSRD
-preplace inst axi_gpio_cmac -pg 1 -lvl 6 -x 2540 -y 1650 -defaultsOSRD
-preplace inst timepix4_command_out_0 -pg 1 -lvl 7 -x 3195 -y 2380 -defaultsOSRD
-preplace inst timepix_gpio_AXI_0 -pg 1 -lvl 7 -x 3195 -y 2720 -defaultsOSRD
-preplace inst timepix4_sc_in_AXI_0 -pg 1 -lvl 6 -x 2540 -y 2350 -defaultsOSRD
-preplace inst axi_iic_0 -pg 1 -lvl 7 -x 3195 -y 2170 -defaultsOSRD
-preplace inst util_ds_buf_0 -pg 1 -lvl 10 -x 5146 -y 2610 -defaultsOSRD
-preplace inst mod0 -pg 1 -lvl 8 -x 3880 -y 1890 -defaultsOSRD
-preplace inst ilslice_0 -pg 1 -lvl 7 -x 3195 -y 100 -defaultsOSRD
-preplace inst ilslice_7a -pg 1 -lvl 7 -x 3195 -y 500 -defaultsOSRD
-preplace inst ilslice_8a -pg 1 -lvl 7 -x 3195 -y 600 -defaultsOSRD
-preplace inst ilslice_9a -pg 1 -lvl 7 -x 3195 -y 2020 -defaultsOSRD
-preplace inst ilslice_10a -pg 1 -lvl 7 -x 3195 -y 700 -defaultsOSRD
-preplace inst ilslice_1 -pg 1 -lvl 7 -x 3195 -y 200 -defaultsOSRD
-preplace inst ilslice_11a -pg 1 -lvl 7 -x 3195 -y 800 -defaultsOSRD
-preplace inst ilslice_20 -pg 1 -lvl 7 -x 3195 -y 1000 -defaultsOSRD
-preplace inst ilslice_2 -pg 1 -lvl 7 -x 3195 -y 300 -defaultsOSRD
-preplace inst ilslice_3 -pg 1 -lvl 7 -x 3195 -y 400 -defaultsOSRD
-preplace inst ilslice_19_12 -pg 1 -lvl 7 -x 3195 -y 900 -defaultsOSRD
-preplace inst axi_gpio_1 -pg 1 -lvl 6 -x 2540 -y 2050 -defaultsOSRD
-preplace inst ilconcat_0 -pg 1 -lvl 10 -x 5146 -y 1360 -defaultsOSRD
-preplace inst ilconstant_1 -pg 1 -lvl 10 -x 5146 -y 1480 -defaultsOSRD
-preplace inst axi_uartlite_0 -pg 1 -lvl 8 -x 3880 -y 2260 -defaultsOSRD
-preplace inst axi_gpio_0 -pg 1 -lvl 9 -x 4596 -y 830 -defaultsOSRD
-preplace inst digpix_select_0 -pg 1 -lvl 9 -x 4596 -y 2640 -defaultsOSRD
-preplace netloc Net 1 6 1 2985 100n
-preplace netloc SC_CLK_OUT_N_0_1 1 0 6 -10J 2340 NJ 2340 NJ 2340 NJ 2340 NJ 2340 NJ
-preplace netloc SC_CLK_OUT_P_0_1 1 0 6 10J 2320 NJ 2320 NJ 2320 NJ 2320 NJ 2320 NJ
-preplace netloc SC_DATA_OUT_N_0_1 1 0 6 -50J 2380 NJ 2380 NJ 2380 NJ 2380 NJ 2380 NJ
-preplace netloc SC_DATA_OUT_P_0_1 1 0 6 NJ 2310 NJ 2310 NJ 2310 NJ 2310 NJ 2310 2070J
-preplace netloc TP4_testpoint_n_1 1 0 10 NJ 2550 NJ 2550 NJ 2550 NJ 2550 NJ 2550 NJ 2550 NJ 2550 NJ 2550 NJ 2550 4860
-preplace netloc TP4_testpoint_p_1 1 0 10 -50J 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 4850
-preplace netloc axi_ethernet_0_fifo_interrupt 1 1 6 310 2290 NJ 2290 NJ 2290 NJ 2290 2350J 2180 2720
-preplace netloc axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n 1 6 1 3015 1210n
-preplace netloc axi_ethernet_0_fifo_mm2s_prmry_reset_out_n 1 6 1 2750 1190n
-preplace netloc axi_ethernet_0_fifo_s2mm_prmry_reset_out_n 1 6 1 3005 1230n
-preplace netloc axi_ethernet_0_interrupt 1 1 7 340 2270 NJ 2270 NJ 2270 NJ 2270 2360J 2210 2955J 2260 3360
-preplace netloc axi_gpio_0_gpio2_io_o 1 8 2 4366 750 4830
-preplace netloc axi_gpio_1_gpio2_io_o 1 6 2 3005 2080 NJ
-preplace netloc axi_gpio_cmac_gpio_io_o 1 6 2 3015J 1840 3410
-preplace netloc axi_timer_0_interrupt 1 1 6 330 2280 NJ 2280 NJ 2280 NJ 2280 2080J 2200 2710
-preplace netloc bot_n_0_1 1 0 8 10J -10 NJ -10 NJ -10 NJ -10 NJ -10 NJ -10 NJ -10 3650J
-preplace netloc bot_p_0_1 1 0 8 -30J -30 NJ -30 NJ -30 NJ -30 NJ -30 NJ -30 NJ -30 3690J
-preplace netloc breakout1_0_do_0 1 8 1 4336 1130n
-preplace netloc breakout1_0_do_1 1 8 1 4326 1150n
-preplace netloc breakout1_0_do_2 1 8 1 4166 1170n
-preplace netloc breakout1_0_do_3 1 8 1 4226 1190n
-preplace netloc breakout1_0_do_31_20 1 8 1 4106 1530n
-preplace netloc breakout1_0_do_4 1 8 1 4216 1210n
-preplace netloc breakout1_0_do_5 1 8 1 4206 1230n
-preplace netloc breakout1_0_do_7 1 8 1 4316 1270n
-preplace netloc breakout1_0_do_8 1 8 1 4246 1290n
-preplace netloc breakout1_0_do_9 1 8 1 4186 1310n
-preplace netloc breakout1_0_do_10 1 8 1 4156 1330n
-preplace netloc breakout1_0_do_11 1 8 1 4126 1350n
-preplace netloc breakout1_0_do_12 1 8 1 4050 1370n
-preplace netloc breakout1_0_do_13 1 8 1 4256 1390n
-preplace netloc breakout1_0_do_14 1 8 1 4196 1410n
-preplace netloc breakout1_0_do_15 1 8 1 4166 1430n
-preplace netloc breakout1_0_do_16 1 8 1 4146 1450n
-preplace netloc breakout1_0_do_17 1 8 1 4116 1470n
-preplace netloc breakout1_0_do_18 1 8 3 4106J 1030 NJ 1030 5330J
-preplace netloc breakout1_0_do_19 1 8 3 4136J 1050 NJ 1050 5310J
-preplace netloc clk_wiz_1_clk_20 1 1 7 240 -20 NJ -20 NJ -20 NJ -20 NJ -20 NJ -20 3640J
-preplace netloc clk_wiz_1_clk_40 1 1 6 250J 2480 NJ 2480 NJ 2480 NJ 2480 NJ 2480 3035
-preplace netloc clk_wiz_1_clk_200 1 1 7 NJ 2200 NJ 2200 NJ 2200 1580J 2260 2370J 2220 2740J 2270 3680
-preplace netloc clk_wiz_1_locked 1 1 1 300 1840n
-preplace netloc cmac_usplus_0_gt_txusrclk2 1 7 3 3710 1590 4096 1060 4830
-preplace netloc cmac_usplus_0_stat_rx_aligned 1 9 1 4850 1360n
-preplace netloc cmac_usplus_0_tx_axis_tready 1 8 1 4286 1230n
-preplace netloc digpix_select_0_dp_b_out 1 9 2 4830J 2700 5290
-preplace netloc digpix_select_0_dp_t_out 1 9 2 4840J 2690 5290J
-preplace netloc drive_in_0_1 1 0 9 10J 2580 NJ 2580 NJ 2580 NJ 2580 NJ 2580 NJ 2580 NJ 2580 NJ 2580 4050J
-preplace netloc dummy_port_in_1 1 0 7 NJ 1570 NJ 1570 NJ 1570 NJ 1570 NJ 1570 NJ 1570 3035J
-preplace netloc ilconcat_0_dout 1 6 5 2945 2490 NJ 2490 NJ 2490 NJ 2490 5300
-preplace netloc ilconstant_0_dout 1 7 2 3590 1600 4356
-preplace netloc ilconstant_1_dout 1 9 2 5006 1540 5290
-preplace netloc ilslice_0_Dout 1 7 1 3630J 100n
-preplace netloc ilslice_10a_Dout 1 7 1 3560J 700n
-preplace netloc ilslice_11a_Dout 1 7 1 3390J 800n
-preplace netloc ilslice_19_12_Dout 1 7 1 3370J 900n
-preplace netloc ilslice_1_Dout 1 7 1 3610J 500n
-preplace netloc ilslice_1_Dout1 1 7 1 3620J 200n
-preplace netloc ilslice_20_Dout 1 7 1 3380J 1000n
-preplace netloc ilslice_2_Dout 1 7 1 3570J 300n
-preplace netloc ilslice_3_Dout 1 7 1 3400J 400n
-preplace netloc ilslice_8a_Dout 1 7 1 3600J 600n
-preplace netloc ilslice_9a_Dout 1 7 1 3690J 1920n
-preplace netloc mdm_1_debug_sys_rst 1 1 3 340 1690 NJ 1690 960
-preplace netloc microblaze_riscv_0_Clk 1 1 8 290 1700 700 1710 1060 1730 1780 1730 2330 1290 3025 40 3550 830 4306J
-preplace netloc microblaze_riscv_0_intr 1 2 1 N 2050
-preplace netloc mod0_idle 1 8 2 4266J 1070 4860
-preplace netloc mod0_tx_tdata 1 8 1 4176 1170n
-preplace netloc mod0_tx_tkeep 1 8 1 4236 1190n
-preplace netloc mod0_tx_tlast 1 8 1 4276 1210n
-preplace netloc mod0_tx_tvalid 1 8 1 4296 1250n
-preplace netloc pwr_good_0_1 1 0 7 -30J 2370 NJ 2370 NJ 2370 NJ 2370 1630J 2710 NJ 2710 NJ
-preplace netloc reset_0_1 1 0 2 20 1780 NJ
-preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 3 680 1720 NJ 1720 1790J
-preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 2 710 1730 970J
-preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 7 690 1910 NJ 1910 1750 2300 2340 1300 2995 20 3580 850 N
-preplace netloc timepix4_command_out_0_SC_clk_in_N 1 7 4 NJ 2390 NJ 2390 NJ 2390 5350J
-preplace netloc timepix4_command_out_0_SC_clk_in_P 1 7 4 NJ 2370 NJ 2370 NJ 2370 NJ
-preplace netloc timepix4_command_out_0_SC_data_in_N 1 7 4 NJ 2350 4240J 2340 NJ 2340 NJ
-preplace netloc timepix4_command_out_0_SC_data_in_P 1 7 4 3590J 2340 4060J 2310 NJ 2310 NJ
-preplace netloc timepix4_command_out_0_refclk_40_N 1 7 4 NJ 2430 NJ 2430 NJ 2430 5330J
-preplace netloc timepix4_command_out_0_refclk_40_P 1 7 4 NJ 2410 NJ 2410 NJ 2410 5350J
-preplace netloc timepix4_sc_in_AXI_0_sc_irq 1 1 6 320 1920 NJ 1920 NJ 1920 1760J 1910 2350J 1930 2730
-preplace netloc timepix_gpio_AXI_0_T0_sync_N 1 7 4 3590J 2730 NJ 2730 NJ 2730 5350J
-preplace netloc timepix_gpio_AXI_0_T0_sync_P 1 7 4 NJ 2700 4060J 2710 NJ 2710 5350J
-preplace netloc timepix_gpio_AXI_0_int_reset_n 1 5 3 2370 2490 2915 2500 3360
-preplace netloc timepix_gpio_AXI_0_pwr_en 1 7 4 NJ 2760 NJ 2760 NJ 2760 5350J
-preplace netloc timepix_gpio_AXI_0_reset_N 1 7 4 NJ 2680 4330J 2720 NJ 2720 5310J
-preplace netloc timepix_gpio_AXI_0_reset_P 1 7 4 3590J 2530 NJ 2530 NJ 2530 NJ
-preplace netloc timepix_gpio_AXI_0_shutter_N 1 7 4 NJ 2800 NJ 2800 NJ 2800 5290J
-preplace netloc timepix_gpio_AXI_0_shutter_P 1 7 4 NJ 2780 NJ 2780 NJ 2780 5330J
-preplace netloc top_n_0_1 1 0 8 -50J -70 NJ -70 NJ -70 NJ -70 NJ -70 NJ -70 NJ -70 3700J
-preplace netloc top_p_0_1 1 0 8 0J 30 NJ 30 NJ 30 NJ 30 NJ 30 NJ 30 NJ 30 3660J
-preplace netloc top_refclk_n_0_1 1 0 8 -20J -60 NJ -60 NJ -60 NJ -60 NJ -60 NJ -60 NJ -60 3680J
-preplace netloc top_refclk_p_0_1 1 0 8 -10J -50 NJ -50 NJ -50 NJ -50 NJ -50 NJ -50 NJ -50 3670J
-preplace netloc util_ds_buf_0_IBUF_OUT 1 10 1 5290 2600n
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -x 520 -y 1880 -defaultsOSRD
+preplace inst axi_timer_0 -pg 1 -lvl 7 -x 2570 -y 1820 -defaultsOSRD
+preplace inst axi_ethernet_0 -pg 1 -lvl 8 -x 3225 -y 1440 -defaultsOSRD
+preplace inst axi_ethernet_0_fifo -pg 1 -lvl 7 -x 2570 -y 1180 -defaultsOSRD
+preplace inst cmac_usplus_0 -pg 1 -lvl 10 -x 4626 -y 1470 -defaultsOSRD
+preplace inst ground_0 -pg 1 -lvl 8 -x 3225 -y 1900 -defaultsOSRD
+preplace inst breakout1_0 -pg 1 -lvl 9 -x 3910 -y 1330 -defaultsOSRD
+preplace inst axi_gpio_cmac -pg 1 -lvl 7 -x 2570 -y 1650 -defaultsOSRD
+preplace inst timepix4_command_out_0 -pg 1 -lvl 8 -x 3225 -y 2380 -defaultsOSRD
+preplace inst timepix_gpio_AXI_0 -pg 1 -lvl 8 -x 3225 -y 2720 -defaultsOSRD
+preplace inst timepix4_sc_in_AXI_0 -pg 1 -lvl 7 -x 2570 -y 2400 -defaultsOSRD
+preplace inst axi_iic_0 -pg 1 -lvl 8 -x 3225 -y 2170 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 11 -x 5176 -y 2610 -defaultsOSRD
+preplace inst mod0 -pg 1 -lvl 9 -x 3910 -y 1890 -defaultsOSRD
+preplace inst ilslice_0 -pg 1 -lvl 8 -x 3225 -y 100 -defaultsOSRD
+preplace inst ilslice_7a -pg 1 -lvl 8 -x 3225 -y 500 -defaultsOSRD
+preplace inst ilslice_8a -pg 1 -lvl 8 -x 3225 -y 600 -defaultsOSRD
+preplace inst ilslice_9a -pg 1 -lvl 8 -x 3225 -y 2020 -defaultsOSRD
+preplace inst ilslice_10a -pg 1 -lvl 8 -x 3225 -y 700 -defaultsOSRD
+preplace inst ilslice_1 -pg 1 -lvl 8 -x 3225 -y 200 -defaultsOSRD
+preplace inst ilslice_11a -pg 1 -lvl 8 -x 3225 -y 800 -defaultsOSRD
+preplace inst ilslice_20 -pg 1 -lvl 8 -x 3225 -y 1000 -defaultsOSRD
+preplace inst ilslice_2 -pg 1 -lvl 8 -x 3225 -y 300 -defaultsOSRD
+preplace inst ilslice_3 -pg 1 -lvl 8 -x 3225 -y 400 -defaultsOSRD
+preplace inst ilslice_19_12 -pg 1 -lvl 8 -x 3225 -y 900 -defaultsOSRD
+preplace inst axi_gpio_1 -pg 1 -lvl 7 -x 2570 -y 2050 -defaultsOSRD
+preplace inst ilconcat_0 -pg 1 -lvl 11 -x 5176 -y 1360 -defaultsOSRD
+preplace inst ilconstant_1 -pg 1 -lvl 11 -x 5176 -y 1480 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 9 -x 3910 -y 2260 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 10 -x 4626 -y 830 -defaultsOSRD
+preplace inst digpix_select_0 -pg 1 -lvl 10 -x 4626 -y 2640 -defaultsOSRD
+preplace inst id_rom_AXI_0 -pg 1 -lvl 7 -x 2570 -y 2210 -defaultsOSRD
+preplace netloc Net 1 7 1 2955 100n
+preplace netloc SC_CLK_OUT_N_0_1 1 0 7 NJ 2280 NJ 2280 NJ 2280 NJ 2280 N 2280 1770J 2300 2210J
+preplace netloc SC_CLK_OUT_P_0_1 1 0 7 -20J 2350 NJ 2350 NJ 2350 NJ 2350 1150 2370 NJ 2370 NJ
+preplace netloc SC_DATA_OUT_N_0_1 1 0 7 NJ 2340 NJ 2340 NJ 2340 NJ 2340 1160 2360 NJ 2360 2130J
+preplace netloc SC_DATA_OUT_P_0_1 1 0 7 NJ 2310 NJ 2310 NJ 2310 NJ 2310 1180 2350 NJ 2350 2190J
+preplace netloc TP4_testpoint_n_1 1 0 11 NJ 2550 NJ 2550 NJ 2550 NJ 2550 1180 2540 NJ 2540 NJ 2540 2790J 2550 NJ 2550 NJ 2550 4910
+preplace netloc TP4_testpoint_p_1 1 0 11 NJ 2580 240J 2570 NJ 2570 NJ 2570 N 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 NJ 2570 4890
+preplace netloc axi_ethernet_0_fifo_interrupt 1 1 7 350 2580 NJ 2580 NJ 2580 N 2580 NJ 2580 NJ 2580 2750
+preplace netloc axi_ethernet_0_fifo_mm2s_cntrl_reset_out_n 1 7 1 2995 1210n
+preplace netloc axi_ethernet_0_fifo_mm2s_prmry_reset_out_n 1 7 1 2770 1190n
+preplace netloc axi_ethernet_0_fifo_s2mm_prmry_reset_out_n 1 7 1 2985 1230n
+preplace netloc axi_ethernet_0_interrupt 1 1 8 340 2600 NJ 2600 NJ 2600 N 2600 NJ 2600 NJ 2600 3055J 2540 3390
+preplace netloc axi_gpio_0_gpio2_io_o 1 9 2 4396 910 4860
+preplace netloc axi_gpio_1_gpio2_io_o 1 7 2 3015 2080 NJ
+preplace netloc axi_gpio_cmac_gpio_io_o 1 7 2 2760J 10 3720
+preplace netloc axi_timer_0_interrupt 1 1 7 320 2630 NJ 2630 NJ 2630 N 2630 NJ 2630 NJ 2630 2760
+preplace netloc bot_n_0_1 1 0 9 NJ 230 NJ 230 NJ 230 NJ 230 1160 1030 NJ 1030 NJ 1030 2770J 30 3670J
+preplace netloc bot_p_0_1 1 0 9 -40J 70 NJ 70 NJ 70 NJ 70 1180 0 NJ 0 NJ 0 NJ 0 3700J
+preplace netloc breakout1_0_do_0 1 9 1 4376 1130n
+preplace netloc breakout1_0_do_1 1 9 1 4366 1150n
+preplace netloc breakout1_0_do_2 1 9 1 4206 1170n
+preplace netloc breakout1_0_do_3 1 9 1 4276 1190n
+preplace netloc breakout1_0_do_31_20 1 9 1 4146 1530n
+preplace netloc breakout1_0_do_4 1 9 1 4266 1210n
+preplace netloc breakout1_0_do_5 1 9 1 4256 1230n
+preplace netloc breakout1_0_do_7 1 9 1 4356 1270n
+preplace netloc breakout1_0_do_8 1 9 1 4246 1290n
+preplace netloc breakout1_0_do_9 1 9 1 4216 1310n
+preplace netloc breakout1_0_do_10 1 9 1 4196 1330n
+preplace netloc breakout1_0_do_11 1 9 1 4166 1350n
+preplace netloc breakout1_0_do_12 1 9 1 4080 1370n
+preplace netloc breakout1_0_do_13 1 9 1 4296 1390n
+preplace netloc breakout1_0_do_14 1 9 1 4236 1410n
+preplace netloc breakout1_0_do_15 1 9 1 4206 1430n
+preplace netloc breakout1_0_do_16 1 9 1 4186 1450n
+preplace netloc breakout1_0_do_17 1 9 1 4156 1470n
+preplace netloc breakout1_0_do_18 1 9 3 4146J 1040 4900J 1070 5360J
+preplace netloc breakout1_0_do_19 1 9 3 4176J 1050 4890J 1080 5340J
+preplace netloc clk_wiz_1_clk_20 1 1 8 240 2290 NJ 2290 NJ 2290 N 2290 1800J 2280 2390J 1930 2965J 1840 3600J
+preplace netloc clk_wiz_1_clk_40 1 1 7 310J 2230 NJ 2230 NJ 2230 1150 2250 1780J 2550 NJ 2550 2780
+preplace netloc clk_wiz_1_clk_200 1 1 8 300J 2220 NJ 2220 NJ 2220 1180 2240 1790J 2560 NJ 2560 3025J 1960 3410
+preplace netloc clk_wiz_1_locked 1 1 1 290 1920n
+preplace netloc cmac_usplus_0_gt_txusrclk2 1 8 3 3740 1590 4136 1060 4860
+preplace netloc cmac_usplus_0_stat_rx_aligned 1 10 1 4890 1360n
+preplace netloc cmac_usplus_0_tx_axis_tready 1 9 1 4326 1230n
+preplace netloc digpix_select_0_dp_b_out 1 10 2 4860J 2740 5320
+preplace netloc digpix_select_0_dp_t_out 1 10 2 4870J 2690 5320J
+preplace netloc drive_in_0_1 1 0 10 NJ 2610 NJ 2610 NJ 2610 NJ 2610 N 2610 NJ 2610 NJ 2610 3065J 2580 NJ 2580 4090J
+preplace netloc dummy_port_in_1 1 0 8 NJ 1570 NJ 1570 NJ 1570 NJ 1570 N 1570 NJ 1570 NJ 1570 2985J
+preplace netloc ilconcat_0_dout 1 7 5 2770 2490 NJ 2490 NJ 2490 NJ 2490 5330
+preplace netloc ilconstant_0_dout 1 8 2 3590 1600 4386
+preplace netloc ilconstant_1_dout 1 10 2 5036 1540 5320
+preplace netloc ilslice_0_Dout 1 8 1 3660J 100n
+preplace netloc ilslice_10a_Dout 1 8 1 3480J 700n
+preplace netloc ilslice_11a_Dout 1 8 1 3440J 800n
+preplace netloc ilslice_19_12_Dout 1 8 1 3400J 900n
+preplace netloc ilslice_1_Dout 1 8 1 3640J 500n
+preplace netloc ilslice_1_Dout1 1 8 1 3650J 200n
+preplace netloc ilslice_20_Dout 1 8 1 3420J 1000n
+preplace netloc ilslice_2_Dout 1 8 1 3470J 300n
+preplace netloc ilslice_3_Dout 1 8 1 3450J 400n
+preplace netloc ilslice_8a_Dout 1 8 1 3610J 600n
+preplace netloc ilslice_9a_Dout 1 8 1 3720J 1920n
+preplace netloc mdm_1_debug_sys_rst 1 1 3 350 1980 720J 1920 990
+preplace netloc microblaze_riscv_0_Clk 1 1 9 280 1990 730 1910 N 1910 1230 1920 1850 2290 2360 1060 3005 -10 3620 830 4346J
+preplace netloc microblaze_riscv_0_intr 1 2 1 740 2050n
+preplace netloc mod0_idle 1 9 2 4306J 1070 4880
+preplace netloc mod0_tx_tdata 1 9 1 4226 1170n
+preplace netloc mod0_tx_tkeep 1 9 1 4286 1190n
+preplace netloc mod0_tx_tlast 1 9 1 4316 1210n
+preplace netloc mod0_tx_tvalid 1 9 1 4336 1250n
+preplace netloc pwr_good_0_1 1 0 8 NJ 2710 NJ 2710 NJ 2710 NJ 2710 N 2710 NJ 2710 NJ 2710 NJ
+preplace netloc reset_0_1 1 0 2 20 1860 NJ
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 4 730 1870 NJ 1870 1250 1910 1800J
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 3 710 1880 1010J 1860 1150
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 8 700 1930 NJ 1930 N 1930 1840 2270 2340 1050 2975 -20 3630 850 N
+preplace netloc timepix4_command_out_0_SC_clk_in_N 1 8 4 NJ 2390 NJ 2390 NJ 2390 5360J
+preplace netloc timepix4_command_out_0_SC_clk_in_P 1 8 4 NJ 2370 NJ 2370 NJ 2370 NJ
+preplace netloc timepix4_command_out_0_SC_data_in_N 1 8 4 NJ 2350 4260J 2340 NJ 2340 NJ
+preplace netloc timepix4_command_out_0_SC_data_in_P 1 8 4 3640J 2340 4090J 2310 NJ 2310 NJ
+preplace netloc timepix4_command_out_0_refclk_40_N 1 8 4 NJ 2430 NJ 2430 NJ 2430 5350J
+preplace netloc timepix4_command_out_0_refclk_40_P 1 8 4 NJ 2410 NJ 2410 NJ 2410 5360J
+preplace netloc timepix4_sc_in_AXI_0_sc_irq 1 1 7 330 2620 NJ 2620 NJ 2620 N 2620 NJ 2620 NJ 2620 2740
+preplace netloc timepix_gpio_AXI_0_T0_sync_N 1 8 4 3390J 2710 NJ 2710 NJ 2710 5350J
+preplace netloc timepix_gpio_AXI_0_T0_sync_P 1 8 4 3640J 2720 NJ 2720 NJ 2720 5340J
+preplace netloc timepix_gpio_AXI_0_int_reset_n 1 6 3 2400 2590 3045 2560 3390
+preplace netloc timepix_gpio_AXI_0_pwr_en 1 8 4 NJ 2760 NJ 2760 NJ 2760 5360J
+preplace netloc timepix_gpio_AXI_0_reset_N 1 8 4 NJ 2680 4080J 2730 NJ 2730 5360J
+preplace netloc timepix_gpio_AXI_0_reset_P 1 8 4 3640J 2560 NJ 2560 4920J 2530 NJ
+preplace netloc timepix_gpio_AXI_0_shutter_N 1 8 4 NJ 2800 NJ 2800 NJ 2800 5320J
+preplace netloc timepix_gpio_AXI_0_shutter_P 1 8 4 NJ 2780 NJ 2780 NJ 2780 5340J
+preplace netloc top_n_0_1 1 0 9 NJ 130 NJ 130 NJ 130 NJ 130 1170 1020 NJ 1020 NJ 1020 2750J 20 3690J
+preplace netloc top_p_0_1 1 0 9 -20J 240 NJ 240 NJ 240 NJ 240 1150 1040 NJ 1040 NJ 1040 2780J 40 3680J
+preplace netloc top_refclk_n_0_1 1 0 9 -30J 60 NJ 60 NJ 60 NJ 60 1170 -30 NJ -30 NJ -30 NJ -30 3710J
+preplace netloc top_refclk_p_0_1 1 0 9 -50J 40 NJ 40 NJ 40 NJ 40 1150 -70 NJ -70 NJ -70 NJ -70 3730J
+preplace netloc util_ds_buf_0_IBUF_OUT 1 11 1 5320 2600n
 preplace netloc CLK_IN1_D_0_1 1 0 1 -50J 2160n
-preplace netloc axi_ethernet_0_fifo_AXI_STR_TXC 1 6 1 N 1150
-preplace netloc axi_ethernet_0_fifo_AXI_STR_TXD 1 6 1 N 1130
-preplace netloc axi_ethernet_0_m_axis_rxd 1 5 3 2350 -40 NJ -40 3360
-preplace netloc axi_ethernet_0_mdio 1 7 4 3420J 1040 NJ 1040 NJ 1040 5340J
-preplace netloc axi_ethernet_0_sgmii 1 7 4 3410J 1020 NJ 1020 NJ 1020 5350J
-preplace netloc axi_gpio_0_GPIO 1 9 2 NJ 810 5350
-preplace netloc axi_iic_0_IIC 1 7 4 3370J 2180 NJ 2180 NJ 2180 5350J
-preplace netloc axi_uartlite_0_UART 1 8 3 NJ 2250 NJ 2250 NJ
-preplace netloc cmac_usplus_0_gt_serial_port 1 9 2 4850J 1280 5320J
-preplace netloc gt_ref_clk_0_1 1 0 9 -40J 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 4346J
-preplace netloc microblaze_riscv_0_axi_dp 1 4 1 1770 1840n
-preplace netloc microblaze_riscv_0_axi_periph_M01_AXI 1 5 1 2100 1770n
-preplace netloc microblaze_riscv_0_axi_periph_M02_AXI 1 5 2 2080 1070 3035J
-preplace netloc microblaze_riscv_0_axi_periph_M03_AXI 1 5 1 2090 1150n
-preplace netloc microblaze_riscv_0_axi_periph_M04_AXI 1 5 1 2120 1630n
-preplace netloc microblaze_riscv_0_axi_periph_M05_AXI 1 5 2 2130J 1940 2975
-preplace netloc microblaze_riscv_0_axi_periph_M06_AXI 1 5 2 2140J 1950 2935
-preplace netloc microblaze_riscv_0_axi_periph_M07_AXI 1 5 1 2130 2110n
-preplace netloc microblaze_riscv_0_axi_periph_M08_AXI 1 5 2 2160J 2150 N
-preplace netloc microblaze_riscv_0_axi_periph_M09_AXI 1 5 1 2150 2030n
-preplace netloc microblaze_riscv_0_axi_periph_M10_AXI 1 5 3 2120J 2190 2965J 2250 3710
-preplace netloc microblaze_riscv_0_axi_periph_M11_AXI 1 5 4 2110 0 NJ 0 NJ 0 4356J
-preplace netloc microblaze_riscv_0_debug 1 3 1 980 1790n
-preplace netloc microblaze_riscv_0_dlmb_1 1 4 1 N 1800
-preplace netloc microblaze_riscv_0_ilmb_1 1 4 1 N 1820
-preplace netloc microblaze_riscv_0_intc_axi 1 2 4 720 2250 NJ 2250 NJ 2250 2070
-preplace netloc microblaze_riscv_0_interrupt 1 3 1 990 1790n
-preplace netloc sgmii_phyclk_1 1 0 7 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 2750J
-levelinfo -pg 1 -70 130 510 840 1320 1930 2540 3195 3880 4596 5146 5370
-pagesize -pg 1 -db -bbox -sgen -250 -120 5650 3860
+preplace netloc axi_ethernet_0_fifo_AXI_STR_TXC 1 7 1 N 1150
+preplace netloc axi_ethernet_0_fifo_AXI_STR_TXD 1 7 1 N 1130
+preplace netloc axi_ethernet_0_m_axis_rxd 1 6 3 2400 -60 NJ -60 3390
+preplace netloc axi_ethernet_0_mdio 1 8 4 3430J 1020 NJ 1020 4920J 1030 NJ
+preplace netloc axi_ethernet_0_sgmii 1 8 4 3460J 1030 NJ 1030 4910J 1060 NJ
+preplace netloc axi_gpio_0_GPIO 1 10 2 NJ 810 5360
+preplace netloc axi_iic_0_IIC 1 8 4 3410J 2180 NJ 2180 NJ 2180 5360J
+preplace netloc axi_uartlite_0_UART 1 9 3 NJ 2250 NJ 2250 NJ
+preplace netloc cmac_usplus_0_gt_serial_port 1 10 2 4870J 1280 5350J
+preplace netloc gt_ref_clk_0_1 1 0 10 NJ 50 NJ 50 NJ 50 NJ 50 1160 -50 NJ -50 NJ -50 NJ -50 NJ -50 4386J
+preplace netloc microblaze_riscv_0_axi_dp 1 5 1 1780 1840n
+preplace netloc microblaze_riscv_0_axi_periph_M01_AXI 1 6 1 2160 1770n
+preplace netloc microblaze_riscv_0_axi_periph_M02_AXI 1 6 2 2140 1070 3025J
+preplace netloc microblaze_riscv_0_axi_periph_M03_AXI 1 6 1 2150 1150n
+preplace netloc microblaze_riscv_0_axi_periph_M04_AXI 1 6 1 2180 1630n
+preplace netloc microblaze_riscv_0_axi_periph_M05_AXI 1 6 2 2200J 2530 3035
+preplace netloc microblaze_riscv_0_axi_periph_M06_AXI 1 6 2 2180J 2640 2750
+preplace netloc microblaze_riscv_0_axi_periph_M07_AXI 1 6 1 2350 2100n
+preplace netloc microblaze_riscv_0_axi_periph_M08_AXI 1 6 2 2210J 1940 2965
+preplace netloc microblaze_riscv_0_axi_periph_M09_AXI 1 6 1 2380 2030n
+preplace netloc microblaze_riscv_0_axi_periph_M10_AXI 1 6 3 2370J 1950 2780J 2250 3740
+preplace netloc microblaze_riscv_0_axi_periph_M11_AXI 1 6 4 2170 -40 NJ -40 NJ -40 4300J
+preplace netloc microblaze_riscv_0_debug 1 3 2 N 1790 1150
+preplace netloc microblaze_riscv_0_dlmb_1 1 5 1 N 1800
+preplace netloc microblaze_riscv_0_ilmb_1 1 5 1 N 1820
+preplace netloc microblaze_riscv_0_intc_axi 1 2 5 750 2260 NJ 2260 N 2260 NJ 2260 2130
+preplace netloc microblaze_riscv_0_interrupt 1 3 2 1000 1800 1180
+preplace netloc sgmii_phyclk_1 1 0 8 -20J 80 NJ 80 NJ 80 NJ 80 1180 1010 NJ 1010 NJ 1010 3045J
+preplace netloc microblaze_riscv_0_axi_periph_M12_AXI 1 6 1 2400 2190n
+levelinfo -pg 1 -70 130 520 870 1130 1510 1990 2570 3225 3910 4626 5176 5390
+pagesize -pg 1 -db -bbox -sgen -250 -260 5650 3860
 "
 }
 {
    "da_aeth_cnt":"1",
    "da_axi4_cnt":"14",
    "da_board_cnt":"11",
+   "da_clkrst_cnt":"1",
    "da_cmac_usplus_cnt":"1",
    "da_microblaze_riscv_cnt":"1"
 }

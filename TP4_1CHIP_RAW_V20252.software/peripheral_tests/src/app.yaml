@@ -1,4 +1,0 @@
-domain_path: /home/richardraffanti/xilproj/TP4_1CHIP_RAW_V20252/TP4_1CHIP_RAW_V20252.software/platform_01/export/platform_01/sw/standalone_microblaze_riscv_0
-app_src_dir: /opt/2025.2/Vitis/data/embeddedsw/lib/sw_apps/peripheral_tests
-template: peripheral_tests
-lang: c
